@@ -1,97 +1,6 @@
 {
- "atualizado": "2026-11-28T15:51-03:00",
- "camara": [
-  {
-   "id": 83111,
-   "inicio": "2026-12-01T11:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias\r\n Homenagem aos homenagem aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83195,
-   "inicio": "2026-12-09T09:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia Internacional Contra a Corrupção\r\n Homenagem ao Dia Internacional Contra a Corrupção",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83197,
-   "inicio": "2026-12-11T09:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP\r\n Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83239,
-   "inicio": "2026-12-01T09:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Diploma Mulher-Cidadã Carlota Pereira de Queirós",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83240,
-   "inicio": "2026-12-02T10:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Sessão Solene para outorga da Medalha do Mérito Legislativo",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83256,
-   "inicio": "2026-12-10T14:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia da Bíblia\r\n Homenagem ao Dia da Bíblia",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83257,
-   "inicio": "2026-12-10T16:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia do Fonoaudiólogo\r\n Homengem ao Dia do Fonoaudiólogo",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 85466,
-   "inicio": "2026-12-09T11:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 85545,
-   "inicio": "2026-12-08T11:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
-   "video": null,
-   "aoVivo": false
-  }
- ],
+ "atualizado": "2026-11-28T21:29-03:00",
+ "camara": null,
  "senado": [
   {
    "id": "585268",
@@ -184,5 +93,7 @@
    "aoVivo": false
   }
  ],
- "erros": []
+ "erros": [
+  "camara: <urlopen error timed out>"
+ ]
 }
