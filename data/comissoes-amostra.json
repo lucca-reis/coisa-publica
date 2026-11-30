@@ -54,7 +54,7 @@
   }
  },
  "camara-membros": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-29&itens=200",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&itens=200",
   "resposta": {
    "dados": [
     {
@@ -106,15 +106,15 @@
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-29&itens=200"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&itens=200"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-29&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-29&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&pagina=1&itens=100"
     }
    ]
   }
@@ -125,7 +125,7 @@
    "ListaColegiados": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaColegiadosv2.xsd",
     "Metadados": {
-     "Versao": "27/11/2026 14:19:48",
+     "Versao": "30/11/2026 01:20:20",
      "VersaoServico": "2",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Obtém a Lista geral de Colegiados EM ATIVIDADE no Congresso Nacional."
@@ -178,7 +178,7 @@
    "ComissoesCongressoNacional": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/cn/ComissoesCongressoNacionalv3.xsd",
     "Metadados": {
-     "Versao": "29/11/2026 15:19:21",
+     "Versao": "30/11/2026 19:55:33",
      "VersaoServico": "3"
     },
     "Colegiados": {
@@ -252,11 +252,11 @@
   }
  },
  "senado-agenda": {
-  "url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20251129/20251130.json",
+  "url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20251130/20251130.json",
   "resposta": {
    "AgendaReuniao": {
     "Metadados": {
-     "Versao": "29/11/2026 15:19:56",
+     "Versao": "30/11/2026 19:55:59",
      "VersaoServico": "2",
      "DataVersaoServico": "2020-08-07",
      "DescricaoDataSet": "Agenda das Reuniões das Comissões no período informado."
