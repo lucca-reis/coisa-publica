@@ -1,1566 +1,1903 @@
 {
- "camara-lista": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?itens=1000&ordem=ASC&ordenarPor=nome",
+ "senado-lista": {
+  "url": "https://legis.senado.leg.br/dadosabertos/senador/lista/atual.json",
   "resposta": {
-   "dados": [
-    {
-     "id": 204379,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204379",
-     "nome": "Acácio Favacho",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "AP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204379.jpg",
-     "email": "dep.acaciofavacho@camara.leg.br"
-    },
-    {
-     "id": 220714,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220714",
-     "nome": "Adail Filho",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "AM",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220714.jpg",
-     "email": "dep.adailfilho@camara.leg.br"
-    },
-    {
-     "id": 221328,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/221328",
-     "nome": "Adilson Barroso",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/221328.jpg",
-     "email": "dep.adilsonbarroso@camara.leg.br"
-    },
-    {
-     "id": 204560,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204560",
-     "nome": "Adolfo Viana",
-     "siglaPartido": "PSDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204560.jpg",
-     "email": "dep.adolfoviana@camara.leg.br"
-    },
-    {
-     "id": 204528,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204528",
-     "nome": "Adriana Ventura",
-     "siglaPartido": "NOVO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37901",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204528.jpg",
-     "email": "dep.adrianaventura@camara.leg.br"
-    },
-    {
-     "id": 121948,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/121948",
-     "nome": "Adriano do Baldy",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "GO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/121948.jpg",
-     "email": "dep.adrianodobaldy@camara.leg.br"
-    },
-    {
-     "id": 74646,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74646",
-     "nome": "Aécio Neves",
-     "siglaPartido": "PSDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74646.jpg",
-     "email": "dep.aecioneves@camara.leg.br"
-    },
-    {
-     "id": 160508,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160508",
-     "nome": "Afonso Florence",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg",
-     "email": "dep.afonsoflorence@camara.leg.br"
-    },
-    {
-     "id": 136811,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/136811",
-     "nome": "Afonso Hamm",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/136811.jpg",
-     "email": "dep.afonsohamm@camara.leg.br"
-    },
-    {
-     "id": 178835,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178835",
-     "nome": "Afonso Motta",
-     "siglaPartido": "PDT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36786",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178835.jpg",
-     "email": "dep.afonsomotta@camara.leg.br"
-    },
-    {
-     "id": 160527,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160527",
-     "nome": "Aguinaldo Ribeiro",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "PB",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160527.jpg",
-     "email": "dep.aguinaldoribeiro@camara.leg.br"
-    },
-    {
-     "id": 204495,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204495",
-     "nome": "Airton Faleiro",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204495.jpg",
-     "email": "dep.airtonfaleiro@camara.leg.br"
-    },
-    {
-     "id": 204549,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204549",
-     "nome": "AJ Albuquerque",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "CE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204549.jpg",
-     "email": "dep.ajalbuquerque@camara.leg.br"
-    },
-    {
-     "id": 73579,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73579",
-     "nome": "Alberto Fraga",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "DF",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73579.jpg",
-     "email": "dep.albertofraga@camara.leg.br"
-    },
-    {
-     "id": 220538,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220538",
-     "nome": "Albuquerque",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "RR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220538.jpg",
-     "email": "dep.albuquerque@camara.leg.br"
-    },
-    {
-     "id": 160559,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160559",
-     "nome": "Alceu Moreira",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160559.jpg",
-     "email": "dep.alceumoreira@camara.leg.br"
-    },
-    {
-     "id": 204501,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204501",
-     "nome": "Alencar Santana",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204501.jpg",
-     "email": "dep.alencarsantana@camara.leg.br"
-    },
-    {
-     "id": 178972,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178972",
-     "nome": "Alex Manente",
-     "siglaPartido": "CIDADANIA",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37905",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178972.jpg",
-     "email": "dep.alexmanente@camara.leg.br"
-    },
-    {
-     "id": 204571,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204571",
-     "nome": "Alex Santana",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204571.jpg",
-     "email": "dep.alexsantana@camara.leg.br"
-    },
-    {
-     "id": 220542,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220542",
-     "nome": "Alexandre Guimarães",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "TO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220542.jpg",
-     "email": "dep.alexandreguimaraes@camara.leg.br"
-    },
-    {
-     "id": 160545,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160545",
-     "nome": "Alexandre Leite",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160545.jpg",
-     "email": "dep.alexandreleite@camara.leg.br"
-    },
-    {
-     "id": 220554,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220554",
-     "nome": "Alexandre Lindenmeyer",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220554.jpg",
-     "email": "dep.alexandrelindenmeyer@camara.leg.br"
-    },
-    {
-     "id": 221148,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/221148",
-     "nome": "Alfredinho",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/221148.jpg",
-     "email": "dep.alfredinho@camara.leg.br"
-    },
-    {
-     "id": 220576,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220576",
-     "nome": "Alfredo Gaspar",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "AL",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220576.jpg",
-     "email": "dep.alfredogaspar@camara.leg.br"
-    },
-    {
-     "id": 74057,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74057",
-     "nome": "Alice Portugal",
-     "siglaPartido": "PCdoB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36779",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74057.jpg",
-     "email": "dep.aliceportugal@camara.leg.br"
-    },
-    {
-     "id": 178927,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178927",
-     "nome": "Aliel Machado",
-     "siglaPartido": "PV",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg",
-     "email": "dep.alielmachado@camara.leg.br"
-    },
-    {
-     "id": 204353,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204353",
-     "nome": "Aline Gurgel",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "AP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204353.jpg",
-     "email": "dep.alinegurgel@camara.leg.br"
-    },
-    {
-     "id": 178937,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178937",
-     "nome": "Altineu Côrtes",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178937.jpg",
-     "email": "dep.altineucortes@camara.leg.br"
-    },
-    {
-     "id": 178881,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178881",
-     "nome": "Aluisio Mendes",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "MA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178881.jpg",
-     "email": "dep.aluisiomendes@camara.leg.br"
-    },
-    {
-     "id": 220707,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220707",
-     "nome": "Amanda Gentil",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "MA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220707.jpg",
-     "email": "dep.amandagentil@camara.leg.br"
-    },
-    {
-     "id": 204356,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204356",
-     "nome": "Amaro Neto",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "ES",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204356.jpg",
-     "email": "dep.amaroneto@camara.leg.br"
-    },
-    {
-     "id": 220715,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220715",
-     "nome": "Amom Mandel",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "AM",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg",
-     "email": "dep.amommandel@camara.leg.br"
-    },
-    {
-     "id": 107970,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/107970",
-     "nome": "Ana Paula Leão",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/107970.jpg",
-     "email": "dep.anapaulaleao@camara.leg.br"
-    },
-    {
-     "id": 220556,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220556",
-     "nome": "Ana Paula Lima",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220556.jpg",
-     "email": "dep.anapaulalima@camara.leg.br"
-    },
-    {
-     "id": 220632,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220632",
-     "nome": "Ana Pimentel",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220632.jpg",
-     "email": "dep.anapimentel@camara.leg.br"
-    },
-    {
-     "id": 178831,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178831",
-     "nome": "André Abdon",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "AP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178831.jpg",
-     "email": "dep.andreabdon@camara.leg.br"
-    },
-    {
-     "id": 220657,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220657",
-     "nome": "André Fernandes",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "CE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220657.jpg",
-     "email": "dep.andrefernandes@camara.leg.br"
-    },
-    {
-     "id": 204423,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204423",
-     "nome": "André Ferreira",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204423.jpg",
-     "email": "dep.andreferreira@camara.leg.br"
-    },
-    {
-     "id": 133439,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/133439",
-     "nome": "André Figueiredo",
-     "siglaPartido": "PDT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36786",
-     "siglaUf": "CE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/133439.jpg",
-     "email": "dep.andrefigueiredo@camara.leg.br"
-    },
-    {
-     "id": 178882,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178882",
-     "nome": "André Fufuca",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "MA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178882.jpg",
-     "email": "dep.andrefufuca@camara.leg.br"
-    },
-    {
-     "id": 204515,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204515",
-     "nome": "André Janones",
-     "siglaPartido": "REDE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36886",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204515.jpg",
-     "email": "dep.andrejanones@camara.leg.br"
-    },
-    {
-     "id": 220676,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220676",
-     "nome": "Andreia Siqueira",
-     "siglaPartido": "PSB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36832",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220676.jpg",
-     "email": "dep.andreiasiqueira@camara.leg.br"
-    },
-    {
-     "id": 123756,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/123756",
-     "nome": "Antônia Lúcia",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "AC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/123756.jpg",
-     "email": "dep.antonialucia@camara.leg.br"
-    },
-    {
-     "id": 220544,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220544",
-     "nome": "Antonio Andrade",
-     "siglaPartido": "PSDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
-     "siglaUf": "TO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220544.jpg",
-     "email": "dep.antonioandrade@camara.leg.br"
-    },
-    {
-     "id": 160553,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160553",
-     "nome": "Antonio Brito",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160553.jpg",
-     "email": "dep.antoniobrito@camara.leg.br"
-    },
-    {
-     "id": 220638,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220638",
-     "nome": "Antonio Carlos Rodrigues",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220638.jpg",
-     "email": "dep.antoniocarlosrodrigues@camara.leg.br"
-    },
-    {
-     "id": 220675,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220675",
-     "nome": "Antônio Doido",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220675.jpg",
-     "email": "dep.antoniodoido@camara.leg.br"
-    },
-    {
-     "id": 220549,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220549",
-     "nome": "Any Ortiz",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220549.jpg",
-     "email": "dep.anyortiz@camara.leg.br"
-    },
-    {
-     "id": 73433,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73433",
-     "nome": "Arlindo Chinaglia",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73433.jpg",
-     "email": "dep.arlindochinaglia@camara.leg.br"
-    },
-    {
-     "id": 141391,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141391",
-     "nome": "Arnaldo Jardim",
-     "siglaPartido": "CIDADANIA",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37905",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/141391.jpg",
-     "email": "dep.arnaldojardim@camara.leg.br"
-    },
-    {
-     "id": 160541,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160541",
-     "nome": "Arthur Lira",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "AL",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160541.jpg",
-     "email": "dep.arthurlira@camara.leg.br"
-    },
-    {
-     "id": 160600,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160600",
-     "nome": "Arthur Oliveira Maia",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160600.jpg",
-     "email": "dep.arthuroliveiramaia@camara.leg.br"
-    },
-    {
-     "id": 74090,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74090",
-     "nome": "Átila Lins",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "AM",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74090.jpg",
-     "email": "dep.atilalins@camara.leg.br"
-    },
-    {
-     "id": 123086,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/123086",
-     "nome": "Átila Lira",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "PI",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/123086.jpg",
-     "email": "dep.atilamlira@camara.leg.br"
-    },
-    {
-     "id": 160665,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160665",
-     "nome": "Augusto Coutinho",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160665.jpg",
-     "email": "dep.augustocoutinho@camara.leg.br"
-    },
-    {
-     "id": 160512,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160512",
-     "nome": "Aureo Ribeiro",
-     "siglaPartido": "SOLIDARIEDADE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37904",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160512.jpg",
-     "email": "dep.aureoribeiro@camara.leg.br"
-    },
-    {
-     "id": 69871,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/69871",
-     "nome": "Bacelar",
-     "siglaPartido": "PV",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/69871.jpg",
-     "email": "dep.bacelar@camara.leg.br"
-    },
-    {
-     "id": 178975,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178975",
-     "nome": "Baleia Rossi",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178975.jpg",
-     "email": "dep.baleiarossi@camara.leg.br"
-    },
-    {
-     "id": 220605,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220605",
-     "nome": "Bandeira de Mello",
-     "siglaPartido": "PV",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220605.jpg",
-     "email": "dep.bandeirademello@camara.leg.br"
-    },
-    {
-     "id": 220612,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220612",
-     "nome": "Bebeto",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220612.jpg",
-     "email": "dep.bebeto@camara.leg.br"
-    },
-    {
-     "id": 73701,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73701",
-     "nome": "Benedita da Silva",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg",
-     "email": "dep.beneditadasilva@camara.leg.br"
-    },
-    {
-     "id": 109429,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/109429",
-     "nome": "Benes Leocádio",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "RN",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/109429.jpg",
-     "email": "dep.benesleocadio@camara.leg.br"
-    },
-    {
-     "id": 204358,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204358",
-     "nome": "Beto Pereira",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "MS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204358.jpg",
-     "email": "dep.betopereira@camara.leg.br"
-    },
-    {
-     "id": 220698,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220698",
-     "nome": "Beto Preto",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220698.jpg",
-     "email": "dep.betopreto@camara.leg.br"
-    },
-    {
-     "id": 220683,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220683",
-     "nome": "Beto Richa",
-     "siglaPartido": "PSDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220683.jpg",
-     "email": "dep.betoricha@camara.leg.br"
-    },
-    {
-     "id": 204374,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204374",
-     "nome": "Bia Kicis",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "DF",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204374.jpg",
-     "email": "dep.biakicis@camara.leg.br"
-    },
-    {
-     "id": 204388,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204388",
-     "nome": "Bibo Nunes",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204388.jpg",
-     "email": "dep.bibonunes@camara.leg.br"
-    },
-    {
-     "id": 160538,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160538",
-     "nome": "Bohn Gass",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160538.jpg",
-     "email": "dep.bohngass@camara.leg.br"
-    },
-    {
-     "id": 210989,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/210989",
-     "nome": "Bruno Farias",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/210989.jpg",
-     "email": "dep.brunofarias@camara.leg.br"
-    },
-    {
-     "id": 220635,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220635",
-     "nome": "Bruno Ganem",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220635.jpg",
-     "email": "dep.brunoganem@camara.leg.br"
-    },
-    {
-     "id": 220574,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220574",
-     "nome": "Cabo Gilberto Silva",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "PB",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220574.jpg",
-     "email": "dep.cabogilbertosilva@camara.leg.br"
-    },
-    {
-     "id": 220548,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220548",
-     "nome": "Camila Jara",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "MS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg",
-     "email": "dep.camilajara@camara.leg.br"
-    },
-    {
-     "id": 204572,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204572",
-     "nome": "Capitão Alberto Neto",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "AM",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204572.jpg",
-     "email": "dep.capitaoalbertoneto@camara.leg.br"
-    },
-    {
-     "id": 220690,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220690",
-     "nome": "Capitão Alden",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220690.jpg",
-     "email": "dep.capitaoalden@camara.leg.br"
-    },
-    {
-     "id": 178829,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178829",
-     "nome": "Capitão Augusto",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178829.jpg",
-     "email": "dep.capitaoaugusto@camara.leg.br"
-    },
-    {
-     "id": 213762,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/213762",
-     "nome": "Carla Dickson",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RN",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/213762.jpg",
-     "email": "dep.carladickson@camara.leg.br"
-    },
-    {
-     "id": 204361,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204361",
-     "nome": "Carlos Chiodini",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204361.jpg",
-     "email": "dep.carloschiodini@camara.leg.br"
-    },
-    {
-     "id": 178962,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178962",
-     "nome": "Carlos Gomes",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178962.jpg",
-     "email": "dep.carlosgomes@camara.leg.br"
-    },
-    {
-     "id": 178993,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178993",
-     "nome": "Carlos Henrique Gaguim",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "TO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178993.jpg",
-     "email": "dep.carloshenriquegaguim@camara.leg.br"
-    },
-    {
-     "id": 204460,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204460",
-     "nome": "Carlos Jordy",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204460.jpg",
-     "email": "dep.carlosjordy@camara.leg.br"
-    },
-    {
-     "id": 74262,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74262",
-     "nome": "Carlos Sampaio",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74262.jpg",
-     "email": "dep.carlossampaio@camara.leg.br"
-    },
-    {
-     "id": 204426,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204426",
-     "nome": "Carlos Veras",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204426.jpg",
-     "email": "dep.carlosveras@camara.leg.br"
-    },
-    {
-     "id": 141398,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141398",
-     "nome": "Carlos Zarattini",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/141398.jpg",
-     "email": "dep.carloszarattini@camara.leg.br"
-    },
-    {
-     "id": 220704,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220704",
-     "nome": "Carol Dartora",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220704.jpg",
-     "email": "dep.caroldartora@camara.leg.br"
-    },
-    {
-     "id": 204369,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204369",
-     "nome": "Caroline de Toni",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204369.jpg",
-     "email": "dep.carolinedetoni@camara.leg.br"
-    },
-    {
-     "id": 220699,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220699",
-     "nome": "Castro Neto",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "PI",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220699.jpg",
-     "email": "dep.castroneto@camara.leg.br"
-    },
-    {
-     "id": 206018,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/206018",
-     "nome": "Célia Xakriabá",
-     "siglaPartido": "PSOL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/206018.jpg",
-     "email": "dep.celiaxakriaba@camara.leg.br"
-    },
-    {
-     "id": 178876,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178876",
-     "nome": "Célio Silveira",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "GO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178876.jpg",
-     "email": "dep.celiosilveira@camara.leg.br"
-    },
-    {
-     "id": 204488,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204488",
-     "nome": "Célio Studart",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "CE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204488.jpg",
-     "email": "dep.celiostudart@camara.leg.br"
-    },
-    {
-     "id": 73441,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/73441",
-     "nome": "Celso Russomanno",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/73441.jpg",
-     "email": "dep.celsorussomanno@camara.leg.br"
-    },
-    {
-     "id": 204496,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204496",
-     "nome": "Celso Sabino",
-     "siglaPartido": "PDT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36786",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204496.jpg",
-     "email": "dep.celsosabino@camara.leg.br"
-    },
-    {
-     "id": 204504,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204504",
-     "nome": "Cezinha de Madureira",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204504.jpg",
-     "email": "dep.cezinhademadureira@camara.leg.br"
-    },
-    {
-     "id": 205476,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/205476",
-     "nome": "Charles Fernandes",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
-     "email": "dep.charlesfernandes@camara.leg.br"
-    },
-    {
-     "id": 74171,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74171",
-     "nome": "Chico Alencar",
-     "siglaPartido": "PSOL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74171.jpg",
-     "email": "dep.chicoalencar@camara.leg.br"
-    },
-    {
-     "id": 204462,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204462",
-     "nome": "Chris Tonietto",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204462.jpg",
-     "email": "dep.christonietto@camara.leg.br"
-    },
-    {
-     "id": 220665,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220665",
-     "nome": "Clarissa Tércio",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220665.jpg",
-     "email": "dep.clarissatercio@camara.leg.br"
-    },
-    {
-     "id": 74537,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74537",
-     "nome": "Claudio Cajado",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74537.jpg",
-     "email": "dep.claudiocajado@camara.leg.br"
-    },
-    {
-     "id": 141408,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141408",
-     "nome": "Cleber Verde",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "MA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/141408.jpg",
-     "email": "dep.cleberverde@camara.leg.br"
-    },
-    {
-     "id": 88256,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/88256",
-     "nome": "Clodoaldo Magalhães",
-     "siglaPartido": "PV",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/88256.jpg",
-     "email": "dep.clodoaldomagalhaes@camara.leg.br"
-    },
-    {
-     "id": 98148,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/98148",
-     "nome": "Cobalchini",
-     "siglaPartido": "MDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36899",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/98148.jpg",
-     "email": "dep.cobalchini@camara.leg.br"
-    },
-    {
-     "id": 220594,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220594",
-     "nome": "Coronel Assis",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "MT",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220594.jpg",
-     "email": "dep.coronelassis@camara.leg.br"
-    },
-    {
-     "id": 204378,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204378",
-     "nome": "Coronel Chrisóstomo",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204378.jpg",
-     "email": "dep.coronelchrisostomo@camara.leg.br"
-    },
-    {
-     "id": 220595,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220595",
-     "nome": "Coronel Fernanda",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "MT",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220595.jpg",
-     "email": "dep.coronelfernanda@camara.leg.br"
-    },
-    {
-     "id": 220666,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220666",
-     "nome": "Coronel Meira",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "PE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220666.jpg",
-     "email": "dep.coronelmeira@camara.leg.br"
-    },
-    {
-     "id": 220590,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220590",
-     "nome": "Coronel Ulysses",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "AC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220590.jpg",
-     "email": "dep.coronelulysses@camara.leg.br"
-    },
-    {
-     "id": 178963,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178963",
-     "nome": "Covatti Filho",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178963.jpg",
-     "email": "dep.covattifilho@camara.leg.br"
-    },
-    {
-     "id": 220608,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220608",
-     "nome": "Cristiane Lopes",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "RO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220608.jpg",
-     "email": "dep.cristianelopes@camara.leg.br"
-    },
-    {
-     "id": 204355,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204355",
-     "nome": "Da Vitoria",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "ES",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg",
-     "email": "dep.davitoria@camara.leg.br"
-    },
-    {
-     "id": 141411,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/141411",
-     "nome": "Dagoberto Nogueira",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "MS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/141411.jpg",
-     "email": "dep.dagobertonogueira@camara.leg.br"
-    },
-    {
-     "id": 220555,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220555",
-     "nome": "Daiana Santos",
-     "siglaPartido": "PCdoB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36779",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220555.jpg",
-     "email": "dep.daianasantos@camara.leg.br"
-    },
-    {
-     "id": 220692,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220692",
-     "nome": "Dal Barreto",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220692.jpg",
-     "email": "dep.dalbarreto@camara.leg.br"
-    },
-    {
-     "id": 74467,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74467",
-     "nome": "Damião Feliciano",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "PB",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74467.jpg",
-     "email": "dep.damiaofeliciano@camara.leg.br"
-    },
-    {
-     "id": 220629,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220629",
-     "nome": "Dandara",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220629.jpg",
-     "email": "dep.dandara@camara.leg.br"
-    },
-    {
-     "id": 220603,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220603",
-     "nome": "Dani Cunha",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220603.jpg",
-     "email": "dep.danicunha@camara.leg.br"
-    },
-    {
-     "id": 220571,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220571",
-     "nome": "Daniel Agrobom",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "GO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220571.jpg",
-     "email": "dep.danielagrobom@camara.leg.br"
-    },
-    {
-     "id": 74060,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/74060",
-     "nome": "Daniel Almeida",
-     "siglaPartido": "PCdoB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36779",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/74060.jpg",
-     "email": "dep.danielalmeida@camara.leg.br"
-    },
-    {
-     "id": 220582,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220582",
-     "nome": "Daniel Barbosa",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "AL",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220582.jpg",
-     "email": "dep.danielbarbosa@camara.leg.br"
-    },
-    {
-     "id": 204367,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204367",
-     "nome": "Daniel Freitas",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204367.jpg",
-     "email": "dep.danielfreitas@camara.leg.br"
-    },
-    {
-     "id": 204409,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204409",
-     "nome": "Daniel Trzeciak",
-     "siglaPartido": "PSDB",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36835",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204409.jpg",
-     "email": "dep.danieltrzeciak@camara.leg.br"
-    },
-    {
-     "id": 204459,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204459",
-     "nome": "Daniela do Waguinho",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "RJ",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204459.jpg",
-     "email": "dep.danieladowaguinho@camara.leg.br"
-    },
-    {
-     "id": 220557,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220557",
-     "nome": "Daniela Reinehr",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SC",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220557.jpg",
-     "email": "dep.danielareinehr@camara.leg.br"
-    },
-    {
-     "id": 62881,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
-     "nome": "Danilo Forte",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "CE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/62881.jpg",
-     "email": "dep.daniloforte@camara.leg.br"
-    },
-    {
-     "id": 160552,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160552",
-     "nome": "Danrlei de Deus Hinterholz",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160552.jpg",
-     "email": "dep.danrleidedeushinterholz@camara.leg.br"
-    },
-    {
-     "id": 204511,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204511",
-     "nome": "David Soares",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204511.jpg",
-     "email": "dep.davidsoares@camara.leg.br"
-    },
-    {
-     "id": 220539,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220539",
-     "nome": "Defensor Stélio Dener",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "RR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220539.jpg",
-     "email": "dep.defensorsteliodener@camara.leg.br"
-    },
-    {
-     "id": 220565,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220565",
-     "nome": "Delegada Adriana Accorsi",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "GO",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220565.jpg",
-     "email": "dep.delegadaadrianaaccorsi@camara.leg.br"
-    },
-    {
-     "id": 220625,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220625",
-     "nome": "Delegada Ione",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220625.jpg",
-     "email": "dep.delegadaione@camara.leg.br"
-    },
-    {
-     "id": 220561,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220561",
-     "nome": "Delegada Katarina",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "SE",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220561.jpg",
-     "email": "dep.delegadakatarina@camara.leg.br"
-    },
-    {
-     "id": 220642,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220642",
-     "nome": "Delegado Bruno Lima",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220642.jpg",
-     "email": "dep.delegadobrunolima@camara.leg.br"
-    },
-    {
-     "id": 220673,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220673",
-     "nome": "Delegado Caveira",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220673.jpg",
-     "email": "dep.delegadocaveira@camara.leg.br"
-    },
-    {
-     "id": 220649,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220649",
-     "nome": "Delegado da Cunha",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220649.jpg",
-     "email": "dep.delegadodacunha@camara.leg.br"
-    },
-    {
-     "id": 178908,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178908",
-     "nome": "Delegado Éder Mauro",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "PA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178908.jpg",
-     "email": "dep.delegadoedermauro@camara.leg.br"
-    },
-    {
-     "id": 220583,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220583",
-     "nome": "Delegado Fabio Costa",
-     "siglaPartido": "PP",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-     "siglaUf": "AL",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220583.jpg",
-     "email": "dep.delegadofabiocosta@camara.leg.br"
-    },
-    {
-     "id": 204512,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/204512",
-     "nome": "Delegado Marcelo Freitas",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/204512.jpg",
-     "email": "dep.delegadomarcelofreitas@camara.leg.br"
-    },
-    {
-     "id": 220701,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220701",
-     "nome": "Delegado Matheus Laiola",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg",
-     "email": "dep.delegadomatheuslaiola@camara.leg.br"
-    },
-    {
-     "id": 220652,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220652",
-     "nome": "Delegado Palumbo",
-     "siglaPartido": "PODE",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36896",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220652.jpg",
-     "email": "dep.delegadopalumbo@camara.leg.br"
-    },
-    {
-     "id": 220654,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220654",
-     "nome": "Delegado Paulo Bilynskyj",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "SP",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220654.jpg",
-     "email": "dep.delegadopaulobilynskyj@camara.leg.br"
-    },
-    {
-     "id": 220553,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220553",
-     "nome": "Denise Pessôa",
-     "siglaPartido": "PT",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-     "siglaUf": "RS",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220553.jpg",
-     "email": "dep.denisepessoa@camara.leg.br"
-    },
-    {
-     "id": 220689,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220689",
-     "nome": "Detinha",
-     "siglaPartido": "PL",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-     "siglaUf": "MA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220689.jpg",
-     "email": "dep.detinha@camara.leg.br"
-    },
-    {
-     "id": 160588,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/160588",
-     "nome": "Diego Andrade",
-     "siglaPartido": "PSD",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-     "siglaUf": "MG",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/160588.jpg",
-     "email": "dep.diegoandrade@camara.leg.br"
-    },
-    {
-     "id": 220691,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/220691",
-     "nome": "Diego Coronel",
-     "siglaPartido": "REPUBLICANOS",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/37908",
-     "siglaUf": "BA",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg",
-     "email": "dep.diegocoronel@camara.leg.br"
-    },
-    {
-     "id": 178929,
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/deputados/178929",
-     "nome": "Diego Garcia",
-     "siglaPartido": "UNIÃO",
-     "uriPartido": "https://dadosabertos.camara.leg.br/api/v2/partidos/38009",
-     "siglaUf": "PR",
-     "idLegislatura": 57,
-     "urlFoto": "https://www.camara.leg.br/internet/deputado/bandep/178929.jpg",
-     "email": "dep.diegogarcia
+   "ListaParlamentarEmExercicio": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaParlamentarEmExerciciov4.xsd",
+    "Metadados": {
+     "Versao": "30/11/2026 19:52:05",
+     "VersaoServico": "4",
+     "DataVersaoServico": "2020-07-15",
+     "DescricaoDataSet": "Lista dos Parlamentares que estão atualmente em Exercício. Informações atuais sobre o Parlamentar."
+    },
+    "Parlamentares": {
+     "Parlamentar": [
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5672",
+        "CodigoPublicoNaLegAtual": "800",
+        "NomeParlamentar": "Alan Rick",
+        "NomeCompletoParlamentar": "Alan Rick Miranda",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5672",
+        "EmailParlamentar": "sen.alanrick@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036333",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "REPUBLICANOS",
+        "UfParlamentar": "AC",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "596",
+        "UfParlamentar": "AC",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6343",
+           "NomeParlamentar": "Gemil Junior"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6344",
+           "NomeParlamentar": "Coronel Casagrande"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3028",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5982",
+        "CodigoPublicoNaLegAtual": "829",
+        "NomeParlamentar": "Alessandro Vieira",
+        "NomeCompletoParlamentar": "Alessandro Vieira",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
+        "EmailParlamentar": "sen.alessandrovieira@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33039011",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33039014",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "MDB",
+        "UfParlamentar": "SE",
+        "Bloco": {
+         "CodigoBloco": "358",
+         "NomeBloco": "Bloco Parlamentar Democracia",
+         "NomeApelido": "BLDEM",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "559",
+        "UfParlamentar": "SE",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5980",
+           "NomeParlamentar": "Fernando Carvalho"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5981",
+           "NomeParlamentar": "Major Ildomario"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2888",
+           "DataInicio": "2019-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6358",
+        "CodigoPublicoNaLegAtual": "920",
+        "NomeParlamentar": "Ana Paula Lobato",
+        "NomeCompletoParlamentar": "Ana Paula Dias Lobato Nova Alves",
+        "SexoParlamentar": "Feminino",
+        "FormaTratamento": "Senadora ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6358.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6358",
+        "EmailParlamentar": "sen.anapaulalobato@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33032967",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSB",
+        "UfParlamentar": "MA",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "602",
+        "UfParlamentar": "MA",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "1º Suplente",
+        "Titular": {
+         "DescricaoParticipacao": "Titular",
+         "CodigoParlamentar": "4605",
+         "NomeParlamentar": "Flávio Dino"
+        },
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6359",
+           "NomeParlamentar": "Lourdinha Pereira"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3111",
+           "DataInicio": "2026-10-06"
+          },
+          {
+           "CodigoExercicio": "3057",
+           "DataInicio": "2024-02-21",
+           "DataFim": "2026-07-30",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          },
+          {
+           "CodigoExercicio": "3038",
+           "DataInicio": "2023-02-02",
+           "DataFim": "2024-01-31",
+           "SiglaCausaAfastamento": "RET",
+           "DescricaoCausaAfastamento": "Retorno do titular"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5967",
+        "CodigoPublicoNaLegAtual": "832",
+        "NomeParlamentar": "Angelo Coronel",
+        "NomeCompletoParlamentar": "Angelo Mario Coronel de Azevedo Martins",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5967.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5967",
+        "EmailParlamentar": "sen.angelocoronel@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036103",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036105",
+           "OrdemPublicacao": "3",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "REPUBLICANOS",
+        "UfParlamentar": "BA",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "554",
+        "UfParlamentar": "BA",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5837",
+           "NomeParlamentar": "Davidson Magalhães"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5056",
+           "NomeParlamentar": "Silvia Nascimento Cardoso dos Santos Cerqueira"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2889",
+           "DataInicio": "2019-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6009",
+        "CodigoPublicoNaLegAtual": "902",
+        "NomeParlamentar": "Astronauta Marcos Pontes",
+        "NomeCompletoParlamentar": "Marcos Cesar Pontes",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
+        "EmailParlamentar": "sen.astronautamarcospontes@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33031177",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33031797",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PL",
+        "UfParlamentar": "SP",
+        "Bloco": {
+         "CodigoBloco": "357",
+         "NomeBloco": "Bloco Parlamentar Vanguarda",
+         "NomeApelido": "BLVANG",
+         "DataCriacao": "2025-02-03"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "617",
+        "UfParlamentar": "SP",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6385",
+           "NomeParlamentar": "Professor Alberto"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6386",
+           "NomeParlamentar": "Sirlange Manga"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3017",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "4639",
+        "CodigoPublicoNaLegAtual": "877",
+        "NomeParlamentar": "Beto Faro",
+        "NomeCompletoParlamentar": "José Roberto Oliveira Faro",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4639.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4639",
+        "EmailParlamentar": "sen.betofaro@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33035220",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PT",
+        "UfParlamentar": "PA",
+        "Bloco": {
+         "CodigoBloco": "359",
+         "NomeBloco": "Bloco Parlamentar Pelo Brasil",
+         "NomeApelido": "BLPBR",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "604",
+        "UfParlamentar": "PA",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6364",
+           "NomeParlamentar": "Josenir"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6365",
+           "NomeParlamentar": "Leny Campêlo"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3020",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6336",
+        "CodigoPublicoNaLegAtual": "805",
+        "NomeParlamentar": "Camilo Santana",
+        "NomeCompletoParlamentar": "Camilo Sobreira de Santana",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6336.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6336",
+        "EmailParlamentar": "sen.camilosantana@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33035940",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PT",
+        "UfParlamentar": "CE",
+        "Bloco": {
+         "CodigoBloco": "359",
+         "NomeBloco": "Bloco Parlamentar Pelo Brasil",
+         "NomeApelido": "BLPBR",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "598",
+        "UfParlamentar": "CE",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6350",
+           "NomeParlamentar": "Augusta Brito"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6351",
+           "NomeParlamentar": "Janaína Farias"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3102",
+           "DataInicio": "2026-04-02"
+          },
+          {
+           "CodigoExercicio": "3083",
+           "DataInicio": "2025-02-01",
+           "DataFim": "2025-02-03",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3050",
+           "DataInicio": "2023-12-12",
+           "DataFim": "2023-12-13",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3035",
+           "DataInicio": "2023-02-01",
+           "DataFim": "2023-02-02",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6295",
+        "CodigoPublicoNaLegAtual": "945",
+        "NomeParlamentar": "Carlos Fávaro",
+        "NomeCompletoParlamentar": "Carlos Henrique Baqueta Fávaro",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6295.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6295",
+        "EmailParlamentar": "sen.carlosfavaro@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036408",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSD",
+        "UfParlamentar": "MT",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "592",
+        "UfParlamentar": "MT",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6304",
+           "NomeParlamentar": "Margareth Buzetti"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6305",
+           "NomeParlamentar": "José Lacerda"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3100",
+           "DataInicio": "2026-03-31"
+          },
+          {
+           "CodigoExercicio": "3098",
+           "DataInicio": "2026-03-27",
+           "DataFim": "2026-03-30",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3092",
+           "DataInicio": "2025-11-13",
+           "DataFim": "2025-11-14",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3084",
+           "DataInicio": "2025-02-01",
+           "DataFim": "2025-02-02",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3079",
+           "DataInicio": "2024-12-18",
+           "DataFim": "2024-12-22",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3077",
+           "DataInicio": "2024-12-03",
+           "DataFim": "2024-12-04",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3048",
+           "DataInicio": "2023-12-12",
+           "DataFim": "2023-12-20",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3046",
+           "DataInicio": "2023-11-22",
+           "DataFim": "2023-11-23",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "3088",
+           "DataInicio": "2023-02-01",
+           "DataFim": "2023-02-02",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "2993",
+           "DataInicio": "2022-10-06",
+           "DataFim": "2023-01-01",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          },
+          {
+           "CodigoExercicio": "2960",
+           "DataInicio": "2020-12-15",
+           "DataFim": "2022-06-07",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5936",
+        "CodigoPublicoNaLegAtual": "949",
+        "NomeParlamentar": "Carlos Portinho",
+        "NomeCompletoParlamentar": "Carlos Francisco Portinho",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5936",
+        "EmailParlamentar": "sen.carlosportinho@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036640",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036613",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PL",
+        "UfParlamentar": "RJ",
+        "Bloco": {
+         "CodigoBloco": "357",
+         "NomeBloco": "Bloco Parlamentar Vanguarda",
+         "NomeApelido": "BLVANG",
+         "DataCriacao": "2025-02-03"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "545",
+        "UfParlamentar": "RJ",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "1º Suplente",
+        "Titular": {
+         "DescricaoParticipacao": "Titular",
+         "CodigoParlamentar": "751",
+         "NomeParlamentar": "Arolde de Oliveira"
+        },
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5934",
+           "NomeParlamentar": "Renata Guerra"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2959",
+           "DataInicio": "2020-11-03"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5990",
+        "CodigoPublicoNaLegAtual": "843",
+        "NomeParlamentar": "Carlos Viana",
+        "NomeCompletoParlamentar": "Carlos Alberto Dias Viana",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5990.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5990",
+        "EmailParlamentar": "sen.carlosviana@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33033100",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33033116",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSD",
+        "UfParlamentar": "MG",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "563",
+        "UfParlamentar": "MG",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5991",
+           "NomeParlamentar": "Castellar Neto"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5992",
+           "NomeParlamentar": "Danilo Martins de Oliveira"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3073",
+           "DataInicio": "2024-11-16"
+          },
+          {
+           "CodigoExercicio": "2892",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2024-07-17",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "470",
+        "CodigoPublicoNaLegAtual": "815",
+        "NomeParlamentar": "Chico Rodrigues",
+        "NomeCompletoParlamentar": "Francisco de Assis Rodrigues",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador470.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/470",
+        "EmailParlamentar": "sen.chicorodrigues@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33032281",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSB",
+        "UfParlamentar": "RR",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "577",
+        "UfParlamentar": "RR",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6023",
+           "NomeParlamentar": "Pedro Arthur"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6024",
+           "NomeParlamentar": "Onésimo Cruz"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2965",
+           "DataInicio": "2021-02-18"
+          },
+          {
+           "CodigoExercicio": "2905",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2020-10-20",
+           "SiglaCausaAfastamento": "LP ",
+           "DescricaoCausaAfastamento": "Licença Particular"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5973",
+        "CodigoPublicoNaLegAtual": "825",
+        "NomeParlamentar": "Cid Gomes",
+        "NomeCompletoParlamentar": "Cid Ferreira Gomes",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5973",
+        "UrlPaginaParticular": "https://cidgomes.com.br/",
+        "EmailParlamentar": "sen.cidgomes@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036460",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036399",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSB",
+        "UfParlamentar": "CE",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "556",
+        "UfParlamentar": "CE",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5971",
+           "NomeParlamentar": "Prisco Bezerra"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5972",
+           "NomeParlamentar": "Julio Ventura"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3006",
+           "DataInicio": "2023-01-04"
+          },
+          {
+           "CodigoExercicio": "2953",
+           "DataInicio": "2020-04-11",
+           "DataFim": "2022-09-05",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          },
+          {
+           "CodigoExercicio": "2895",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2019-12-11",
+           "SiglaCausaAfastamento": "LP ",
+           "DescricaoCausaAfastamento": "Licença Particular"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "739",
+        "CodigoPublicoNaLegAtual": "811",
+        "NomeParlamentar": "Ciro Nogueira",
+        "NomeCompletoParlamentar": "Ciro Nogueira Lima Filho",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/739",
+        "UrlPaginaParticular": "http://cironogueira.com.br",
+        "EmailParlamentar": "sen.cironogueira@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036187",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036188",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036183",
+           "OrdemPublicacao": "3",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PP",
+        "UfParlamentar": "PI",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "524",
+        "UfParlamentar": "PI",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5898",
+           "NomeParlamentar": "Eliane Nogueira"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5900",
+           "NomeParlamentar": "Gil Paraibano"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3004",
+           "DataInicio": "2022-12-30"
+          },
+          {
+           "CodigoExercicio": "2896",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2021-07-27",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6337",
+        "CodigoPublicoNaLegAtual": "873",
+        "NomeParlamentar": "Cleitinho",
+        "NomeCompletoParlamentar": "Cleiton Gontijo de Azevedo",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6337.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6337",
+        "EmailParlamentar": "sen.cleitinho@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33033811",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "REPUBLICANOS",
+        "UfParlamentar": "MG",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "603",
+        "UfParlamentar": "MG",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6360",
+           "NomeParlamentar": "Alex Diniz"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6361",
+           "NomeParlamentar": "Wander de Souza"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3034",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "475",
+        "CodigoPublicoNaLegAtual": "867",
+        "NomeParlamentar": "Confúcio Moura",
+        "NomeCompletoParlamentar": "Confúcio Aires Moura",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador475.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/475",
+        "UrlPaginaParticular": "https://senadorconfucio.com.br/",
+        "EmailParlamentar": "sen.confuciomoura@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33032470",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33032163",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "MDB",
+        "UfParlamentar": "RO",
+        "Bloco": {
+         "CodigoBloco": "358",
+         "NomeBloco": "Bloco Parlamentar Democracia",
+         "NomeApelido": "BLDEM",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "575",
+        "UfParlamentar": "RO",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6019",
+           "NomeParlamentar": "Maria Eliza"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6020",
+           "NomeParlamentar": "Carlos Milton Morais"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2974",
+           "DataInicio": "2022-01-25"
+          },
+          {
+           "CodigoExercicio": "2897",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2021-09-24",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "6335",
+        "CodigoPublicoNaLegAtual": "866",
+        "NomeParlamentar": "Damares Alves",
+        "NomeCompletoParlamentar": "Damares Regina Alves",
+        "SexoParlamentar": "Feminino",
+        "FormaTratamento": "Senadora ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6335.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
+        "EmailParlamentar": "sen.damaresalves@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33033265",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "REPUBLICANOS",
+        "UfParlamentar": "DF",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "599",
+        "UfParlamentar": "DF",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6352",
+           "NomeParlamentar": "Manoel Arruda"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6353",
+           "NomeParlamentar": "Pastor Egmar"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3018",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5998",
+        "CodigoPublicoNaLegAtual": "820",
+        "NomeParlamentar": "Daniella Ribeiro",
+        "NomeCompletoParlamentar": "Daniella Velloso Borges Ribeiro",
+        "SexoParlamentar": "Feminino",
+        "FormaTratamento": "Senadora ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5998.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5998",
+        "EmailParlamentar": "sen.daniellaribeiro@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036788",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036790",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PP",
+        "UfParlamentar": "PB",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "565",
+        "UfParlamentar": "PB",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5996",
+           "NomeParlamentar": "Diego Tavares"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5997",
+           "NomeParlamentar": "Nailde Panta"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2964",
+           "DataInicio": "2021-01-22"
+          },
+          {
+           "CodigoExercicio": "2898",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2020-09-23",
+           "SiglaCausaAfastamento": "LP ",
+           "DescricaoCausaAfastamento": "Licença Particular"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "3830",
+        "CodigoPublicoNaLegAtual": "834",
+        "NomeParlamentar": "Davi Alcolumbre",
+        "NomeCompletoParlamentar": "David Samuel Alcolumbre Tobelem",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3830.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3830",
+        "EmailParlamentar": "sen.davialcolumbre@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036717",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036720",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "UNIÃO",
+        "UfParlamentar": "AP",
+        "Bloco": {
+         "CodigoBloco": "358",
+         "NomeBloco": "Bloco Parlamentar Democracia",
+         "NomeApelido": "BLDEM",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "618",
+        "UfParlamentar": "AP",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5569",
+           "NomeParlamentar": "Josiel"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6347",
+           "NomeParlamentar": "Breno"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3021",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5793",
+        "CodigoPublicoNaLegAtual": "893",
+        "NomeParlamentar": "Dr. Hiran",
+        "NomeCompletoParlamentar": "Hiran Manuel Gonçalves da Silva",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5793.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5793",
+        "EmailParlamentar": "sen.drhiran@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036251",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PP",
+        "UfParlamentar": "RR",
+        "Bloco": {
+         "CodigoBloco": "346",
+         "NomeBloco": "Bloco Parlamentar Aliança",
+         "NomeApelido": "BLALIANÇA",
+         "DataCriacao": "2023-03-20"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "611",
+        "UfParlamentar": "RR",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6378",
+           "NomeParlamentar": "Jr Rodrigues"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6379",
+           "NomeParlamentar": "Aline Rezende"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3027",
+           "DataInicio": "2023-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5906",
+        "CodigoPublicoNaLegAtual": "907",
+        "NomeParlamentar": "Dra. Eudócia",
+        "NomeCompletoParlamentar": "Eudocia Maria Holanda de Araujo Caldas",
+        "SexoParlamentar": "Feminino",
+        "FormaTratamento": "Senadora ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5906.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5906",
+        "EmailParlamentar": "sen.draeudocia@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036083",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSDB",
+        "UfParlamentar": "AL",
+        "Bloco": {
+         "CodigoBloco": "358",
+         "NomeBloco": "Bloco Parlamentar Democracia",
+         "NomeApelido": "BLDEM",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "537",
+        "UfParlamentar": "AL",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "1º Suplente",
+        "Titular": {
+         "DescricaoParticipacao": "Titular",
+         "CodigoParlamentar": "5905",
+         "NomeParlamentar": "Rodrigo Cunha"
+        },
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5907",
+           "NomeParlamentar": "Henrique Arruda"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3081",
+           "DataInicio": "2024-12-29"
+          },
+          {
+           "CodigoExercicio": "2978",
+           "DataInicio": "2022-05-24",
+           "DataFim": "2022-09-21",
+           "SiglaCausaAfastamento": "RET",
+           "DescricaoCausaAfastamento": "Retorno do titular"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "4994",
+        "CodigoPublicoNaLegAtual": "802",
+        "NomeParlamentar": "Eduardo Braga",
+        "NomeCompletoParlamentar": "Carlos Eduardo de Souza Braga",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
+        "EmailParlamentar": "sen.eduardobraga@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036230",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "MDB",
+        "UfParlamentar": "AM",
+        "Bloco": {
+         "CodigoBloco": "358",
+         "NomeBloco": "Bloco Parlamentar Democracia",
+         "NomeApelido": "BLDEM",
+         "DataCriacao": "2025-02-18"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "521",
+        "UfParlamentar": "AM",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "5038",
+           "NomeParlamentar": "Sandra Braga"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "5935",
+           "NomeParlamentar": "Miguel Biango"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2893",
+           "DataInicio": "2019-02-01"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "3777",
+        "CodigoPublicoNaLegAtual": "872",
+        "NomeParlamentar": "Eduardo Gomes",
+        "NomeCompletoParlamentar": "Carlos Eduardo Torres Gomes",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/3777",
+        "EmailParlamentar": "sen.eduardogomes@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036349",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33036352",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PL",
+        "UfParlamentar": "TO",
+        "Bloco": {
+         "CodigoBloco": "357",
+         "NomeBloco": "Bloco Parlamentar Vanguarda",
+         "NomeApelido": "BLVANG",
+         "DataCriacao": "2025-02-03"
+        },
+        "MembroMesa": "Sim",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "568",
+        "UfParlamentar": "TO",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6005",
+           "NomeParlamentar": "Siqueira Campos"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6006",
+           "NomeParlamentar": "Ogari Pacheco"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "2998",
+           "DataInicio": "2022-11-11"
+          },
+          {
+           "CodigoExercicio": "2947",
+           "DataInicio": "2019-08-15",
+           "DataFim": "2022-07-18",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)",
+           "DataLeitura": "2019-08-15"
+          },
+          {
+           "CodigoExercicio": "2894",
+           "DataInicio": "2019-02-01",
+           "DataFim": "2019-07-12",
+           "SiglaCausaAfastamento": "AFO",
+           "DescricaoCausaAfastamento": "Afastamento do exercício",
+           "DataLeitura": "2019-07-12"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "4642",
+        "CodigoPublicoNaLegAtual": "878",
+        "NomeParlamentar": "Efraim Filho",
+        "NomeCompletoParlamentar": "Efraim de Araújo Morais Filho",
+        "SexoParlamentar": "Masculino",
+        "FormaTratamento": "Senador ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4642.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4642",
+        "EmailParlamentar": "sen.efraimfilho@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33035934",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          },
+          {
+           "NumeroTelefone": "33035931",
+           "OrdemPublicacao": "2",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PL",
+        "UfParlamentar": "PB",
+        "Bloco": {
+         "CodigoBloco": "357",
+         "NomeBloco": "Bloco Parlamentar Vanguarda",
+         "NomeApelido": "BLVANG",
+         "DataCriacao": "2025-02-03"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Não"
+       },
+       "Mandato": {
+        "CodigoMandato": "605",
+        "UfParlamentar": "PB",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "58",
+         "DataInicio": "2027-02-01",
+         "DataFim": "2031-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "CodigoParlamentar": "6366",
+           "NomeParlamentar": "André Amaral"
+          },
+          {
+           "DescricaoParticipacao": "2º Suplente",
+           "CodigoParlamentar": "6367",
+           "NomeParlamentar": "Erik Marinho"
+          }
+         ]
+        },
+        "Exercicios": {
+         "Exercicio": [
+          {
+           "CodigoExercicio": "3071",
+           "DataInicio": "2024-10-18"
+          },
+          {
+           "CodigoExercicio": "3009",
+           "DataInicio": "2023-02-01",
+           "DataFim": "2024-06-19",
+           "SiglaCausaAfastamento": "LCS",
+           "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "IdentificacaoParlamentar": {
+        "CodigoParlamentar": "5718",
+        "CodigoPublicoNaLegAtual": "806",
+        "NomeParlamentar": "Eliziane Gama",
+        "NomeCompletoParlamentar": "Eliziane Pereira Gama Melo",
+        "SexoParlamentar": "Feminino",
+        "FormaTratamento": "Senadora ",
+        "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg",
+        "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5718",
+        "EmailParlamentar": "sen.elizianegama@senado.leg.br",
+        "Telefones": {
+         "Telefone": [
+          {
+           "NumeroTelefone": "33036741",
+           "OrdemPublicacao": "1",
+           "IndicadorFax": "Não"
+          }
+         ]
+        },
+        "SiglaPartidoParlamentar": "PSD",
+        "UfParlamentar": "MA",
+        "Bloco": {
+         "CodigoBloco": "335",
+         "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+         "NomeApelido": "BLPRD",
+         "DataCriacao": "2023-02-01"
+        },
+        "MembroMesa": "Não",
+        "MembroLideranca": "Sim"
+       },
+       "Mandato": {
+        "CodigoMandato": "542",
+        "UfParlamentar": "MA",
+        "PrimeiraLegislaturaDoMandato": {
+         "NumeroLegislatura": "56",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2023-01-31"
+        },
+        "SegundaLegislaturaDoMandato": {
+         "NumeroLegislatura": "57",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2027-01-31"
+        },
+        "DescricaoParticipacao": "Titular",
+        "Suplentes": {
+         "Suplente": [
+          {
+           "DescricaoParticipacao": "1º Suplente",
+           "Codigo
