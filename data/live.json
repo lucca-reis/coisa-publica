@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-11-30T04:58-03:00",
+ "atualizado": "2026-11-30T18:16-03:00",
  "camara": [
-  {
-   "id": 83111,
-   "inicio": "2026-12-01T11:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias\r\n Homenagem aos homenagem aos Agentes Comunitários de Saúde e aos Agentes de Combate às Endemias",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": 83195,
    "inicio": "2026-12-09T09:00-03:00",
@@ -28,16 +18,6 @@
    "situacao": "Agendada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP\r\n Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83239,
-   "inicio": "2026-12-01T09:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Diploma Mulher-Cidadã Carlota Pereira de Queirós",
    "video": null,
    "aoVivo": false
   },
@@ -159,6 +139,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "602932",
+   "inicio": "2026-12-03T11:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DELIBERATIVA EXTRAORDINÁRIA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
