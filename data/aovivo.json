@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-02T13:21Z",
+ "atualizado": "2026-12-02T13:26Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h16",
+   "video": "https://www.youtube.com/watch?v=utG3YNTVAM8"
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -24,6 +34,16 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CME",
+   "nome": "Comissão de Minas e Energia",
+   "tipo": "Comissão de Minas e Energia",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h25",
+   "video": null
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CSAUDE",
    "nome": "Comissão de Saúde",
    "tipo": "Comissão de Saúde",
@@ -34,32 +54,22 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CAPADR",
-   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
-   "desde": "9h",
-   "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CFFC",
-   "nome": "Comissão de Fiscalização Financeira e Controle",
-   "tipo": "Comissão de Fiscalização Financeira e Controle",
-   "descricao": "Reunião deliberativa: Discussão e votação do Relatório do Plano Anual de Fiscalização e Controle (PAFC 2026)",
-   "desde": "10h05",
-   "video": "https://www.youtube.com/watch?v=axgUCtLh3FM"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
    "tipo": "Comissão de Viação e Transportes",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h11",
    "video": "https://www.youtube.com/watch?v=4dbX0j37StU"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CPOVOS",
+   "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+   "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+   "descricao": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026",
+   "desde": "10h",
+   "video": null
   },
   {
    "casa": "senado",
