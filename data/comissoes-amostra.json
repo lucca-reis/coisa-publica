@@ -54,7 +54,7 @@
   }
  },
  "camara-membros": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&itens=200",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-12-02&itens=200",
   "resposta": {
    "dados": [
     {
@@ -106,15 +106,15 @@
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&itens=200"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-12-02&itens=200"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-12-02&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-11-30&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/orgaos/2001/membros?dataInicio=2026-12-02&pagina=1&itens=100"
     }
    ]
   }
@@ -125,7 +125,7 @@
    "ListaColegiados": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaColegiadosv2.xsd",
     "Metadados": {
-     "Versao": "30/11/2026 01:20:20",
+     "Versao": "01/12/2026 06:21:22",
      "VersaoServico": "2",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Obtém a Lista geral de Colegiados EM ATIVIDADE no Congresso Nacional."
@@ -178,7 +178,7 @@
    "ComissoesCongressoNacional": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/cn/ComissoesCongressoNacionalv3.xsd",
     "Metadados": {
-     "Versao": "30/11/2026 19:55:33",
+     "Versao": "02/12/2026 04:18:22",
      "VersaoServico": "3"
     },
     "Colegiados": {
@@ -252,17 +252,406 @@
   }
  },
  "senado-agenda": {
-  "url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20251130/20251130.json",
+  "url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20251202/20251231.json",
   "resposta": {
    "AgendaReuniao": {
     "Metadados": {
-     "Versao": "30/11/2026 19:55:59",
+     "Versao": "02/12/2026 04:18:50",
      "VersaoServico": "2",
      "DataVersaoServico": "2020-08-07",
      "DescricaoDataSet": "Agenda das Reuniões das Comissões no período informado."
     },
     "reunioes": {
-     "reuniao": []
+     "reuniao": [
+      {
+       "codigo": "14341",
+       "versao": "2026-10-29T16:52:48.822",
+       "descricao": "11ª, Reunião - Semipresencial",
+       "titulo": "11ª Reunião Semipresencial",
+       "colegiadoCriador": {
+        "codigo": "2816",
+        "sigla": "CTCIVIL",
+        "nome": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
+        "siglaCasa": "SF",
+        "codigoTipo": "24",
+        "descricaoTipo": "Comissão Temporária Interna",
+        "materiasOriginadoras": [
+         "…",
+         "…"
+        ]
+       },
+       "dataInicio": "2025-12-18T10:00:00.000",
+       "dataInicioFormatadaComObsHorario": "18/12/2025 às 10h",
+       "isExibirNoPortal": "true",
+       "confirmada": "false",
+       "realizada": "false",
+       "foiAgendadaAposTerSidoSuspensa": "false",
+       "codigoSituacao": "2",
+       "situacao": "Não Realizada",
+       "status": "Cancelada",
+       "descricaoDeNaoRealizacao": "Cancelada",
+       "secreta": "false",
+       "local": "Anexo II, Ala Senador Alexandre Costa, Plenário nº 3",
+       "numReuniao": "11",
+       "urlUltimaPautaSimplesPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/e4b8a447-28b0-4bde-9181-8c6c2a7e6ad9",
+       "urlUltimaPautaCheiaPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/7ea3c279-217c-4270-8c59-d26f7c570d16",
+       "idUltimaPublicacaoPautaSimples": "e4b8a447-28b0-4bde-9181-8c6c2a7e6ad9",
+       "tipoPresenca": "Semipresencial",
+       "continuacaoCancelada": "false",
+       "tipo": {
+        "codigo": "5",
+        "descricao": "Reunião",
+        "sigla": "REU"
+       },
+       "sessaoLegislativa": {
+        "codigo": "873",
+        "numeroLegislatura": "57",
+        "numero": "3",
+        "descricao": "57a. Legislatura (2025) - 3a. Sessão Legislativa Ordinária",
+        "inicio": "2025-02-03",
+        "fim": "2025-12-22"
+       },
+       "permitePresencaApp": "true",
+       "permiteVotacaoSemPresencaFisica": "true",
+       "possuiVotacaoSecreta": "false",
+       "dataReuniao": [
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…",
+         "motivo": "…",
+         "rotuloDivulgacao": "…"
+        },
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        }
+       ],
+       "colegiados": {
+        "codigo": "2816",
+        "nome": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
+        "sigla": "CTCIVIL",
+        "siglaCasa": "SF",
+        "codigoTipoColegiado": "24",
+        "nomeTipoColegiado": "Comissão Temporária Interna",
+        "numeroReuniao": "11",
+        "isSubcomissao": "false",
+        "composicaoPublica": "true",
+        "publicoPortal": "true"
+       },
+       "partes": {
+        "codigo": "18527",
+        "nome": "Deliberativa",
+        "codigoTipo": "2",
+        "descricaoTipo": "Deliberativa",
+        "sequencial": "1",
+        "sequencialFormatado": "1ª PARTE",
+        "isDeliberativa": "true",
+        "itens": [
+         "…",
+         "…",
+         "…"
+        ]
+       },
+       "videos": {
+        "codigo": "7617",
+        "ordem": "1",
+        "url": "https://www.youtube.com/watch?v=tPW8Njsjbwg",
+        "titulo": "11ª Reunião da Comssão (Delberativa) – 18/12/25",
+        "dataHoraReuniao": "2025-12-18T10:00:00.000"
+       },
+       "localReuniao": {
+        "codigo": "2",
+        "descricao": "Anexo II, Ala Senador Alexandre Costa, Plenário nº 3",
+        "ordem": "3",
+        "suportaSve": "true"
+       }
+      },
+      {
+       "codigo": "14348",
+       "versao": "2026-10-29T16:52:45.818",
+       "descricao": "62ª, Extraordinária - Semipresencial",
+       "titulo": "62ª Reunião Extraordinária Semipresencial",
+       "colegiadoCriador": {
+        "codigo": "47",
+        "sigla": "CE",
+        "nome": "Comissão de Educação e Cultura",
+        "siglaCasa": "SF",
+        "codigoTipo": "21",
+        "descricaoTipo": "Comissão Permanente"
+       },
+       "dataInicio": "2025-12-18T09:00:00.000",
+       "dataInicioFormatadaComObsHorario": "18/12/2025 às 09h",
+       "isExibirNoPortal": "true",
+       "confirmada": "false",
+       "realizada": "true",
+       "foiAgendadaAposTerSidoSuspensa": "false",
+       "codigoSituacao": "6",
+       "situacao": "Realizada",
+       "status": "Realizada",
+       "secreta": "false",
+       "local": "Anexo II, Ala Senador Nilo Coelho, Plenário nº 6",
+       "numReuniao": "62",
+       "linkECidadania": "https://www12.senado.leg.br/ecidadania/visualizacaoaudiencia?id=37366",
+       "urlUltimaPautaSimplesPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/5984a34f-1ef9-4165-aeab-cf4a601ccd13",
+       "urlUltimaPautaCheiaPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/1a00911e-7530-4fe5-8114-2b4d65f1c268",
+       "urlUltimoResultadoPublicado": "https://legis.senado.leg.br/sdleg-getter/documento/download/415314a2-acb5-4961-b98b-45316f488fde",
+       "urlUltimaAtaPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/068beff1-45d1-4a59-892d-dd9c8be1d109?rendition_principal",
+       "urlUltimaAtaPublicadaDiario": "http://legis.senado.leg.br/diarios/BuscaDiario?tipDiario=1&datDiario=03/03/2026&paginaDireta=54&indSuplemento=sim&codSuplemento=A",
+       "idUltimaPublicacaoPautaSimples": "5984a34f-1ef9-4165-aeab-cf4a601ccd13",
+       "idUltimaPublicacaoResultado": "415314a2-acb5-4961-b98b-45316f488fde",
+       "idUltimaPublicacaoAta": "068beff1-45d1-4a59-892d-dd9c8be1d109",
+       "tipoPresenca": "Semipresencial",
+       "continuacaoCancelada": "false",
+       "tipo": {
+        "codigo": "2",
+        "descricao": "Extraordinária",
+        "sigla": "EXT"
+       },
+       "sessaoLegislativa": {
+        "codigo": "873",
+        "numeroLegislatura": "57",
+        "numero": "3",
+        "descricao": "57a. Legislatura (2025) - 3a. Sessão Legislativa Ordinária",
+        "inicio": "2025-02-03",
+        "fim": "2025-12-22"
+       },
+       "permitePresencaApp": "true",
+       "permiteVotacaoSemPresencaFisica": "true",
+       "possuiVotacaoSecreta": "false",
+       "presidente": {
+        "codigo": "6338",
+        "nome": "Maria Teresa Leitão de Melo",
+        "nomeParlamentar": "Teresa Leitão",
+        "sexo": "F",
+        "cargo": "Senadora",
+        "nomeComCargo": "Senadora Teresa Leitão",
+        "nomeComCargoResumido": "Sen. Teresa Leitão",
+        "casa": "SF",
+        "ufPartido": "PE",
+        "siglaPartido": "PT",
+        "partido": "Partido dos Trabalhadores",
+        "urlFoto": "https://www.senado.gov.br/senadores/img/fotos-oficiais/senador6338.jpg",
+        "urlPagina": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
+        "isSenador": "true",
+        "isDeputado": "false",
+        "data": "2025-12-18T00:00:00.000",
+        "liderancas": [
+         "…",
+         "…"
+        ]
+       },
+       "dataReuniao": [
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        },
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        },
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        }
+       ],
+       "colegiados": {
+        "codigo": "47",
+        "nome": "Comissão de Educação e Cultura",
+        "sigla": "CE",
+        "siglaCasa": "SF",
+        "codigoTipoColegiado": "21",
+        "nomeTipoColegiado": "Comissão Permanente",
+        "numeroReuniao": "62",
+        "isSubcomissao": "false",
+        "composicaoPublica": "true",
+        "publicoPortal": "true"
+       },
+       "partes": {
+        "codigo": "18518",
+        "nome": "Audiência Pública Interativa",
+        "codigoTipo": "1",
+        "descricaoTipo": "Audiência Pública Interativa",
+        "sequencial": "1",
+        "sequencialFormatado": "1ª PARTE",
+        "isDeliberativa": "false",
+        "evento": {
+         "codigo": "…",
+         "finalidade": "…",
+         "isPublicado": "…",
+         "isRealizado": "…",
+         "observacoes": "…",
+         "resultadoTexto": "…",
+         "convidados": "…",
+         "participantes": "…",
+         "domasRelacionados": "…"
+        }
+       },
+       "videos": {
+        "codigo": "7618",
+        "ordem": "1",
+        "url": "https://www.youtube.com/watch?v=RWuuuA59AHY",
+        "dataHoraReuniao": "2025-12-18T09:00:00.000"
+       },
+       "localReuniao": {
+        "codigo": "3",
+        "descricao": "Anexo II, Ala Senador Nilo Coelho, Plenário nº 6",
+        "ordem": "22",
+        "suportaSve": "true"
+       }
+      },
+      {
+       "codigo": "14360",
+       "versao": "2026-10-29T16:52:29.685",
+       "descricao": "61ª, Extraordinária - Semipresencial",
+       "titulo": "61ª Reunião Extraordinária Semipresencial",
+       "colegiadoCriador": {
+        "codigo": "47",
+        "sigla": "CE",
+        "nome": "Comissão de Educação e Cultura",
+        "siglaCasa": "SF",
+        "codigoTipo": "21",
+        "descricaoTipo": "Comissão Permanente"
+       },
+       "dataInicio": "2025-12-17T16:30:00.000",
+       "dataInicioFormatadaComObsHorario": "17/12/2025 às 16h30",
+       "isExibirNoPortal": "true",
+       "confirmada": "false",
+       "realizada": "true",
+       "foiAgendadaAposTerSidoSuspensa": "false",
+       "codigoSituacao": "6",
+       "situacao": "Realizada",
+       "status": "Realizada",
+       "secreta": "false",
+       "local": "Anexo II, Ala Senador Alexandre Costa, Plenário nº 15",
+       "numReuniao": "61",
+       "urlUltimaPautaSimplesPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/20d74cba-7fa5-491b-bf85-b0cee86b20e2",
+       "urlUltimaPautaCheiaPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/ff0aa89a-2dcb-4a52-8da8-b5d8b74c24b0",
+       "urlUltimoResultadoPublicado": "https://legis.senado.leg.br/sdleg-getter/documento/download/c1c840d4-d216-4e32-a659-9d7113b1c2b8",
+       "urlUltimaAtaPublicada": "https://legis.senado.leg.br/sdleg-getter/documento/download/9165d364-fc84-4d2e-8aeb-ba1ff8f74a57?rendition_principal",
+       "urlUltimaAtaPublicadaDiario": "http://legis.senado.leg.br/diarios/BuscaDiario?tipDiario=1&datDiario=03/03/2026&paginaDireta=53&indSuplemento=sim&codSuplemento=A",
+       "idUltimaPublicacaoPautaSimples": "20d74cba-7fa5-491b-bf85-b0cee86b20e2",
+       "idUltimaPublicacaoResultado": "c1c840d4-d216-4e32-a659-9d7113b1c2b8",
+       "idUltimaPublicacaoAta": "9165d364-fc84-4d2e-8aeb-ba1ff8f74a57",
+       "tipoPresenca": "Semipresencial",
+       "continuacaoCancelada": "false",
+       "tipo": {
+        "codigo": "2",
+        "descricao": "Extraordinária",
+        "sigla": "EXT"
+       },
+       "sessaoLegislativa": {
+        "codigo": "873",
+        "numeroLegislatura": "57",
+        "numero": "3",
+        "descricao": "57a. Legislatura (2025) - 3a. Sessão Legislativa Ordinária",
+        "inicio": "2025-02-03",
+        "fim": "2025-12-22"
+       },
+       "permitePresencaApp": "true",
+       "permiteVotacaoSemPresencaFisica": "true",
+       "possuiVotacaoSecreta": "false",
+       "presidente": {
+        "codigo": "6338",
+        "nome": "Maria Teresa Leitão de Melo",
+        "nomeParlamentar": "Teresa Leitão",
+        "sexo": "F",
+        "cargo": "Senadora",
+        "nomeComCargo": "Senadora Teresa Leitão",
+        "nomeComCargoResumido": "Sen. Teresa Leitão",
+        "casa": "SF",
+        "ufPartido": "PE",
+        "siglaPartido": "PT",
+        "partido": "Partido dos Trabalhadores",
+        "urlFoto": "https://www.senado.gov.br/senadores/img/fotos-oficiais/senador6338.jpg",
+        "urlPagina": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
+        "isSenador": "true",
+        "isDeputado": "false",
+        "data": "2025-12-17T00:00:00.000",
+        "liderancas": [
+         "…",
+         "…"
+        ]
+       },
+       "dataReuniao": [
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        },
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        },
+        {
+         "codigo": "…",
+         "dataEvento": "…",
+         "codigoSituacao": "…",
+         "descricaoSituacao": "…",
+         "realizada": "…"
+        }
+       ],
+       "colegiados": {
+        "codigo": "47",
+        "nome": "Comissão de Educação e Cultura",
+        "sigla": "CE",
+        "siglaCasa": "SF",
+        "codigoTipoColegiado": "21",
+        "nomeTipoColegiado": "Comissão Permanente",
+        "numeroReuniao": "61",
+        "isSubcomissao": "false",
+        "composicaoPublica": "true",
+        "publicoPortal": "true"
+       },
+       "partes": {
+        "codigo": "18538",
+        "nome": "Reunião de Trabalho",
+        "codigoTipo": "4",
+        "descricaoTipo": "Reunião de Trabalho",
+        "sequencial": "1",
+        "sequencialFormatado": "1ª PARTE",
+        "isDeliberativa": "false",
+        "evento": {
+         "codigo": "…",
+         "finalidade": "…",
+         "isPublicado": "…",
+         "isRealizado": "…",
+         "resultadoTexto": "…"
+        }
+       },
+       "videos": {
+        "codigo": "7615",
+        "ordem": "1",
+        "url": "https://www.youtube.com/live/1vHTTBpFsjY?si=1zaq-nEh0bRmWC2M",
+        "dataHoraReuniao": "2025-12-17T16:30:00.000"
+       },
+       "localReuniao": {
+        "codigo": "7",
+        "descricao": "Anexo II, Ala Senador Alexandre Costa, Plenário nº 15",
+        "ordem": "15",
+        "suportaSve": "true"
+       }
+      }
+     ]
     }
    }
   }
