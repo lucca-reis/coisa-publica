@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T18:29Z",
+ "atualizado": "2026-12-02T18:35Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "15h05",
    "video": "https://www.youtube.com/watch?v=87Fnj_JqRa0"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CCOM",
-   "nome": "Comissão de Comunicação",
-   "tipo": "Comissão de Comunicação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "15h01",
-   "video": "https://www.youtube.com/watch?v=PC9KTr9Eub4"
   },
   {
    "casa": "camara",
