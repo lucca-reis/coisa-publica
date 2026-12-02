@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:07Z",
+ "atualizado": "2026-12-02T14:12Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "Audiência pública: A integridade algorítmica, a publicidade político-eleitoral e os procedimentos de moderação de conteúdo nas plataformas digitais.",
    "desde": "10h02",
    "video": "https://www.youtube.com/watch?v=NRbpqSF2Ibo"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CCJC",
-   "nome": "Comissão de Constituição e Justiça e de Cidadania",
-   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "11h05",
-   "video": "https://www.youtube.com/watch?v=RXYCnOPmviw"
   },
   {
    "casa": "camara",
