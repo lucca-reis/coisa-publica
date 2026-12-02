@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:46Z",
+ "atualizado": "2026-12-02T13:47Z",
  "itens": [
   {
    "casa": "camara",
@@ -59,7 +59,27 @@
    "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
    "descricao": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026",
    "desde": "10h",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=vZ2DLU87Uts"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CEsp",
+   "nome": "Comissão de Esporte",
+   "tipo": "Comissão de Esporte",
+   "descricao": "CEsp analisa atividade física pelo SUS para prevenir o câncer",
+   "desde": "10h30",
+   "video": "https://www.youtube.com/watch?v=mequQJUJ5Rw"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "tipo": "Comissão de Educação e Cultura",
+   "descricao": "CE analisa cursinhos populares e Estatuto da Pessoa com Obesidade",
+   "desde": "10h30",
+   "video": "https://www.youtube.com/watch?v=f4pEUL5Nn_c"
   },
   {
    "casa": "senado",
