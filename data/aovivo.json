@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-02T15:25Z",
+ "atualizado": "2026-12-02T15:30Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CCTI",
-   "nome": "Comissão de Ciência, Tecnologia e Inovação",
-   "tipo": "Comissão de Ciência, Tecnologia e Inovação",
-   "descricao": "Audiência pública: A integridade algorítmica, a publicidade político-eleitoral e os procedimentos de moderação de conteúdo nas plataformas digitais.",
-   "desde": "10h02",
-   "video": "https://www.youtube.com/watch?v=NRbpqSF2Ibo"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -24,22 +14,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CAPADR",
-   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "sigla": "CCTI",
+   "nome": "Comissão de Ciência, Tecnologia e Inovação",
+   "tipo": "Comissão de Ciência, Tecnologia e Inovação",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h40",
-   "video": "https://www.youtube.com/watch?v=s-hP7qRGHg4"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CMULHER",
-   "nome": "Comissão de Defesa dos Direitos da Mulher",
-   "tipo": "Comissão de Defesa dos Direitos da Mulher",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "11h50",
-   "video": "https://www.youtube.com/watch?v=Ft9T0OPcywc"
+   "desde": "12h21",
+   "video": "https://www.youtube.com/watch?v=JA8YdDLKIe0"
   }
  ]
 }
