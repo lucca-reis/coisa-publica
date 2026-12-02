@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:15Z",
+ "atualizado": "2026-12-02T13:21Z",
  "itens": [
   {
    "casa": "camara",
@@ -14,12 +14,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação",
-   "tipo": "Comissão de Educação",
-   "descricao": "Mesa redonda: Discussão da pauta e assuntos internos",
-   "desde": "9h30",
-   "video": null
+   "sigla": "CINDRE",
+   "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
+   "tipo": "Comissão de Integração Nacional e Desenvolvimento Regional",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h11",
+   "video": "https://www.youtube.com/watch?v=wrlMtFHdnt8"
   },
   {
    "casa": "camara",
@@ -50,6 +50,26 @@
    "descricao": "Reunião deliberativa: Discussão e votação do Relatório do Plano Anual de Fiscalização e Controle (PAFC 2026)",
    "desde": "10h05",
    "video": "https://www.youtube.com/watch?v=axgUCtLh3FM"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CVT",
+   "nome": "Comissão de Viação e Transportes",
+   "tipo": "Comissão de Viação e Transportes",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h11",
+   "video": "https://www.youtube.com/watch?v=4dbX0j37StU"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CCT",
+   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "descricao": "CCT analisa política industrial e regras para uso de drones",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=lqUlYnpQ-50"
   },
   {
    "casa": "senado",
