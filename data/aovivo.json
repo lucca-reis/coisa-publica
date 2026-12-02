@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T12:08Z",
+ "atualizado": "2026-12-02T12:14Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
    "desde": "9h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CCJ",
+   "nome": "Comissão de Constituição, Justiça e Cidadania",
+   "tipo": "Comissão de Constituição, Justiça e Cidadania",
+   "descricao": "CCJ analisa regras da engenharia e qualidade do ar como direito fundamental",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=5yiZlZPCmCI"
   }
  ]
 }
