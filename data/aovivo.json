@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-02T12:34Z",
+ "atualizado": "2026-12-02T12:39Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Mesa redonda: Discussão da pauta e assuntos internos",
+   "desde": "9h30",
+   "video": null
+  },
   {
    "casa": "camara",
    "plenario": false,
