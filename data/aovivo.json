@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:47Z",
+ "atualizado": "2026-12-02T13:57Z",
  "itens": [
   {
    "casa": "camara",
@@ -60,6 +60,16 @@
    "descricao": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=vZ2DLU87Uts"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "10h30",
+   "video": "https://www.youtube.com/watch?v=snOboZJ3s1o"
   },
   {
    "casa": "senado",
