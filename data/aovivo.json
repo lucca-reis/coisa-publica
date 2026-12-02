@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-02T11:58Z",
- "itens": []
+ "atualizado": "2026-12-02T12:08Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
+   "desde": "9h",
+   "video": null
+  }
+ ]
 }
