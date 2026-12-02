@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T13:36Z",
+ "atualizado": "2026-12-02T13:46Z",
  "itens": [
   {
    "casa": "camara",
@@ -30,6 +30,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h25",
    "video": "https://www.youtube.com/watch?v=FOurHSbp3EE"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h40",
+   "video": "https://www.youtube.com/watch?v=s-hP7qRGHg4"
   },
   {
    "casa": "camara",
