@@ -50,26 +50,6 @@
    "descricao": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=vZ2DLU87Uts"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH analisa assédio no transporte público e cotas na residência médica",
-   "desde": "11h",
-   "video": "https://www.youtube.com/watch?v=VEV3gm6MQPA"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação e Cultura",
-   "tipo": "Comissão de Educação e Cultura",
-   "descricao": "CE analisa cursinhos populares e Estatuto da Pessoa com Obesidade",
-   "desde": "10h30",
-   "video": "https://www.youtube.com/watch?v=f4pEUL5Nn_c"
   }
  ]
 }
