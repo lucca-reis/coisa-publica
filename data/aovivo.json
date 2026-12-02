@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:53Z",
+ "atualizado": "2026-12-02T14:58Z",
  "itens": [
   {
    "casa": "camara",
@@ -44,22 +44,22 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CMULHER",
+   "nome": "Comissão de Defesa dos Direitos da Mulher",
+   "tipo": "Comissão de Defesa dos Direitos da Mulher",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "11h50",
+   "video": "https://www.youtube.com/watch?v=Ft9T0OPcywc"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CPOVOS",
    "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
    "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
    "descricao": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=vZ2DLU87Uts"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão especial",
-   "descricao": "",
-   "desde": "10h30",
-   "video": "https://www.youtube.com/watch?v=snOboZJ3s1o"
   },
   {
    "casa": "senado",
