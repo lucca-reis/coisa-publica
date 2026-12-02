@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T18:35Z",
+ "atualizado": "2026-12-02T18:40Z",
  "itens": [
   {
    "casa": "camara",
@@ -14,12 +14,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CDHMIR",
-   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "15h05",
-   "video": "https://www.youtube.com/watch?v=87Fnj_JqRa0"
+   "sigla": "CCULT",
+   "nome": "Comissão de Cultura",
+   "tipo": "Comissão de Cultura",
+   "descricao": "Outro evento: Manifesto Cultural: Samba, Voz da Cultura Negra",
+   "desde": "15h34",
+   "video": "https://www.youtube.com/watch?v=bm2S5W2_190"
   },
   {
    "casa": "camara",
