@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T17:21Z",
+ "atualizado": "2026-12-02T17:26Z",
  "itens": [
   {
    "casa": "camara",
@@ -14,12 +14,32 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CCULT",
+   "nome": "Comissão de Cultura",
+   "tipo": "Comissão de Cultura",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "14h22",
+   "video": "https://www.youtube.com/watch?v=ig-Dm07-c0k"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CMADS",
    "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
    "tipo": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "14h05",
    "video": "https://www.youtube.com/watch?v=Olc5KHjppSs"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão deliberativa ordinária",
+   "descricao": "",
+   "desde": "14h",
+   "video": null
   },
   {
    "casa": "senado",
