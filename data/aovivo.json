@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T17:26Z",
+ "atualizado": "2026-12-02T17:31Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,6 +40,16 @@
    "descricao": "",
    "desde": "14h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CSP",
+   "nome": "Comissão de Segurança Pública",
+   "tipo": "Comissão de Segurança Pública",
+   "descricao": "CSP analisa restrição a benefícios penais para reincidentes",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=DmQScx0gs5k"
   },
   {
    "casa": "senado",
