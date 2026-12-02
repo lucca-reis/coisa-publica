@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:22Z",
+ "atualizado": "2026-12-02T14:27Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,16 +40,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h40",
    "video": "https://www.youtube.com/watch?v=s-hP7qRGHg4"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CVT",
-   "nome": "Comissão de Viação e Transportes",
-   "tipo": "Comissão de Viação e Transportes",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h11",
-   "video": "https://www.youtube.com/watch?v=4dbX0j37StU"
   },
   {
    "casa": "camara",
