@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T19:42Z",
+ "atualizado": "2026-12-02T20:02Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Seminário: Regulamentação e implementação do Sistema Brasileiro de Comércio de Emissões (SBCE)",
    "desde": "14h15",
    "video": "https://www.youtube.com/watch?v=T5iS5GIS-J8"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Audiência pública: Ensino de Filosofia e Sociologia no Brasil: importância e desafios de implementação nas redes de ensino",
+   "desde": "16h51",
+   "video": "https://www.youtube.com/watch?v=_Nq0wVGrzXc"
   },
   {
    "casa": "camara",
