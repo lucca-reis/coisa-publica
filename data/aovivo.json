@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T12:14Z",
+ "atualizado": "2026-12-02T12:34Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
    "desde": "9h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CAS",
+   "nome": "Comissão de Assuntos Sociais",
+   "tipo": "Comissão de Assuntos Sociais",
+   "descricao": "CAS analisa regras para ultraprocessados nas escolas e vacina contra HPV",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=q00CP5iVbB8"
   },
   {
    "casa": "senado",
