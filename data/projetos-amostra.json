@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2660499",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660499",
-   "idDeputadoAutor": "74856",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/74856",
+   "idProposicao": "2660971",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660971",
+   "idDeputadoAutor": "220645",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220645",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Laura Carneiro",
-   "siglaPartidoAutor": "PSD",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36834",
-   "siglaUFAutor": "RJ",
+   "nomeAutor": "Erika Hilton",
+   "siglaPartidoAutor": "PSOL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
+   "siglaUFAutor": "SP",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
