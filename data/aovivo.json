@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:17Z",
+ "atualizado": "2026-12-02T14:22Z",
  "itens": [
   {
    "casa": "camara",
@@ -84,6 +84,16 @@
   {
    "casa": "senado",
    "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH analisa assédio no transporte público e cotas na residência médica",
+   "desde": "11h",
+   "video": "https://www.youtube.com/watch?v=VEV3gm6MQPA"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
    "sigla": "CEsp",
    "nome": "Comissão de Esporte",
    "tipo": "Comissão de Esporte",
@@ -100,16 +110,6 @@
    "descricao": "CE analisa cursinhos populares e Estatuto da Pessoa com Obesidade",
    "desde": "10h30",
    "video": "https://www.youtube.com/watch?v=f4pEUL5Nn_c"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CCT",
-   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
-   "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
-   "descricao": "CCT analisa política industrial e regras para uso de drones",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=lqUlYnpQ-50"
   },
   {
    "casa": "senado",
