@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-02T16:34Z",
- "itens": []
+ "atualizado": "2026-12-02T17:01Z",
+ "itens": [
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão plenária",
+   "descricao": "Anistia a partidos que não cumpriram as cotas de gênero e raça",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=nyPVrqoWpWY"
+  }
+ ]
 }
