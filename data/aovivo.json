@@ -1,6 +1,26 @@
 {
- "atualizado": "2026-12-02T17:01Z",
+ "atualizado": "2026-12-02T17:16Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CMADS",
+   "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+   "tipo": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "14h05",
+   "video": "https://www.youtube.com/watch?v=Olc5KHjppSs"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "tipo": "Comissão de Educação e Cultura",
+   "descricao": "CE debate impactos do casamento infantil",
+   "desde": "13h30",
+   "video": "https://www.youtube.com/watch?v=pcVtP_94OWE"
+  },
   {
    "casa": "stf",
    "plenario": true,
