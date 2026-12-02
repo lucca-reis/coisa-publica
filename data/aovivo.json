@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:48Z",
+ "atualizado": "2026-12-02T14:53Z",
  "itens": [
   {
    "casa": "camara",
@@ -74,32 +74,12 @@
   {
    "casa": "senado",
    "plenario": false,
-   "sigla": "CEsp",
-   "nome": "Comissão de Esporte",
-   "tipo": "Comissão de Esporte",
-   "descricao": "CEsp analisa atividade física pelo SUS para prevenir o câncer",
-   "desde": "10h30",
-   "video": "https://www.youtube.com/watch?v=mequQJUJ5Rw"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
    "sigla": "CE",
    "nome": "Comissão de Educação e Cultura",
    "tipo": "Comissão de Educação e Cultura",
    "descricao": "CE analisa cursinhos populares e Estatuto da Pessoa com Obesidade",
    "desde": "10h30",
    "video": "https://www.youtube.com/watch?v=f4pEUL5Nn_c"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CCJ",
-   "nome": "Comissão de Constituição, Justiça e Cidadania",
-   "tipo": "Comissão de Constituição, Justiça e Cidadania",
-   "descricao": "CCJ analisa regras da engenharia e qualidade do ar como direito fundamental",
-   "desde": "9h",
-   "video": "https://www.youtube.com/watch?v=5yiZlZPCmCI"
   }
  ]
 }
