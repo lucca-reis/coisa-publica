@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-03T19:40Z",
+ "atualizado": "2026-12-03T19:55Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CMULHER",
-   "nome": "Comissão de Defesa dos Direitos da Mulher",
-   "tipo": "Comissão de Defesa dos Direitos da Mulher",
-   "descricao": "Audiência pública: Acesso de mulheres aos cargos de liderança do sistema de Justiça",
-   "desde": "15h06",
-   "video": "https://www.youtube.com/watch?v=ReMs-MmENcU"
-  },
   {
    "casa": "camara",
    "plenario": true,
