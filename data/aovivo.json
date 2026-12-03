@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T17:36Z",
+ "atualizado": "2026-12-03T17:37Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "desde": "13h32",
    "video": "https://www.youtube.com/watch?v=cz6PeECfHiI"
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão plenária",
+   "descricao": "Sessão do Plenário e entrega do Prêmio Innovare",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=0mploWuUuxk"
   }
  ]
 }
