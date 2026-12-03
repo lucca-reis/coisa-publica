@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T14:37Z",
+ "atualizado": "2026-12-03T14:53Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,16 +40,6 @@
    "descricao": "",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=JeBr7JMJBiY"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate contratação pública para inclusão de pessoas com deficiência",
-   "desde": "9h",
-   "video": "https://www.youtube.com/watch?v=zZJxdvd0-Bs"
   }
  ]
 }
