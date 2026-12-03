@@ -1,4 +1,35 @@
 {
- "atualizado": "2026-12-03T02:07Z",
- "itens": []
+ "atualizado": "2026-12-03T13:46Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CEXEXPLO",
+   "nome": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
+   "tipo": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
+   "descricao": "Audiência pública: Perícia, prova e processo: os desafios da responsabilização criminal e da prevenção da revitimização de crianças e adolescentes vítimas de violência sexual",
+   "desde": "9h50",
+   "video": "https://www.youtube.com/watch?v=BYL6Dsso9q0"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Audiência pública: Diferimento do IBS e da CBS nas operações com produtos agropecuários",
+   "desde": "10h22",
+   "video": "https://www.youtube.com/watch?v=flXnj2jSsOo"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH debate contratação pública para inclusão de pessoas com deficiência",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=zZJxdvd0-Bs"
+  }
+ ]
 }
