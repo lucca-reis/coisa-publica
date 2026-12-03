@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T14:53Z",
+ "atualizado": "2026-12-03T15:08Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "Audiência pública: Diferimento do IBS e da CBS nas operações com produtos agropecuários",
    "desde": "10h22",
    "video": "https://www.youtube.com/watch?v=flXnj2jSsOo"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CN",
-   "nome": "CONGRESSO NACIONAL",
-   "tipo": "CONGRESSO NACIONAL",
-   "descricao": "Sessão não deliberativa solene: Promulgação da PEC nº 18/2025 (PEC da Segurança Pública).",
-   "desde": "11h22",
-   "video": null
   },
   {
    "casa": "senado",
