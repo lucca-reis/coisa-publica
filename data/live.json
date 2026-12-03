@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T05:51-03:00",
+ "atualizado": "2026-12-03T08:22-03:00",
  "camara": [
   {
    "id": 83087,
@@ -33,9 +33,9 @@
   },
   {
    "id": 83240,
-   "inicio": "2026-12-02T10:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-02T11:10-03:00",
+   "fim": "2026-12-02T12:15-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Sessão Solene para outorga da Medalha do Mérito Legislativo",
    "video": null,
@@ -103,7 +103,27 @@
   },
   {
    "id": 85597,
-   "inicio": "2026-12-02T13:55-03:00",
+   "inicio": "2026-12-02T14:59-03:00",
+   "fim": "2026-12-02T21:59-03:00",
+   "situacao": "Encerrada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": "https://www.youtube.com/watch?v=PB745_hD-HY",
+   "aoVivo": false
+  },
+  {
+   "id": 85628,
+   "inicio": "2026-12-08T09:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "Sessão Não Deliberativa Solene",
+   "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos\r\n Homenagem ao Dia Internacional dos Direitos Humanos",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": 85631,
+   "inicio": "2026-12-03T11:00-03:00",
    "fim": null,
    "situacao": "Convocada",
    "tipo": "Sessão Deliberativa",
@@ -113,26 +133,6 @@
   }
  ],
  "senado": [
-  {
-   "id": "600577",
-   "inicio": "2026-12-02T10:30-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "594184",
-   "inicio": "2026-12-02T14:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": "603105",
    "inicio": "2026-12-03T10:00-03:00",
@@ -204,7 +204,7 @@
    "aoVivo": false
   },
   {
-   "id": "603080",
+   "id": "604412",
    "inicio": "2026-12-08T09:00-03:00",
    "fim": null,
    "situacao": "Agendada",
@@ -214,7 +214,17 @@
    "aoVivo": false
   },
   {
-   "id": "594191",
+   "id": "604413",
+   "inicio": "2026-12-08T12:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DE DEBATES TEMÁTICOS ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "604370",
    "inicio": "2026-12-08T14:00-03:00",
    "fim": null,
    "situacao": "Agendada",
@@ -239,6 +249,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "577682",
+   "inicio": "2026-12-10T15:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
    "aoVivo": false
