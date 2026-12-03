@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T15:23Z",
+ "atualizado": "2026-12-03T15:29Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Audiência pública: Diferimento do IBS e da CBS nas operações com produtos agropecuários",
    "desde": "10h22",
    "video": "https://www.youtube.com/watch?v=flXnj2jSsOo"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão solene",
-   "descricao": "",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=JeBr7JMJBiY"
   }
  ]
 }
