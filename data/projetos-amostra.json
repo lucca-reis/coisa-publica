@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2660971",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660971",
-   "idDeputadoAutor": "220645",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220645",
+   "idProposicao": "2661752",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661752",
+   "idDeputadoAutor": "220543",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220543",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Erika Hilton",
-   "siglaPartidoAutor": "PSOL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
-   "siglaUFAutor": "SP",
+   "nomeAutor": "Ricardo Ayres",
+   "siglaPartidoAutor": "REPUBLIC",
+   "uriPartidoAutor": "",
+   "siglaUFAutor": "TO",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
