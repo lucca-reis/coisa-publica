@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T18:54Z",
+ "atualizado": "2026-12-03T19:09Z",
  "itens": [
   {
    "casa": "camara",
@@ -30,16 +30,6 @@
    "descricao": "",
    "desde": "15h",
    "video": "https://www.youtube.com/watch?v=5uuaJuGC5hA"
-  },
-  {
-   "casa": "stf",
-   "plenario": true,
-   "sigla": "",
-   "nome": "STF",
-   "tipo": "Sessão plenária",
-   "descricao": "Sessão do Plenário e entrega do Prêmio Innovare",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=0mploWuUuxk"
   }
  ]
 }
