@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2661752",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661752",
-   "idDeputadoAutor": "220543",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220543",
+   "idProposicao": "2662177",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662177",
+   "idDeputadoAutor": "204372",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204372",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Ricardo Ayres",
+   "nomeAutor": "Julio Cesar Ribeiro",
    "siglaPartidoAutor": "REPUBLIC",
    "uriPartidoAutor": "",
-   "siglaUFAutor": "TO",
+   "siglaUFAutor": "DF",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
