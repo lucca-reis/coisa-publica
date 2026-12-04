@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-04T13:56Z",
- "itens": []
+ "atualizado": "2026-12-04T14:07Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDHMIR",
+   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "descricao": "Audiência pública: Atendimento educacional: crianças e adolescentes com altas habilidades",
+   "desde": "11h01",
+   "video": "https://www.youtube.com/watch?v=RLWTj6sYH2s"
+  }
+ ]
 }
