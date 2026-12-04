@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-04T17:01Z",
+ "atualizado": "2026-12-04T17:21Z",
  "itens": [
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=JA47t4gJvV0"
+  },
   {
    "casa": "stf",
    "plenario": true,
