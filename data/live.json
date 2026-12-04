@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T08:22-03:00",
+ "atualizado": "2026-12-04T04:49-03:00",
  "camara": [
   {
    "id": 83087,
@@ -32,12 +32,12 @@
    "aoVivo": false
   },
   {
-   "id": 83240,
-   "inicio": "2026-12-02T11:10-03:00",
-   "fim": "2026-12-02T12:15-03:00",
-   "situacao": "Encerrada",
+   "id": 83239,
+   "inicio": "2026-12-16T11:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
    "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Sessão Solene para outorga da Medalha do Mérito Legislativo",
+   "descricao": "Diploma Mulher-Cidadã Carlota Pereira de Queirós",
    "video": null,
    "aoVivo": false
   },
@@ -77,7 +77,7 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
+   "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
    "video": null,
    "aoVivo": false
   },
@@ -102,16 +102,6 @@
    "aoVivo": false
   },
   {
-   "id": 85597,
-   "inicio": "2026-12-02T14:59-03:00",
-   "fim": "2026-12-02T21:59-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=PB745_hD-HY",
-   "aoVivo": false
-  },
-  {
    "id": 85628,
    "inicio": "2026-12-08T09:00-03:00",
    "fim": null,
@@ -123,7 +113,17 @@
   },
   {
    "id": 85631,
-   "inicio": "2026-12-03T11:00-03:00",
+   "inicio": "2026-12-03T13:32-03:00",
+   "fim": "2026-12-03T17:59-03:00",
+   "situacao": "Encerrada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": "https://www.youtube.com/watch?v=cz6PeECfHiI",
+   "aoVivo": false
+  },
+  {
+   "id": 85651,
+   "inicio": "2026-12-04T10:00-03:00",
    "fim": null,
    "situacao": "Convocada",
    "tipo": "Sessão Deliberativa",
@@ -133,36 +133,6 @@
   }
  ],
  "senado": [
-  {
-   "id": "603105",
-   "inicio": "2026-12-03T10:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO SOLENE ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "602932",
-   "inicio": "2026-12-03T11:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO DELIBERATIVA EXTRAORDINÁRIA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "598969",
-   "inicio": "2026-12-03T15:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": "594187",
    "inicio": "2026-12-04T10:00-03:00",
@@ -215,7 +185,7 @@
   },
   {
    "id": "604413",
-   "inicio": "2026-12-08T12:00-03:00",
+   "inicio": "2026-12-08T13:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO DE DEBATES TEMÁTICOS ",
@@ -259,6 +229,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594193",
+   "inicio": "2026-12-11T10:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO NÃO DELIBERATIVA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
