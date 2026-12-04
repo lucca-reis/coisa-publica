@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-04T16:35Z",
- "itens": []
+ "atualizado": "2026-12-04T17:01Z",
+ "itens": [
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão virtual",
+   "descricao": "Começa o julgamento da Lei da Dosimetria no plenário virtual",
+   "desde": "14h",
+   "video": null
+  }
+ ]
 }
