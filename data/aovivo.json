@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T14:07Z",
+ "atualizado": "2026-12-04T14:27Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Audiência pública: Atendimento educacional: crianças e adolescentes com altas habilidades",
    "desde": "11h01",
    "video": "https://www.youtube.com/watch?v=RLWTj6sYH2s"
+  },
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "11h16",
+   "video": "https://www.youtube.com/watch?v=8AxiMv6nt0A"
   }
  ]
 }
