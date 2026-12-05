@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2662177",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662177",
-   "idDeputadoAutor": "204372",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204372",
+   "idProposicao": "2662405",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662405",
+   "idDeputadoAutor": "204526",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204526",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Julio Cesar Ribeiro",
-   "siglaPartidoAutor": "REPUBLIC",
-   "uriPartidoAutor": "",
-   "siglaUFAutor": "DF",
+   "nomeAutor": "Luiz Philippe de Orleans e Bragança",
+   "siglaPartidoAutor": "PL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+   "siglaUFAutor": "SP",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
