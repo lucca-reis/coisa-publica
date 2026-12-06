@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T20:11-03:00",
+ "atualizado": "2026-12-06T04:18-03:00",
  "camara": [
   {
    "id": 83087,
@@ -109,16 +109,6 @@
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos\r\n Homenagem ao Dia Internacional dos Direitos Humanos",
    "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 85651,
-   "inicio": "2026-12-04T11:16-03:00",
-   "fim": "2026-12-04T12:43-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=8AxiMv6nt0A",
    "aoVivo": false
   }
  ],
