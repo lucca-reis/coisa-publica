@@ -1,0 +1,8 @@
+Câmara: 7081 votações no Plenário, 2484 proposições votadas
+Câmara: 4411 proposições guardadas
+Câmara: 2556 cartões
+Senado: 441 votações
+Total: 2588 cartões
+Diário Oficial: 5165 normas na base de Legislação Federal
+Diário Oficial: 169 publicações conferidas; 5784 cartões
+{"cartoes": 5784, "camara": 2143, "senado": 134, "exec": 3250, "com_placar": 303, "erros": []}
