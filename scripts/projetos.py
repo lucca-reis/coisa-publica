@@ -155,10 +155,10 @@ NORMA_TIPO = {  # sigla na base do Senado -> (prefixo do slug, nome, código, po
     'ADCon': ('adc', 'Ação Declaratória de Constitucionalidade', 'ADC', 'stf'), 'ADO': ('ado', 'Ação Direta de Inconstitucionalidade por Omissão', 'ADO', 'stf')}
 def norma_de(txt):
     t = norm(txt)
-    m = re.search(r'(LEI COMPLEMENTAR|LEI ORDINARIA|LEI|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO)\s*(?:N[O.º°]*\s*)?([\d.]+)\s*/\s*(\d{4})', t)
+    m = re.search(r'(LEI COMPLEMENTAR|LEI ORDINARIA|LEI|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO)\s*(?:N[O.º°]*\s*)?(\d[\d.]*)\s*(?:/\s*(\d{4})|,?\s*DE\s+[^/]{0,30}?(\d{4}))', t)
     if not m: return None
     pre = {'LEI COMPLEMENTAR': 'lcp', 'EMENDA CONSTITUCIONAL': 'ec', 'DECRETO LEGISLATIVO': 'dlg'}.get(m.group(1), 'lei')
-    return f'{pre}-{int(m.group(2).replace(".", ""))}-{m.group(3)}'
+    return f'{pre}-{int(m.group(2).replace(".", ""))}-{m.group(3) or m.group(4)}'
 def milhar(n): return f'{int(n):,}'.replace(',', '.')
 def iso(d): return '-'.join(reversed(str(d or '').split('/'))) if re.match(r'\d{2}/\d{2}/\d{4}$', str(d or '')) else ''
 
@@ -481,9 +481,18 @@ def publicacao(d):
 corte_pub = (HOJE - datetime.timedelta(days=75)).isoformat()
 detalhes = 0
 por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
+# sem o número no despacho: a proposição que virou norma com a mesma ementa (a lei repete a ementa do projeto, ou a "nova ementa")
+def chave_ementa(e):
+    e = norm(e).split('NOVA EMENTA:')[-1]
+    return re.sub(r'[^A-Z0-9]', '', e)[:90]
+por_ementa = {}
+for k, c in cards.items():
+    if c.get('norma') or not re.search(r'virou|sancionad|promulgad|norma', c.get('status', ''), re.I): continue
+    for e in {c.get('summary', '').replace('Ementa oficial: ', ''), c.get('summary', '').split('NOVA EMENTA:')[-1]}:
+        if len(chave_ementa(e)) > 30: por_ementa.setdefault(chave_ementa(e), k)
 for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True):
     t = d['_t']; ass = iso(d.get('dataassinatura')); num = str(d.get('numero') or '')
-    if not ass or ass < INICIO or not num.isdigit(): continue
+    if not ass or ass < INICIO or ass > FIM or not num.isdigit(): continue
     e = re.sub(r'\s+', ' ', str(d.get('ementa') or '')).strip()
     if t == 'DLG' and re.search(r'RADIODIFUS|RADIO COMUNIT|RETRANSMISSAO|SONS E IMAGENS', norm(e)): continue
     pub = None
@@ -537,7 +546,9 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
     else:
         sl = f'{pre}-{num}-{ass[:4]}'
         passos = [[ass, f'Presidente sanciona a {nome.lower()}']] + ([pubtxt(nome)] if pubtxt(nome) else [])
-    host = por_norma.get(sl) or (sl if t == 'MPV' and sl in cards else None)
+    host = por_norma.get(sl) or (sl if t == 'MPV' and sl in cards else None) or (por_ementa.get(chave_ementa(e)) if t in ('LEI', 'LCP', 'EMC', 'DLG') else None)
+    if host and t != 'MPV' and cards[host].get('_nm'): host = None   # a proposta já recebeu outra norma
+    if host and t != 'MPV': cards[host]['_nm'] = sl
     if host:
         c = cards[host]
         if t != 'MPV':
@@ -561,6 +572,7 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
         if l not in c['links']: c['links'].append(l)
     for f in (fonte_dou, fonte_base):
         if f and f not in c['sources']: c['sources'].append(f)
+for c in cards.values(): c.pop('_nm', None)
 print(f'Diário Oficial: {detalhes} publicações conferidas; {len(cards)} cartões', flush=True)
 
 # ---------- grava ----------
