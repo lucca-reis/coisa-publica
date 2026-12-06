@@ -7,12 +7,12 @@ permissions:
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: mkdir -p out && (timeout 900 python -u scripts/teste_dou.py 2>&1 | tee out/log.txt) || true
+      - run: mkdir -p out && (timeout 3300 python -u scripts/projetos.py; cp data/projetos*.json out/ 2>&1 | tee out/log.txt) || true
       - run: |
           git config user.name t; git config user.email t@t
           git add -f out && git commit -qm "saida do teste" && git push

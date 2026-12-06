@@ -97,13 +97,37 @@ def listas(o, chave):
         for v in o.values(): out += listas(v, chave)
     return out
 
+def itens(o, chave):
+    """Todos os dicionários que têm a chave, em qualquer nível (a base do Senado devolve um objeto sozinho em vez de lista quando há um só)."""
+    out = []
+    if isinstance(o, dict):
+        if chave in o: out.append(o)
+        for v in o.values(): out += itens(v, chave)
+    elif isinstance(o, list):
+        for v in o: out += itens(v, chave)
+    return out
+
 def br(iso):
     return f'{iso[8:10]}/{iso[5:7]}/{iso[:4]}' if len(iso) >= 10 else iso
 
 # ---------- título curto a partir da ementa ----------
+def valor(v):
+    try: n = float(v.replace('.', '').replace(',', '.'))
+    except ValueError: return 'R$ ' + v
+    for lim, nome in ((1e9, 'bilhão', ), (1e6, 'milhão'), (1e3, 'mil')):
+        if n >= lim:
+            q = n / lim; t = (f'{q:.1f}'.rstrip('0').rstrip('.')).replace('.', ',')
+            if nome == 'mil': return f'R$ {t} mil'
+            return f'R$ {t} {nome if q < 2 else nome.replace("ão", "ões")}'
+    return f'R$ {v}'
+
 def titulo(ementa, sigla):
     e = re.sub(r'\s+', ' ', ementa or '').strip()
     if not e: return ''
+    m = re.match(r'^Abre(?: ao Orçamento [^,]+,)? crédito (extraordinário|especial|suplementar),?.*?em favor d[aeo]s? (.+?),? no valor de R\$ ?([\d.,]+)', e, re.I)
+    if m:
+        quem = re.split(r',| e de | e d[ao]s? ', m.group(2))[0].strip()
+        return f'Crédito {"extra" if m.group(1).lower() == "extraordinário" else m.group(1).lower()} de {valor(m.group(3))} para {quem}'
     m = re.match(r'^(Altera|Acrescenta|Modifica|Revoga|Dá nova redação|Inclui|Insere)\b.*?\bpara\s+(.+)$', e, re.I)
     if m and len(m.group(2)) > 15 and not re.match(r'^\S+-(l[ao]s?|se|lhes?)\b', m.group(2)): e = m.group(2)
     else:
@@ -189,6 +213,7 @@ def guarda(r):
                   'ap': col(r, 'dataApresentacao')[:10], 'st': col(r, 'ultimoStatus_descricaoSituacao', 'statusProposicao_descricaoSituacao'),
                   'std': col(r, 'ultimoStatus_dataHora', 'statusProposicao_dataHora')[:10],
                   'tram': col(r, 'ultimoStatus_descricaoTramitacao', 'statusProposicao_descricaoTramitacao'),
+                  'desp': col(r, 'ultimoStatus_despacho', 'statusProposicao_despacho'),
                   'teor': col(r, 'urlInteiroTeor')}
 for ano in range(HOJE.year, 2002, -1):
     precisa = ano >= ano0
@@ -321,6 +346,8 @@ for pid, p in props.items():
              author=aut, status=st, steps=steps, links=links,
              sources=[{'l': f'Dados abertos da Câmara dos Deputados: {s} {n}/{a}', 'u': ficha}])
     if votes: c['votes'] = votes
+    nm = norma_de(' '.join([p.get('desp') or '', p.get('tram') or '', p.get('st') or '']))
+    if nm: c['norma'] = nm
 print(f'Câmara: {len(cards)} cartões', flush=True)
 
 # ---------- Senado: votações do Plenário ----------
@@ -403,6 +430,133 @@ for c in cards.values():
     for k in ('rapporteur', 'author'):
         if c.get(k) == 'Não informado': del c[k]
 print(f'Total: {len(cards)} cartões', flush=True)
+
+# ---------- Diário Oficial: normas publicadas ----------
+# A base de Legislação Federal do Senado (dados abertos) registra cada norma com a publicação no Diário Oficial da União
+# (data, página e link para a página oficial da Imprensa Nacional). O site da Imprensa Nacional recusa os servidores do
+# GitHub; a base do Senado é o caminho aberto. Cada norma vira etapa do cartão da proposta que a originou (achada pelo
+# despacho da Câmara, "Transformado na Lei Ordinária 15564/2026") ou um cartão próprio: decretos, leis sem proposta no
+# arquivo, acórdãos do STF em ações de controle de constitucionalidade (ADI, ADC, ADPF).
+NORMA_TIPO = {  # sigla na base do Senado -> (prefixo do slug, nome, código, poder)
+    'LEI': ('lei', 'Lei', 'Lei', 'exec'), 'LCP': ('lcp', 'Lei Complementar', 'Lei Complementar', 'exec'),
+    'EMC': ('ec', 'Emenda Constitucional', 'EC', 'senado'), 'MPV': ('mpv', 'Medida Provisória', 'MP', 'exec'),
+    'DEC': ('dec', 'Decreto', 'Decreto', 'exec'), 'DLG': ('dlg', 'Decreto Legislativo', 'Decreto Legislativo', 'senado'),
+    'ADI': ('adi', 'Ação Direta de Inconstitucionalidade', 'ADI', 'stf'), 'ADPF': ('adpf', 'Arguição de Descumprimento de Preceito Fundamental', 'ADPF', 'stf'),
+    'ADCon': ('adc', 'Ação Declaratória de Constitucionalidade', 'ADC', 'stf'), 'ADO': ('ado', 'Ação Direta de Inconstitucionalidade por Omissão', 'ADO', 'stf')}
+def norma_de(txt):
+    t = norm(txt)
+    m = re.search(r'(LEI COMPLEMENTAR|LEI ORDINARIA|LEI|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO)\s*(?:N[O.º°]*\s*)?([\d.]+)\s*/\s*(\d{4})', t)
+    if not m: return None
+    pre = {'LEI COMPLEMENTAR': 'lcp', 'EMENDA CONSTITUCIONAL': 'ec', 'DECRETO LEGISLATIVO': 'dlg'}.get(m.group(1), 'lei')
+    return f'{pre}-{int(m.group(2).replace(".", ""))}-{m.group(3)}'
+def milhar(n): return f'{int(n):,}'.replace(',', '.')
+def iso(d): return '-'.join(reversed(str(d or '').split('/'))) if re.match(r'\d{2}/\d{2}/\d{4}$', str(d or '')) else ''
+
+normas = []
+tipos = get(f'{SEN}legislacao/tiposNorma.json', 'normas-tipos')
+vetos = [x.get('Sigla') for x in itens(tipos, 'Sigla') if str(x.get('Descricao', '')).startswith('Mensagem de Veto')]
+for ano in range(int(INICIO[:4]), HOJE.year + 1):
+    for t in list(NORMA_TIPO) + vetos:
+        js = get(f'{SEN}legislacao/lista.json?' + urllib.parse.urlencode({'ano': ano, 'tipo': t}), 'normas-lista')
+        docs = itens(js, 'normaNome')
+        for d in docs:
+            if isinstance(d, dict): normas.append(dict(d, _t=t))
+print(f'Diário Oficial: {len(normas)} normas na base de Legislação Federal', flush=True)
+
+def publicacao(d):
+    """Data, página e link da publicação original no Diário Oficial (detalhe da norma; só para as recentes)."""
+    js = get(f'{SEN}legislacao/{d["id"]}.json', 'normas-detalhe')
+    pubs = itens(js, 'siglaFonte')
+    p = next((x for x in pubs if str(x.get('siglaFonte', '')).startswith('DOU') and 'Original' in str(x.get('dispositivo', ''))), None) or \
+        next((x for x in pubs if str(x.get('siglaFonte', '')).startswith('DOU')), None)
+    if not p: return None
+    return {'d': iso(p.get('data')), 'pag': p.get('pagina') or '', 'u': p.get('urlPubOficial') or '',
+            'extra': 'Extra' in str(p.get('fonte', '')) or 'Edição extra' in str(p.get('fonte', ''))}
+
+corte_pub = (HOJE - datetime.timedelta(days=75)).isoformat()
+detalhes = 0
+por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
+for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True):
+    t = d['_t']; ass = iso(d.get('dataassinatura')); num = str(d.get('numero') or '')
+    if not ass or ass < INICIO or not num.isdigit(): continue
+    e = re.sub(r'\s+', ' ', str(d.get('ementa') or '')).strip()
+    if t == 'DLG' and re.search(r'RADIODIFUS|RADIO COMUNIT|RETRANSMISSAO|SONS E IMAGENS', norm(e)): continue
+    pub = None
+    if ass >= corte_pub and detalhes < 500: pub = publicacao(d); detalhes += 1
+    texto = f'https://normas.leg.br/?urn=urn:lex:br:federal:{d.get("apelido", "")}'
+    url = (d.get('urlDocumento') or '') or texto
+    fonte_dou = {'l': f'Diário Oficial da União de {br(pub["d"])}{", edição extra" if pub["extra"] else ""}{", p. " + str(pub["pag"]) if pub["pag"] else ""}', 'u': pub['u']} if pub and pub['u'] else None
+    fonte_base = {'l': f'{d.get("normaNome", "")} · Legislação Federal (Senado)', 'u': f'https://legis.senado.leg.br/norma/{d["id"]}'}
+    pubtxt = lambda nome: [pub['d'], f'{nome} publicad{"a" if nome.split()[0] in ("Lei", "Emenda", "Medida") else "o"} no Diário Oficial da União'] if pub and pub['d'] else None
+    if t in vetos:
+        m = re.search(r'Projeto de Lei(?: Complementar)?\s*(?:n[º°o.]*\s*)?([\d.]+),? de (\d{4})', e, re.I)
+        tot = 'Total' in str(d.get('descricao', '')) or 'TOTAL' in norm(e[:80])
+        if not m: continue
+        pre = 'plp' if 'Complementar' in m.group(0) else 'pl'
+        sl = f'{pre}-{int(m.group(1).replace(".", ""))}-{m.group(2)}'
+        c = cards.get(sl)
+        if not c: continue
+        passo = [ass, f'Presidente veta {"todo o texto" if tot else "parte do texto"} (mensagem de veto nº {num})']
+        if passo not in c['steps']: c['steps'].append(passo); c['steps'].sort(key=lambda x: x[0])
+        if tot: c['status'] = 'Vetado; o veto vai ao Congresso'
+        if fonte_dou and fonte_dou not in c['sources']: c['sources'].append(fonte_dou)
+        continue
+    pre, nome, cod, casa = NORMA_TIPO[t]
+    numf = milhar(num) if t not in ('MPV',) else milhar(num)
+    codigo = f'{cod} {numf}/{ass[:4]}' if casa != 'stf' else f'{cod} {numf}'
+    nome_ato = f'{nome} nº {numf}/{ass[:4]}' if casa != 'stf' else f'{cod} {numf}'
+    if casa == 'stf':
+        sl = f'{pre}-{num}'
+        res = re.split(r'(?<=[a-z])\.\s', e, 1)[0]
+        passos = [[ass, 'STF julga a ação (acórdão do Plenário)']]
+        if pub and pub['d']: passos.append([pub['d'], 'Decisão publicada no Diário Oficial da União'])
+        c = cards.get(sl) or novo(sl, house='stf', type=nome, code=codigo, title=f'Julgamento da {cod} {numf}',
+                                  summary=('Decisão do Plenário: ' + (e[:700].rsplit(' ', 1)[0] + '…' if len(e) > 700 else e)) if e else 'Não informado',
+                                  author='Não informado', status='Julgado pelo Plenário do STF', steps=[], links=[], sources=[])
+        c['dou'] = passos
+        for st in passos:
+            if st not in c['steps']: c['steps'].append(st)
+        c['links'].append({'l': 'Acórdão na base de Legislação Federal', 'u': fonte_base['u']})
+        for f in (fonte_dou, fonte_base):
+            if f and f not in c['sources']: c['sources'].append(f)
+        continue
+    if t == 'MPV':
+        sl = f'mpv-{num}-{ass[:4]}'
+        passos = [[ass, 'Presidente edita a MP']] + ([pubtxt('Medida Provisória')] if pubtxt('Medida Provisória') else [])
+    elif t == 'DEC':
+        sl = f'dec-{num}-{ass[:4]}'
+        passos = [[ass, 'Presidente assina o decreto']] + ([pubtxt('Decreto')] if pubtxt('Decreto') else [])
+    elif t in ('EMC', 'DLG'):
+        sl = f'{pre}-{num}-{ass[:4]}'
+        passos = [[ass, f'Congresso promulga {"a emenda constitucional" if t == "EMC" else "o decreto legislativo"}']] + ([pubtxt(nome)] if pubtxt(nome) else [])
+    else:
+        sl = f'{pre}-{num}-{ass[:4]}'
+        passos = [[ass, f'Presidente sanciona a {nome.lower()}']] + ([pubtxt(nome)] if pubtxt(nome) else [])
+    host = por_norma.get(sl) or (sl if t == 'MPV' and sl in cards else None)
+    if host:
+        c = cards[host]
+        if t != 'MPV':
+            # a data exata da sanção ou promulgação substitui a do registro na Câmara
+            c['steps'] = [st for st in c['steps'] if 'data do registro na Câmara' not in st[1]]
+            c['status'] = {'EMC': 'Promulgada', 'DLG': 'Promulgado'}.get(t, 'Sancionado') + f': {nome_ato}'
+            if c['house'] == 'camara' and t in ('LEI', 'LCP'): pass
+        else:
+            c['steps'] = [st for st in c['steps'] if not st[1].startswith('Presidente edita a MP, publicada')]
+    else:
+        st0 = {'MPV': 'Em vigor; aguarda o Congresso', 'DEC': 'Em vigor', 'EMC': 'Promulgada; em vigor', 'DLG': 'Promulgado; em vigor'}.get(t, 'Sancionada; em vigor')
+        c = novo(sl, house=casa, type=nome, code=codigo, title=titulo(e, t) or nome_ato,
+                 summary=('Ementa oficial: ' + e) if e else 'Não informado', author='Presidente da República' if casa == 'exec' else 'Congresso Nacional',
+                 status=st0, steps=[], links=[], sources=[])
+    c['dou'] = [x for x in passos if x]
+    for st in c['dou']:
+        if st not in c['steps']: c['steps'].append(st)
+    c['steps'].sort(key=lambda x: x[0])
+    if not host or t != 'MPV': c['code_norma'] = codigo
+    for l in ([{'l': 'Página do Diário Oficial', 'u': pub['u']}] if pub and pub['u'] else []) + [{'l': 'Texto da norma', 'u': url}]:
+        if l not in c['links']: c['links'].append(l)
+    for f in (fonte_dou, fonte_base):
+        if f and f not in c['sources']: c['sources'].append(f)
+print(f'Diário Oficial: {detalhes} publicações conferidas; {len(cards)} cartões', flush=True)
 
 # ---------- grava ----------
 OUT.mkdir(exist_ok=True)
