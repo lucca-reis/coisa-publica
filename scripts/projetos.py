@@ -485,6 +485,22 @@ por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
 def chave_ementa(e):
     e = norm(e).split('NOVA EMENTA:')[-1]
     return re.sub(r'[^A-Z0-9]', '', e)[:90]
+# por fim, a proposta registrada como norma na Câmara poucos dias depois da assinatura, com as mesmas palavras na ementa
+PARADAS = set('ALTERA INSTITUI DISPOE SOBRE PARA COMO PELA PELO DOS DAS NOS NAS COM QUE LEI ESTABELECE CRIA PREVER PREVE DETERMINA AUTORIZA DENOMINA'.split())
+def palavras(e): return {w for w in re.findall(r'[A-Z0-9]{4,}', norm(e).split('NOVA EMENTA:')[-1]) if w not in PARADAS}
+registradas = [(k, st[0]) for k, c in cards.items() for st in c['steps'] if 'data do registro na Câmara' in st[1]]
+def parecida(e, ass):
+    pe = palavras(e)
+    if len(pe) < 2: return None
+    d0 = datetime.date.fromisoformat(ass)
+    melhor, nota = None, 0.0
+    for k, d in registradas:
+        if cards[k].get('_nm') or not (-3 <= (datetime.date.fromisoformat(d) - d0).days <= 25): continue
+        pk = palavras(cards[k].get('summary', ''))
+        if not pk: continue
+        j = len(pe & pk) / len(pe | pk)
+        if j > nota: melhor, nota = k, j
+    return melhor if nota >= 0.45 else None
 por_ementa = {}
 for k, c in cards.items():
     if c.get('norma') or not re.search(r'virou|sancionad|promulgad|norma', c.get('status', ''), re.I): continue
@@ -547,6 +563,7 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
         sl = f'{pre}-{num}-{ass[:4]}'
         passos = [[ass, f'Presidente sanciona a {nome.lower()}']] + ([pubtxt(nome)] if pubtxt(nome) else [])
     host = por_norma.get(sl) or (sl if t == 'MPV' and sl in cards else None) or (por_ementa.get(chave_ementa(e)) if t in ('LEI', 'LCP', 'EMC', 'DLG') else None)
+    if not host and t in ('LEI', 'LCP', 'EMC', 'DLG'): host = parecida(e, ass)
     if host and t != 'MPV' and cards[host].get('_nm'): host = None   # a proposta já recebeu outra norma
     if host and t != 'MPV': cards[host]['_nm'] = sl
     if host:
