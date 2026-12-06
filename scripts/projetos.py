@@ -124,10 +124,13 @@ def valor(v):
 def titulo(ementa, sigla):
     e = re.sub(r'\s+', ' ', ementa or '').strip()
     if not e: return ''
-    m = re.match(r'^Abre(?: ao Orçamento [^,]+,)? crédito (extraordinário|especial|suplementar),?.*?em favor d[aeo]s? (.+?),? no valor de R\$ ?([\d.,]+)', e, re.I)
-    if m:
-        quem = re.split(r',| e de | e d[ao]s? ', m.group(2))[0].strip()
-        return f'Crédito {"extra" if m.group(1).lower() == "extraordinário" else m.group(1).lower()} de {valor(m.group(3))} para {quem}'
+    if re.match(r'^Abre\b.*cr[ée]dito (extraordin|especial|suplementar)', e, re.I):
+        k = re.search(r'cr[ée]dito (extraordinário|especial|suplementar)', e, re.I).group(1).lower()
+        q = re.search(r'em favor d([aoe]s?) (.+?)(?:,| no valor| e d[aeo]s? )', e, re.I)
+        v = re.search(r'valor (?:global )?de R\$ ?([\d.,]*\d)', e, re.I)
+        art = {'o': 'o ', 'a': 'a ', 'os': 'os ', 'as': 'as ', 'e': ''}.get(q.group(1).lower(), '') if q else ''
+        quem = (' para ' + art + q.group(2).strip()) if q else ''
+        return f'Crédito {"extra" if k == "extraordinário" else k}{" de " + valor(v.group(1)) if v else ""}{quem}'
     m = re.match(r'^(Altera|Acrescenta|Modifica|Revoga|Dá nova redação|Inclui|Insere)\b.*?\bpara\s+(.+)$', e, re.I)
     if m and len(m.group(2)) > 15 and not re.match(r'^\S+-(l[ao]s?|se|lhes?)\b', m.group(2)): e = m.group(2)
     else:
@@ -142,6 +145,22 @@ def titulo(ementa, sigla):
     if len(e) > 110:
         e = e[:110].rsplit(' ', 1)[0].rstrip(',;:') + '…'
     return e
+
+# ---------- normas (Diário Oficial) ----------
+NORMA_TIPO = {  # sigla na base do Senado -> (prefixo do slug, nome, código, poder)
+    'LEI': ('lei', 'Lei', 'Lei', 'exec'), 'LCP': ('lcp', 'Lei Complementar', 'Lei Complementar', 'exec'),
+    'EMC': ('ec', 'Emenda Constitucional', 'EC', 'senado'), 'MPV': ('mpv', 'Medida Provisória', 'MP', 'exec'),
+    'DEC': ('dec', 'Decreto', 'Decreto', 'exec'), 'DLG': ('dlg', 'Decreto Legislativo', 'Decreto Legislativo', 'senado'),
+    'ADI': ('adi', 'Ação Direta de Inconstitucionalidade', 'ADI', 'stf'), 'ADPF': ('adpf', 'Arguição de Descumprimento de Preceito Fundamental', 'ADPF', 'stf'),
+    'ADCon': ('adc', 'Ação Declaratória de Constitucionalidade', 'ADC', 'stf'), 'ADO': ('ado', 'Ação Direta de Inconstitucionalidade por Omissão', 'ADO', 'stf')}
+def norma_de(txt):
+    t = norm(txt)
+    m = re.search(r'(LEI COMPLEMENTAR|LEI ORDINARIA|LEI|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO)\s*(?:N[O.º°]*\s*)?([\d.]+)\s*/\s*(\d{4})', t)
+    if not m: return None
+    pre = {'LEI COMPLEMENTAR': 'lcp', 'EMENDA CONSTITUCIONAL': 'ec', 'DECRETO LEGISLATIVO': 'dlg'}.get(m.group(1), 'lei')
+    return f'{pre}-{int(m.group(2).replace(".", ""))}-{m.group(3)}'
+def milhar(n): return f'{int(n):,}'.replace(',', '.')
+def iso(d): return '-'.join(reversed(str(d or '').split('/'))) if re.match(r'\d{2}/\d{2}/\d{4}$', str(d or '')) else ''
 
 # situação da Câmara em palavras simples
 SIT = [(r'TRANSFORMAD[OA] EM NORMA', 'Virou norma jurídica'), (r'TRANSFORMADO NA LEI', 'Virou lei'), (r'AGUARDANDO SANCAO', 'Aguarda sanção do presidente'),
@@ -437,20 +456,6 @@ print(f'Total: {len(cards)} cartões', flush=True)
 # GitHub; a base do Senado é o caminho aberto. Cada norma vira etapa do cartão da proposta que a originou (achada pelo
 # despacho da Câmara, "Transformado na Lei Ordinária 15564/2026") ou um cartão próprio: decretos, leis sem proposta no
 # arquivo, acórdãos do STF em ações de controle de constitucionalidade (ADI, ADC, ADPF).
-NORMA_TIPO = {  # sigla na base do Senado -> (prefixo do slug, nome, código, poder)
-    'LEI': ('lei', 'Lei', 'Lei', 'exec'), 'LCP': ('lcp', 'Lei Complementar', 'Lei Complementar', 'exec'),
-    'EMC': ('ec', 'Emenda Constitucional', 'EC', 'senado'), 'MPV': ('mpv', 'Medida Provisória', 'MP', 'exec'),
-    'DEC': ('dec', 'Decreto', 'Decreto', 'exec'), 'DLG': ('dlg', 'Decreto Legislativo', 'Decreto Legislativo', 'senado'),
-    'ADI': ('adi', 'Ação Direta de Inconstitucionalidade', 'ADI', 'stf'), 'ADPF': ('adpf', 'Arguição de Descumprimento de Preceito Fundamental', 'ADPF', 'stf'),
-    'ADCon': ('adc', 'Ação Declaratória de Constitucionalidade', 'ADC', 'stf'), 'ADO': ('ado', 'Ação Direta de Inconstitucionalidade por Omissão', 'ADO', 'stf')}
-def norma_de(txt):
-    t = norm(txt)
-    m = re.search(r'(LEI COMPLEMENTAR|LEI ORDINARIA|LEI|EMENDA CONSTITUCIONAL|DECRETO LEGISLATIVO)\s*(?:N[O.º°]*\s*)?([\d.]+)\s*/\s*(\d{4})', t)
-    if not m: return None
-    pre = {'LEI COMPLEMENTAR': 'lcp', 'EMENDA CONSTITUCIONAL': 'ec', 'DECRETO LEGISLATIVO': 'dlg'}.get(m.group(1), 'lei')
-    return f'{pre}-{int(m.group(2).replace(".", ""))}-{m.group(3)}'
-def milhar(n): return f'{int(n):,}'.replace(',', '.')
-def iso(d): return '-'.join(reversed(str(d or '').split('/'))) if re.match(r'\d{2}/\d{2}/\d{4}$', str(d or '')) else ''
 
 normas = []
 tipos = get(f'{SEN}legislacao/tiposNorma.json', 'normas-tipos')

@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: mkdir -p out && (timeout 3300 python -u scripts/projetos.py; cp data/projetos*.json out/ 2>&1 | tee out/log.txt) || true
+      - run: mkdir -p out && (timeout 3300 python -u scripts/projetos.py 2>&1 | tee out/log.txt; cp data/projetos*.json out/) || true
       - run: |
           git config user.name t; git config user.email t@t
           git add -f out && git commit -qm "saida do teste" && git push
