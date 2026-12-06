@@ -575,6 +575,7 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
             if c['house'] == 'camara' and t in ('LEI', 'LCP'): pass
         else:
             c['steps'] = [st for st in c['steps'] if not st[1].startswith('Presidente edita a MP, publicada')]
+            if c.get('status') in (None, '', 'Não informado'): c['status'] = 'Em vigor; aguarda o Congresso'
     else:
         st0 = {'MPV': 'Em vigor; aguarda o Congresso', 'DEC': 'Em vigor', 'EMC': 'Promulgada; em vigor', 'DLG': 'Promulgado; em vigor'}.get(t, 'Sancionada; em vigor')
         c = novo(sl, house=casa, type=nome, code=codigo, title=titulo(e, t) or nome_ato,
