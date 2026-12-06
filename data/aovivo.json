@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-06T07:38Z",
- "itens": []
+ "atualizado": "2026-12-06T19:28Z",
+ "itens": [
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão virtual",
+   "descricao": "STF forma maioria para manter a Lei da Dosimetria",
+   "desde": "14h",
+   "video": null
+  }
+ ]
 }
