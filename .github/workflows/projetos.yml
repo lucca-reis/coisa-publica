@@ -2,7 +2,10 @@ name: Projetos do mandato atual
 
 on:
   schedule:
-    - cron: '41 8 * * *'   # todo dia às 5h41 de Brasília
+    # a cada três horas das 9h às 21h de Brasília, de segunda a sexta, e às 15h no sábado e no domingo (cron em UTC, Brasília + 3h)
+    - cron: '5 12,15,18,21 * * 1-5'
+    - cron: '5 0 * * 2-6'          # 21h de Brasília, segunda a sexta (já é o dia seguinte em UTC)
+    - cron: '5 18 * * 0,6'
   workflow_dispatch:
   push:
     branches: [main]

@@ -3614,7 +3614,7 @@ function timelineHTML(key){
 }
 function renderPanel(key){
   const A = AGENDA[key];
-  panel.innerHTML = `<div class="panel-head"><h2>${A.title}</h2>${infoBox(PANEL_SOURCES[key],'Fontes',`Pautas atualizadas em 3 nov 2026. Composição de hoje${OCC ? ', dos dados abertos de '+(key==='senado'?'Senado':'Câmara') : ''}.`)}</div>${liveBox(key)}<ol class="tl feed" aria-label="Propostas que passaram por aqui, da mais recente à mais antiga">${feedHTML(key)}</ol>`;
+  panel.innerHTML = `<div class="panel-head"><h2>${A.title}</h2>${infoBox(PANEL_SOURCES[key],'Fontes',`Votações e atos dos registros oficiais (dados abertos e Diário Oficial), atualizados automaticamente. Composição de hoje${OCC ? ', dos dados abertos de '+(key==='senado'?'Senado':'Câmara') : ''}.`)}</div>${liveBox(key)}<ol class="tl feed" aria-label="Propostas que passaram por aqui, da mais recente à mais antiga">${feedHTML(key)}</ol>`;
 }
 
 /* ---------- geometry (units of the circle radius, u points away from the president) ---------- */
@@ -4090,6 +4090,7 @@ const GLYPH_OF = {camara:'leg', senado:'leg', cong:'leg', congresso:'leg', exec:
 const glyph = k => GLYPHS[GLYPH_OF[k]||k] || '';
 function stepPower(text, P){
   if (P.house==='stf') return 'stf';
+  if (/^Congresso promulga|^Emenda Constitucional publicad|^Decreto Legislativo publicad/i.test(text)) return P.house==='camara' ? 'camara' : 'senado';
   // the power named first in the step is where it happened ("Câmara aprova; segue ao Senado" is the Câmara)
   const at = [['stf',/\bSTF\b|Supremo/i],['exec',/sanç|sancion|vet(o|ad)|Presid[eê]n(te|cia) da Rep|\bLula\b|Planalto|Governo|Diário Oficial|publicad|edita|nomead/i],['senado',/Senado|senador/i],['camara',/Câmara|Deputad/i]]
     .map(([k,re])=>{ const m = re.exec(text); return m ? [k, m.index] : null; }).filter(Boolean).sort((x,y)=> x[1]-y[1]);
@@ -4306,7 +4307,7 @@ const phaseOf = st => (PHASE.find(([re])=> re.test(st||'')) || [,''])[1];
 // the label next to the power is always one of four phases: proposto, em andamento, suspenso or em vigor
 function stageOf(P){
   const st = P.status||'';
-  if (/sancionad|virou lei|promulgad|em vigor|julgad[ao] em|decidid|transitad/i.test(st)) return 'em vigor';
+  if (/sancionad|virou lei|promulgad|em vigor|julgad[ao] (em|pelo)|decidid|transitad/i.test(st)) return 'em vigor';
   if (/suspens|vista|adiad|retirad|vetad|arquivad|rejeitad|sem nova data/i.test(st)) return 'suspenso';
   const moved = (P.steps||[]).length > 1 || P.votes;
   if (/^(enviad[ao] ao congresso|apresentad|protocolad|aguarda(ndo)? despacho)/i.test(st) || (!moved && !/pauta|adiad|suspens|vista|aprovad|urgência|retirad/i.test(st))) return 'proposto';
@@ -4326,6 +4327,10 @@ const CATS = [
    d:'Cria ou muda uma lei comum. Passa pela Câmara e pelo Senado e vai à sanção do presidente, que pode vetar no todo ou em parte.'},
   {k:'pdl', l:'Decreto legislativo', pl:'Projetos de decreto legislativo', c:'#8B5A33', re:/^(PDL|PDS|PDC)\b|Decreto Legislativo/i,
    d:'Decide assuntos que são só do Congresso, como aprovar tratados internacionais ou sustar atos do governo. Não vai à sanção.'},
+  {k:'lei', l:'Lei', pl:'Leis', c:'#2F6F8F', re:/^Lei \d|^Lei$/,
+   d:'Lei aprovada pelo Congresso e sancionada pelo presidente, publicada no Diário Oficial da União. Já vale para todos.'},
+  {k:'dec', l:'Decreto', pl:'Decretos', c:'#5C6B2E', re:/^Decreto( \d|$)/,
+   d:'Ato assinado pelo presidente para regulamentar uma lei ou organizar o governo, publicado no Diário Oficial da União. Não passa pelo Congresso.'},
   {k:'acao', l:'Ação no Supremo', pl:'Ações no Supremo', c:'#4B4F57', re:/^(ADI|ADC|ADPF|ADO)\b|Ação Direta|Ação Declarat|Arguição/i,
    d:'Pede ao Supremo que diga se uma lei ou ato está de acordo com a Constituição (ADI, ADC, ADPF). A decisão vale para todos.'},
   {k:'re', l:'Recurso extraordinário', pl:'Recursos extraordinários', c:'#8E6F7E', re:/^(RE|ARE)\b|Recurso Extraordin/i,
@@ -4541,7 +4546,9 @@ function upcomingWeek(){
     const wk = !!d.label;
     if (wk || d.date > w1 || !later(d)) return;
     d.items.forEach(it=>{
-      if (/não realizad|cancelad|adiad/i.test(it.r||'')) return;
+      // only real acts become cards (a vote, a law, a judgment, each with its own page); meetings, trips and
+      // ceremonies of the agenda stay in the calendar
+      if (!it.ref || /não realizad|cancelad|adiad/i.test(it.r||'')) return;
       const c = it.ref ? CARDS.find(x=> x.slug===it.ref) : null;
       if (it.ref && (!c || seen.has(it.ref))) return;
       if (c) seen.add(it.ref);
@@ -4572,6 +4579,7 @@ function upCardHTML(u){
 // what the AGENDA had for today and already happened, for items without a page of their own (an audiência, a
 // session item): they stay in today's group of the timeline after their time, instead of vanishing
 function pastTodayAgenda(){
+  return [];   // events of the agenda without a page of their own stay in the calendar, not in the timeline
   const t = todayISO(), now = nowBR(), out = [];
   for (const key in AGENDA) AGENDA[key].days.forEach(d=>{
     if (d.label || d.date !== t || (hm(d.time)!=null && hm(d.time) > now)) return;
@@ -5744,8 +5752,19 @@ let AUTO_N = 0;
 function addAuto(js){
   const add = js && js.projetos; if (!add) return;
   for (const slug in add){
-    if (PROJECTS[slug]) continue;
     const P = add[slug]; if (!P || !P.steps) continue;
+    if (PROJECTS[slug]){
+      // a hand-written card keeps its text and takes the publication in the Diário Oficial from the official records
+      const H = PROJECTS[slug], c = CARDS.find(x=> x.slug===slug);
+      if (H.auto || !P.dou || H._dou) continue;
+      H._dou = 1; H.steps = H.steps || [];
+      P.dou.forEach(([date,t])=>{ if (!H.steps.some(x=> x[0]===date && x[1]===t)) H.steps.push([date,t]);
+        const k = stepPower(t, H); if (c && !c.ev.some(e=> e.date===date && e.r===t)) c.ev.push({date, time:'', key:k, kind:'', r:t}); });
+      H.steps.sort((a,b)=> a[0].localeCompare(b[0])); if (c) c.ev.sort(byWhen);
+      (P.sources||[]).forEach(x=>{ if (/Diário Oficial|Legislação Federal/.test(x.l) && !(H.sources||[]).some(y=> y.u===x.u)) (H.sources = H.sources||[]).push(x); });
+      AUTO_N++; continue;
+    }
+    if (TITULOS[slug]) P.title = TITULOS[slug];
     P.points = P.points || []; P.links = P.links || []; P.sources = P.sources || []; P.author = P.author || 'Não informado'; P.rapporteur = P.rapporteur || 'Não informado';
     PROJECTS[slug] = P;
     const c = {slug, P, ev:[]};
@@ -5760,12 +5779,18 @@ function addAuto(js){
   try { const box = document.querySelector('#person .p-cards[data-n]'); if (box) box.outerHTML = relatedHTML(box.dataset.n, box.dataset.k, box.dataset.r||''); } catch(e){}
   try { if (!vg.hidden) renderVg(true); } catch(e){}
   try { const cur = openView(); if (cur && VIEWS[cur].render) VIEWS[cur].render(); } catch(e){}
+  // the open Câmara or Senado page takes the new cards too (each card shows on every power it passed through)
+  try { if (openKey && !panel.hidden && !panel.querySelector('.c-head[aria-expanded="true"]')){ const top = panel.scrollTop; renderPanel(openKey); panel.scrollTop = top; } } catch(e){}
 }
 /* nothing heavy loads with the opening page: the cards of the last weeks come from a small file (projetos-recentes.json);
    the full list (projetos.json) and the roll-call votes (votos.json) load only when a page that uses them is opened */
 let projAllP = null, votosP = null;
-function needProjetos(){ if (!projAllP) projAllP = trFetch('data/projetos.json').then(addAuto).catch(()=>{ projAllP = null; }); return projAllP; }
-setTimeout(()=> trFetch('data/projetos-recentes.json').then(addAuto).catch(()=>{}), 0);
+// short, plain titles for the automatic cards, written from the official text (data/titulos.json: {slug: title})
+const TITULOS = {};
+function needProjetos(){ if (!projAllP) projAllP = titulosP().then(()=> trFetch('data/projetos.json')).then(addAuto).catch(()=>{ projAllP = null; }); return projAllP; }
+var titP = null;
+const titulosP = ()=> titP || (titP = trFetch('data/titulos.json').catch(()=> ({})).then(t=>{ Object.assign(TITULOS, (t && t.titulos) || {}); }));
+setTimeout(()=> titulosP().then(()=> trFetch('data/projetos-recentes.json')).then(addAuto).catch(()=>{}), 0);
 // data/votos.json comes compact (one character per person per vote); each vote rebuilds its {slug: [name, party, vote]}
 // map the first time something reads v.votos
 function votosAdapt(js){
