@@ -3614,7 +3614,7 @@ function timelineHTML(key){
 }
 function renderPanel(key){
   const A = AGENDA[key];
-  panel.innerHTML = `<div class="panel-head"><h2>${A.title}</h2>${infoBox(PANEL_SOURCES[key],'Fontes',`Pautas atualizadas em 3 nov 2026. Composição de hoje${OCC ? ', dos dados abertos de '+(key==='senado'?'Senado':'Câmara') : ''}.`)}</div>${liveBox(key)}<ol class="tl feed" aria-label="Propostas que passaram por aqui, da mais recente à mais antiga">${feedHTML(key)}</ol>`;
+  panel.innerHTML = `<div class="panel-head"><h2>${A.title}</h2>${infoBox(PANEL_SOURCES[key],'Fontes',`Votações e atos dos registros oficiais (dados abertos e Diário Oficial), atualizados automaticamente. Composição de hoje${OCC ? ', dos dados abertos de '+(key==='senado'?'Senado':'Câmara') : ''}.`)}</div>${liveBox(key)}<ol class="tl feed" aria-label="Propostas que passaram por aqui, da mais recente à mais antiga">${feedHTML(key)}</ol>`;
 }
 
 /* ---------- geometry (units of the circle radius, u points away from the president) ---------- */
@@ -5779,6 +5779,8 @@ function addAuto(js){
   try { const box = document.querySelector('#person .p-cards[data-n]'); if (box) box.outerHTML = relatedHTML(box.dataset.n, box.dataset.k, box.dataset.r||''); } catch(e){}
   try { if (!vg.hidden) renderVg(true); } catch(e){}
   try { const cur = openView(); if (cur && VIEWS[cur].render) VIEWS[cur].render(); } catch(e){}
+  // the open Câmara or Senado page takes the new cards too (each card shows on every power it passed through)
+  try { if (openKey && !panel.hidden && !panel.querySelector('.c-head[aria-expanded="true"]')){ const top = panel.scrollTop; renderPanel(openKey); panel.scrollTop = top; } } catch(e){}
 }
 /* nothing heavy loads with the opening page: the cards of the last weeks come from a small file (projetos-recentes.json);
    the full list (projetos.json) and the roll-call votes (votos.json) load only when a page that uses them is opened */

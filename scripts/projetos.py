@@ -479,6 +479,7 @@ def publicacao(d):
             'extra': 'Extra' in str(p.get('fonte', '')) or 'Edição extra' in str(p.get('fonte', ''))}
 
 corte_pub = (HOJE - datetime.timedelta(days=75)).isoformat()
+stf_por_texto = {}
 detalhes = 0
 por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
 # sem o número no despacho: a proposição que virou norma com a mesma ementa (a lei repete a ementa do projeto, ou a "nova ementa")
@@ -537,6 +538,13 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
     nome_ato = f'{nome} nº {numf}/{ass[:4]}' if casa != 'stf' else f'{cod} {numf}'
     if casa == 'stf':
         sl = f'{pre}-{num}'
+        # um julgamento conjunto (ADPFs 1.185 e 1.241) tem o mesmo acórdão: um cartão só, com os dois números
+        irma = stf_por_texto.get(e[:300]) if len(e) > 80 else None
+        if irma and irma in cards and irma != sl:
+            c = cards[irma]
+            if codigo not in c['code']: c['code'] += f' e {codigo}'
+            continue
+        if len(e) > 80: stf_por_texto[e[:300]] = sl
         res = re.split(r'(?<=[a-z])\.\s', e, 1)[0]
         passos = [[ass, 'STF julga a ação (acórdão do Plenário)']]
         if pub and pub['d']: passos.append([pub['d'], 'Decisão publicada no Diário Oficial da União'])
