@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T04:52-03:00",
+ "atualizado": "2026-12-07T18:45-03:00",
  "camara": [
   {
    "id": 83087,
@@ -95,7 +95,7 @@
    "id": 85545,
    "inicio": "2026-12-08T11:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
    "video": null,
@@ -105,9 +105,19 @@
    "id": 85628,
    "inicio": "2026-12-08T09:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos\r\n Homenagem ao Dia Internacional dos Direitos Humanos",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": 85671,
+   "inicio": "2026-12-08T13:55-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "video": null,
    "aoVivo": false
   }
@@ -117,7 +127,7 @@
    "id": "552092",
    "inicio": "2026-12-07T10:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
@@ -127,7 +137,7 @@
    "id": "594188",
    "inicio": "2026-12-07T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Sessão não realizada",
    "tipo": "SESSÃO NÃO DELIBERATIVA ",
    "descricao": "",
    "video": null,
