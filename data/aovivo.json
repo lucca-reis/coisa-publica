@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:07Z",
+ "atualizado": "2026-12-08T16:13Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Audiência pública: Papel do terceiro setor na promoção de direitos fundamentais e na execução de políticas públicas",
    "desde": "11h49",
    "video": "https://www.youtube.com/watch?v=agEQINqF-lM"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão especial",
-   "descricao": "",
-   "desde": "9h",
-   "video": "https://www.youtube.com/watch?v=zZ9S8VG6ymw"
   },
   {
    "casa": "senado",
