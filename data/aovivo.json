@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:46Z",
+ "atualizado": "2026-12-08T18:51Z",
  "itens": [
   {
    "casa": "camara",
@@ -114,12 +114,12 @@
   {
    "casa": "senado",
    "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação e Cultura",
-   "tipo": "Comissão de Educação e Cultura",
-   "descricao": "CE debate criação do Fator Amazônico na educação básica",
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH debate promoção e garantia dos Direitos Humanos",
    "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=c9aL36usSh0"
+   "video": "https://www.youtube.com/watch?v=WIxhPrR1yAA"
   },
   {
    "casa": "senado",
@@ -134,12 +134,12 @@
   {
    "casa": "senado",
    "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate promoção e garantia dos Direitos Humanos",
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "tipo": "Comissão de Educação e Cultura",
+   "descricao": "CE debate criação do Fator Amazônico na educação básica",
    "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=WIxhPrR1yAA"
+   "video": "https://www.youtube.com/watch?v=c9aL36usSh0"
   }
  ]
 }
