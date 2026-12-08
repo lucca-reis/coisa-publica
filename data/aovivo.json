@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:05Z",
+ "atualizado": "2026-12-08T18:10Z",
  "itens": [
   {
    "casa": "camara",
@@ -79,7 +79,7 @@
    "tipo": "Sessão de debates temáticos",
    "descricao": "",
    "desde": "13h",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=qzGwNdcSskk"
   },
   {
    "casa": "senado",
