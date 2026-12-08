@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:56Z",
+ "atualizado": "2026-12-08T19:07Z",
  "itens": [
   {
    "casa": "camara",
@@ -104,6 +104,16 @@
   {
    "casa": "senado",
    "plenario": false,
+   "sigla": "CDR",
+   "nome": "Comissão de Desenvolvimento Regional e Turismo",
+   "tipo": "Comissão de Desenvolvimento Regional e Turismo",
+   "descricao": "Reunião reunião de trabalho",
+   "desde": "15h30",
+   "video": "https://www.youtube.com/watch?v=nwbsUGYfyCc"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
    "sigla": "GTMTI",
    "nome": "Grupo de trabalho sobre regulamentação da mineração em terras indígenas.",
    "tipo": "Grupo de trabalho sobre regulamentação da mineração em terras indígenas.",
@@ -124,32 +134,22 @@
   {
    "casa": "senado",
    "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate promoção e garantia dos Direitos Humanos",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=WIxhPrR1yAA"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CMA",
-   "nome": "Comissão de Meio Ambiente",
-   "tipo": "Comissão de Meio Ambiente",
-   "descricao": "CMA vota inclusão de incêndios florestais na Lei dos Crimes Hediondos",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=7k_eA3czLjU"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
    "sigla": "CE",
    "nome": "Comissão de Educação e Cultura",
    "tipo": "Comissão de Educação e Cultura",
    "descricao": "CE debate criação do Fator Amazônico na educação básica",
    "desde": "14h",
    "video": "https://www.youtube.com/watch?v=c9aL36usSh0"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH debate promoção e garantia dos Direitos Humanos",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=WIxhPrR1yAA"
   }
  ]
 }
