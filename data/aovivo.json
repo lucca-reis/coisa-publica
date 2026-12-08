@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:51Z",
+ "atualizado": "2026-12-08T18:56Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,6 +40,16 @@
    "descricao": "Audiência pública: Impactos econômicos e mecanismos de combate à pirataria e à falsificação nos mercados de insumos agrícolas e pneumáticos",
    "desde": "15h18",
    "video": "https://www.youtube.com/watch?v=dh6dVOW2Cxk"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CPOVOS",
+   "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+   "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
+   "descricao": "Audiência pública: A fiscalização na fronteira entre Roraima e Venezuela e seus impactos",
+   "desde": "15h50",
+   "video": "https://www.youtube.com/watch?v=a-TKbsBxnlU"
   },
   {
    "casa": "camara",
