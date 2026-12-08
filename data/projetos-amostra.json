@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2662405",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662405",
-   "idDeputadoAutor": "204526",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204526",
+   "idProposicao": "2662639",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
+   "idDeputadoAutor": "74400",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/74400",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Luiz Philippe de Orleans e Bragança",
-   "siglaPartidoAutor": "PL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-   "siglaUFAutor": "SP",
+   "nomeAutor": "Paulo Pimenta",
+   "siglaPartidoAutor": "PT",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
+   "siglaUFAutor": "RS",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -994,7 +994,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "07/12/2026 01:20:36",
+     "Versao": "08/12/2026 06:21:23",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
@@ -1883,4 +1883,5 @@
       },
       {
        "Codigo": "798",
-       "S
+       "Sigla": "RSF",
+       "IR
