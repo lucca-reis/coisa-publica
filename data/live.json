@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T04:36-03:00",
+ "atualizado": "2026-12-08T17:17-03:00",
  "camara": [
   {
    "id": 83087,
@@ -93,33 +93,33 @@
   },
   {
    "id": 85545,
-   "inicio": "2026-12-08T11:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-08T11:49-03:00",
+   "fim": "2026-12-08T13:04-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=Ykk_rw4M_38",
    "aoVivo": false
   },
   {
    "id": 85628,
-   "inicio": "2026-12-08T09:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-08T09:29-03:00",
+   "fim": "2026-12-08T11:31-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos\r\n Homenagem ao Dia Internacional dos Direitos Humanos",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=wYEY4xXOlQM",
    "aoVivo": false
   },
   {
    "id": 85671,
-   "inicio": "2026-12-08T13:55-03:00",
+   "inicio": "2026-12-08T14:42-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Em Andamento",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": null,
-   "aoVivo": false
+   "video": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
+   "aoVivo": true
   }
  ],
  "senado": [
@@ -127,7 +127,7 @@
    "id": "604412",
    "inicio": "2026-12-08T09:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
@@ -137,7 +137,7 @@
    "id": "604413",
    "inicio": "2026-12-08T13:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO DE DEBATES TEMÁTICOS ",
    "descricao": "",
    "video": null,
@@ -147,11 +147,11 @@
    "id": "604370",
    "inicio": "2026-12-08T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Em andamento",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
-   "aoVivo": false
+   "aoVivo": true
   },
   {
    "id": "595428",
