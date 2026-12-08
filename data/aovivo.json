@@ -73,16 +73,6 @@
   },
   {
    "casa": "camara",
-   "plenario": false,
-   "sigla": "CAPADR",
-   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "descricao": "Audiência pública: Providências diante de ameaças a importação de carne brasileira",
-   "desde": "16h18",
-   "video": "https://www.youtube.com/watch?v=cSvOA0C6zgo"
-  },
-  {
-   "casa": "camara",
    "plenario": true,
    "sigla": "Plenário",
    "nome": "Plenário da Câmara",
