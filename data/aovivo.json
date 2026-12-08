@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T16:33Z",
+ "atualizado": "2026-12-08T16:43Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "13h12",
    "video": "https://www.youtube.com/watch?v=K7hb3i7SYUQ"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão de debates temáticos",
+   "descricao": "",
+   "desde": "13h",
+   "video": null
   },
   {
    "casa": "senado",
