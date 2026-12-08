@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:20Z",
+ "atualizado": "2026-12-08T18:26Z",
  "itens": [
   {
    "casa": "camara",
@@ -14,16 +14,6 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CPOVOS",
-   "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
-   "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "14h38",
-   "video": "https://www.youtube.com/watch?v=xwiCH-TDRp4"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CFT",
    "nome": "Comissão de Finanças e Tributação",
    "tipo": "Comissão de Finanças e Tributação",
@@ -34,12 +24,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CICS",
-   "nome": "Comissão de Indústria, Comércio e Serviços",
-   "tipo": "Comissão de Indústria, Comércio e Serviços",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "15h01",
-   "video": "https://www.youtube.com/watch?v=vHPOiu3P-vU"
+   "sigla": "CEXBRLEG",
+   "nome": "Comissão Externa destinada a discutir os atos de pirataria e a agenda do chamado “Brasil Legal”",
+   "tipo": "Comissão Externa destinada a discutir os atos de pirataria e a agenda do chamado “Brasil Legal”",
+   "descricao": "Audiência pública: Impactos econômicos e mecanismos de combate à pirataria e à falsificação nos mercados de insumos agrícolas e pneumáticos",
+   "desde": "15h18",
+   "video": "https://www.youtube.com/watch?v=dh6dVOW2Cxk"
   },
   {
    "casa": "camara",
@@ -60,6 +50,16 @@
    "descricao": "Reunião de comparecimento de ministro(a): Reunião de Comparecimento do Ministro de Estado da Justiça e Segurança Pública",
    "desde": "14h17",
    "video": "https://www.youtube.com/watch?v=wf_N44etUk8"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CCJC",
+   "nome": "Comissão de Constituição e Justiça e de Cidadania",
+   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "15h23",
+   "video": "https://www.youtube.com/watch?v=s-RFITLiBS8"
   },
   {
    "casa": "camara",
