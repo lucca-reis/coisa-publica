@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-08T13:24Z",
+ "atualizado": "2026-12-08T13:44Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Audiência pública: Alternativas para o financiamento das despesas do Programa Nacional de Infraestrutura Escolar (PNE 2026-2036), objeto do PLP 265/2025.",
+   "desde": "10h32",
+   "video": "https://www.youtube.com/watch?v=iQnev8NXwE0"
+  },
   {
    "casa": "camara",
    "plenario": false,
