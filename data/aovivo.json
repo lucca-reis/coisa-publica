@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-08T12:53Z",
+ "atualizado": "2026-12-08T13:14Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CSAUDE",
+   "nome": "Comissão de Saúde",
+   "tipo": "Comissão de Saúde",
+   "descricao": "Audiência pública: Impactos do reajuste dos preços de radioisótopos e radiofármacos promovidos pela Comissão de Energia Nuclear - CNEN, bem como os riscos à continuidade e ao acess",
+   "desde": "10h04",
+   "video": "https://www.youtube.com/watch?v=0HVS9xSLh3Y"
+  },
   {
    "casa": "camara",
    "plenario": true,
