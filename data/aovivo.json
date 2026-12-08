@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-08T15:47Z",
+ "atualizado": "2026-12-08T16:07Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão não deliberativa solene",
-   "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
-   "desde": "11h49",
-   "video": "https://www.youtube.com/watch?v=Ykk_rw4M_38"
-  },
   {
    "casa": "camara",
    "plenario": false,
