@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:10Z",
+ "atualizado": "2026-12-08T18:20Z",
  "itens": [
   {
    "casa": "camara",
@@ -80,6 +80,16 @@
    "descricao": "",
    "desde": "13h",
    "video": "https://www.youtube.com/watch?v=qzGwNdcSskk"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "GTMTI",
+   "nome": "Grupo de trabalho sobre regulamentação da mineração em terras indígenas.",
+   "tipo": "Grupo de trabalho sobre regulamentação da mineração em terras indígenas.",
+   "descricao": "Reunião audiência pública interativa",
+   "desde": "14h30",
+   "video": null
   },
   {
    "casa": "senado",
