@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T18:45-03:00",
+ "atualizado": "2026-12-08T04:36-03:00",
  "camara": [
   {
    "id": 83087,
@@ -124,26 +124,6 @@
  ],
  "senado": [
   {
-   "id": "552092",
-   "inicio": "2026-12-07T10:00-03:00",
-   "fim": null,
-   "situacao": "Encerrada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "594188",
-   "inicio": "2026-12-07T14:00-03:00",
-   "fim": null,
-   "situacao": "Sessão não realizada",
-   "tipo": "SESSÃO NÃO DELIBERATIVA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
    "id": "604412",
    "inicio": "2026-12-08T09:00-03:00",
    "fim": null,
@@ -229,6 +209,26 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO NÃO DELIBERATIVA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "603082",
+   "inicio": "2026-12-15T10:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594195",
+   "inicio": "2026-12-15T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
