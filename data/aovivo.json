@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T14:50Z",
+ "atualizado": "2026-12-08T14:56Z",
  "itens": [
   {
    "casa": "camara",
@@ -23,6 +23,16 @@
   },
   {
    "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
+   "desde": "11h49",
+   "video": "https://www.youtube.com/watch?v=Ykk_rw4M_38"
+  },
+  {
+   "casa": "camara",
    "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
@@ -30,6 +40,16 @@
    "descricao": "Audiência pública: Efeitos do encerramento do regime de transição do Free Flow",
    "desde": "10h12",
    "video": "https://www.youtube.com/watch?v=F1XzGZIaGWA"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CLP",
+   "nome": "Comissão de Legislação Participativa",
+   "tipo": "Comissão de Legislação Participativa",
+   "descricao": "Audiência pública: Papel do terceiro setor na promoção de direitos fundamentais e na execução de políticas públicas",
+   "desde": "11h49",
+   "video": "https://www.youtube.com/watch?v=agEQINqF-lM"
   },
   {
    "casa": "senado",
