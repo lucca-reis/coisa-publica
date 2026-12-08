@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:30Z",
+ "atualizado": "2026-12-08T21:41Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "Reunião: Reunião interna para debater o parecer do relator",
    "desde": "17h32",
    "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CDHMIR",
-   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "descricao": "Audiência pública: Regulação da inteligência artificial no Brasil",
-   "desde": "16h46",
-   "video": "https://www.youtube.com/watch?v=TH5PX1OTRDk"
   },
   {
    "casa": "camara",
