@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:00Z",
+ "atualizado": "2026-12-08T21:05Z",
  "itens": [
   {
    "casa": "camara",
@@ -70,16 +70,6 @@
    "descricao": "",
    "desde": "14h",
    "video": "https://www.youtube.com/watch?v=THKBh3GHjFc"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDR",
-   "nome": "Comissão de Desenvolvimento Regional e Turismo",
-   "tipo": "Comissão de Desenvolvimento Regional e Turismo",
-   "descricao": "Reunião reunião de trabalho",
-   "desde": "15h30",
-   "video": "https://www.youtube.com/watch?v=nwbsUGYfyCc"
   }
  ]
 }
