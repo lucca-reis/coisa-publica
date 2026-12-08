@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T19:32Z",
+ "atualizado": "2026-12-08T19:48Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Audiência pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas",
    "desde": "15h36",
    "video": "https://www.youtube.com/watch?v=Pr2Ue1GThpA"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CTRAB",
+   "nome": "Comissão de Trabalho",
+   "tipo": "Comissão de Trabalho",
+   "descricao": "Audiência pública: Os impactos da Inteligência Artificial no mundo do trabalho.\"",
+   "desde": "16h43",
+   "video": "https://www.youtube.com/watch?v=3EcoT1ybTDs"
   },
   {
    "casa": "camara",
@@ -54,12 +64,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CCJC",
-   "nome": "Comissão de Constituição e Justiça e de Cidadania",
-   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "15h23",
-   "video": "https://www.youtube.com/watch?v=s-RFITLiBS8"
+   "sigla": "CDHMIR",
+   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "descricao": "Audiência pública: Regulação da inteligência artificial no Brasil",
+   "desde": "16h46",
+   "video": "https://www.youtube.com/watch?v=TH5PX1OTRDk"
   },
   {
    "casa": "camara",
