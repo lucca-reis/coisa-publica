@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T19:58Z",
+ "atualizado": "2026-12-08T20:08Z",
  "itens": [
   {
    "casa": "camara",
@@ -24,16 +24,6 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CFT",
-   "nome": "Comissão de Finanças e Tributação",
-   "tipo": "Comissão de Finanças e Tributação",
-   "descricao": "Audiência pública: Implementação da Reforma Tributária do consumo",
-   "desde": "14h",
-   "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CPOVOS",
    "nome": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
    "tipo": "Comissão da Amazônia e dos Povos Originários e Tradicionais",
@@ -50,16 +40,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação do parecer do relator à PEC 32/15 e apensadas",
    "desde": "14h28",
    "video": "https://www.youtube.com/watch?v=MShLubRqZCw"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CSPCCO",
-   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
-   "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
-   "descricao": "Reunião de comparecimento de ministro(a): Reunião de Comparecimento do Ministro de Estado da Justiça e Segurança Pública",
-   "desde": "14h17",
-   "video": "https://www.youtube.com/watch?v=wf_N44etUk8"
   },
   {
    "casa": "camara",
