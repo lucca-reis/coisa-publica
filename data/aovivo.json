@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T19:17Z",
+ "atualizado": "2026-12-08T19:22Z",
  "itens": [
   {
    "casa": "camara",
@@ -80,6 +80,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "15h23",
    "video": "https://www.youtube.com/watch?v=s-RFITLiBS8"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Audiência pública: Providências diante de ameaças a importação de carne brasileira",
+   "desde": "16h18",
+   "video": "https://www.youtube.com/watch?v=cSvOA0C6zgo"
   },
   {
    "casa": "camara",
