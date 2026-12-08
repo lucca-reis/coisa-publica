@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T12:33Z",
+ "atualizado": "2026-12-08T12:53Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos",
    "desde": "9h29",
    "video": "https://www.youtube.com/watch?v=wYEY4xXOlQM"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=SI07VuqcBbQ"
   }
  ]
 }
