@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-08T12:28Z",
- "itens": []
+ "atualizado": "2026-12-08T12:33Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos",
+   "desde": "9h29",
+   "video": "https://www.youtube.com/watch?v=wYEY4xXOlQM"
+  }
+ ]
 }
