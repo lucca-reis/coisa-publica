@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-08T17:09Z",
+ "atualizado": "2026-12-08T17:19Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "PL308020",
+   "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 3080, de 2020, do Senhor Alexandre Frota, que \"Institui a política pública nacional para garantia, proteção e ampliação dos direitos das pessoas com Transtorno do Espectro Autismo, e dá outras providências\", e apensados",
+   "tipo": "Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 3080, de 2020, do Senhor Alexandre Frota, que \"Institui a política pública nacional para garantia, proteção e ampliação dos direitos das pessoas com Transtorno do Espectro Autismo, e dá outras providências\", e apensados",
+   "descricao": "Reunião deliberativa: Discussão e votação do parecer do relator, dep. Marangoni",
+   "desde": "14h13",
+   "video": "https://www.youtube.com/watch?v=No-6VDJC6wY"
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -20,16 +30,6 @@
    "descricao": "",
    "desde": "13h",
    "video": null
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDR",
-   "nome": "Comissão de Desenvolvimento Regional e Turismo",
-   "tipo": "Comissão de Desenvolvimento Regional e Turismo",
-   "descricao": "Senado debate regras para formação e exercício da profissão de Turismólogo",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=Ti2QeuMCMcI"
   }
  ]
 }
