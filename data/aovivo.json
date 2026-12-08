@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-08T22:22Z",
+ "atualizado": "2026-12-08T22:37Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CSAUDE",
-   "nome": "Comissão de Saúde",
-   "tipo": "Comissão de Saúde",
-   "descricao": "Audiência pública: A regulamentação da enfermagem na atenção domiciliar (home care)",
-   "desde": "17h20",
-   "video": "https://www.youtube.com/watch?v=sJfzv-pNlS0"
-  },
   {
    "casa": "camara",
    "plenario": true,
