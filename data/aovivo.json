@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:50Z",
+ "atualizado": "2026-12-08T18:05Z",
  "itens": [
   {
    "casa": "camara",
@@ -30,6 +30,16 @@
    "descricao": "Audiência pública: Implementação da Reforma Tributária do consumo",
    "desde": "14h",
    "video": null
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CICS",
+   "nome": "Comissão de Indústria, Comércio e Serviços",
+   "tipo": "Comissão de Indústria, Comércio e Serviços",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "15h01",
+   "video": "https://www.youtube.com/watch?v=vHPOiu3P-vU"
   },
   {
    "casa": "camara",
@@ -80,6 +90,16 @@
    "descricao": "CCJ discute projeto que permite terceirização de serviços em presídios",
    "desde": "14h",
    "video": "https://www.youtube.com/watch?v=-uQ5dmab2lY"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "tipo": "Comissão de Educação e Cultura",
+   "descricao": "CE debate criação do Fator Amazônico na educação básica",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=c9aL36usSh0"
   },
   {
    "casa": "senado",
