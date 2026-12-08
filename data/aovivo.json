@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-08T17:19Z",
+ "atualizado": "2026-12-08T17:29Z",
  "itens": [
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "PL308020",
-   "nome": "Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 3080, de 2020, do Senhor Alexandre Frota, que \"Institui a política pública nacional para garantia, proteção e ampliação dos direitos das pessoas com Transtorno do Espectro Autismo, e dá outras providências\", e apensados",
-   "tipo": "Comissão Especial destinada a proferir parecer ao Projeto de Lei nº 3080, de 2020, do Senhor Alexandre Frota, que \"Institui a política pública nacional para garantia, proteção e ampliação dos direitos das pessoas com Transtorno do Espectro Autismo, e dá outras providências\", e apensados",
-   "descricao": "Reunião deliberativa: Discussão e votação do parecer do relator, dep. Marangoni",
-   "desde": "14h13",
-   "video": "https://www.youtube.com/watch?v=No-6VDJC6wY"
+   "sigla": "CFT",
+   "nome": "Comissão de Finanças e Tributação",
+   "tipo": "Comissão de Finanças e Tributação",
+   "descricao": "Audiência pública: Implementação da Reforma Tributária do consumo",
+   "desde": "14h",
+   "video": null
   },
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CPD",
-   "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
-   "tipo": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "13h12",
-   "video": "https://www.youtube.com/watch?v=K7hb3i7SYUQ"
+   "sigla": "CSPCCO",
+   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "descricao": "Reunião de comparecimento de ministro(a): Reunião de Comparecimento do Ministro de Estado da Justiça e Segurança Pública",
+   "desde": "14h17",
+   "video": "https://www.youtube.com/watch?v=wf_N44etUk8"
   },
   {
    "casa": "senado",
