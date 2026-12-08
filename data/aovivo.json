@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T14:45Z",
+ "atualizado": "2026-12-08T14:50Z",
  "itens": [
   {
    "casa": "camara",
@@ -44,22 +44,22 @@
   {
    "casa": "senado",
    "plenario": false,
+   "sigla": "CEsp",
+   "nome": "Comissão de Esporte",
+   "tipo": "Comissão de Esporte",
+   "descricao": "CEsp vota projetos sobre corridas de rua e isenção fiscal para entidades esportivas 8/12/26",
+   "desde": "11h",
+   "video": "https://www.youtube.com/watch?v=Lr6nuE0G6tU"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
    "sigla": "CAE",
    "nome": "Comissão de Assuntos Econômicos",
    "tipo": "Comissão de Assuntos Econômicos",
    "descricao": "CAE vota projeto que cria o Programa de Medicamentos do Trabalhador",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=LeUBqx10k7c"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CRE",
-   "nome": "Comissão de Relações Exteriores e Defesa Nacional",
-   "tipo": "Comissão de Relações Exteriores e Defesa Nacional",
-   "descricao": "CRE debate mudanças na composição da faixa de fronteira",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=_xW9muvisgc"
   },
   {
    "casa": "senado",
