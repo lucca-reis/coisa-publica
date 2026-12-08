@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-08T16:13Z",
+ "atualizado": "2026-12-08T16:18Z",
  "itens": [
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CLP",
-   "nome": "Comissão de Legislação Participativa",
-   "tipo": "Comissão de Legislação Participativa",
-   "descricao": "Audiência pública: Papel do terceiro setor na promoção de direitos fundamentais e na execução de políticas públicas",
-   "desde": "11h49",
-   "video": "https://www.youtube.com/watch?v=agEQINqF-lM"
+   "sigla": "CPD",
+   "nome": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
+   "tipo": "Comissão de Defesa dos Direitos das Pessoas com Deficiência",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "13h12",
+   "video": "https://www.youtube.com/watch?v=K7hb3i7SYUQ"
   },
   {
    "casa": "senado",
