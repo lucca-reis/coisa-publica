@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-08T19:27Z",
+ "atualizado": "2026-12-08T19:32Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CMADS",
-   "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-   "tipo": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-   "descricao": "Audiência pública: Dispositivos de escape para fauna em canais artificiais (PL 1598/26)",
-   "desde": "14h26",
-   "video": "https://www.youtube.com/watch?v=I_qmHDpGaxk"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -30,16 +20,6 @@
    "descricao": "Audiência pública: Implementação da Reforma Tributária do consumo",
    "desde": "14h",
    "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CEXBRLEG",
-   "nome": "Comissão Externa destinada a discutir os atos de pirataria e a agenda do chamado “Brasil Legal”",
-   "tipo": "Comissão Externa destinada a discutir os atos de pirataria e a agenda do chamado “Brasil Legal”",
-   "descricao": "Audiência pública: Impactos econômicos e mecanismos de combate à pirataria e à falsificação nos mercados de insumos agrícolas e pneumáticos",
-   "desde": "15h18",
-   "video": "https://www.youtube.com/watch?v=dh6dVOW2Cxk"
   },
   {
    "casa": "camara",
@@ -120,26 +100,6 @@
    "descricao": "Reunião audiência pública interativa",
    "desde": "14h30",
    "video": null
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação e Cultura",
-   "tipo": "Comissão de Educação e Cultura",
-   "descricao": "CE debate criação do Fator Amazônico na educação básica",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=c9aL36usSh0"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate promoção e garantia dos Direitos Humanos",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=WIxhPrR1yAA"
   }
  ]
 }
