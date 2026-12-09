@@ -66,6 +66,20 @@ jobs:
             fi
             if [ "$rodada" -lt 10 ]; then sleep 300; fi
           done
+      - name: Chamar os cartões nos horários marcados
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # o agendamento do GitHub atrasa horas o projetos.yml; esta corrente roda o dia todo e o chama na hora certa:
+          # 9h, 12h, 15h, 18h e 21h de segunda a sexta e 15h no sábado e no domingo (Brasília), se não rodou nas últimas 2h30
+          H=$(TZ=America/Sao_Paulo date +%-H); D=$(TZ=America/Sao_Paulo date +%u)
+          if { [ "$D" -le 5 ] && echo " 9 12 15 18 21 " | grep -q " $H "; } || { [ "$D" -ge 6 ] && [ "$H" -eq 15 ]; }; then
+            ULT=$(gh run list --workflow projetos.yml -R "$GITHUB_REPOSITORY" -L 1 --json createdAt -q '.[0].createdAt' || echo "")
+            if [ -z "$ULT" ] || [ $(( $(date +%s) - $(date -d "$ULT" +%s) )) -gt 9000 ]; then
+              gh workflow run projetos.yml --ref main -R "$GITHUB_REPOSITORY" || true
+            fi
+          fi
       - name: Chamar a rodada seguinte
         if: always()
         env:
