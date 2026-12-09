@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-09T11:26Z",
- "itens": []
+ "atualizado": "2026-12-09T11:47Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CTRAB",
+   "nome": "Comissão de Trabalho",
+   "tipo": "Comissão de Trabalho",
+   "descricao": "Mesa redonda: Discussão da pauta e outros assuntos relativos à comissão",
+   "desde": "8h",
+   "video": null
+  }
+ ]
 }
