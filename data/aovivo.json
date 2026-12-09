@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:22Z",
+ "atualizado": "2026-12-09T15:27Z",
  "itens": [
   {
    "casa": "camara",
@@ -60,6 +60,16 @@
    "descricao": "",
    "desde": "10h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CAE",
+   "nome": "Comissão de Assuntos Econômicos",
+   "tipo": "Comissão de Assuntos Econômicos",
+   "descricao": "CAE vota proposta de alíquota da Contribuição Social sobre Bens e Serviços",
+   "desde": "12h",
+   "video": "https://www.youtube.com/watch?v=FbeJGIQnJxc"
   },
   {
    "casa": "senado",
