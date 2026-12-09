@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:43Z",
+ "atualizado": "2026-12-09T12:53Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,6 +20,16 @@
    "descricao": "Mesa redonda: Discussão da pauta e assuntos internos",
    "desde": "9h30",
    "video": null
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CSAUDE",
+   "nome": "Comissão de Saúde",
+   "tipo": "Comissão de Saúde",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "9h46",
+   "video": "https://www.youtube.com/watch?v=Vfmi7FvHKj8"
   },
   {
    "casa": "camara",
