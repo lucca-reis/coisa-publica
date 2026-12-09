@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:32Z",
+ "atualizado": "2026-12-09T12:43Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Homenagem ao Dia Internacional Contra a Corrupção",
    "desde": "9h23",
    "video": "https://www.youtube.com/watch?v=Avb232PlFHI"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Mesa redonda: Discussão da pauta e assuntos internos",
+   "desde": "9h30",
+   "video": null
   },
   {
    "casa": "camara",
