@@ -1,26 +1,6 @@
 {
- "atualizado": "2026-12-09T15:53Z",
+ "atualizado": "2026-12-09T15:58Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão não deliberativa solene",
-   "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
-   "desde": "11h14",
-   "video": "https://www.youtube.com/watch?v=jdWa4QdqstQ"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CSAUDE",
-   "nome": "Comissão de Saúde",
-   "tipo": "Comissão de Saúde",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "9h46",
-   "video": "https://www.youtube.com/watch?v=Vfmi7FvHKj8"
-  },
   {
    "casa": "camara",
    "plenario": false,
