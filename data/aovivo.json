@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-09T14:20Z",
+ "atualizado": "2026-12-09T14:26Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
+   "desde": "11h14",
+   "video": "https://www.youtube.com/watch?v=jdWa4QdqstQ"
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -100,6 +110,16 @@
    "descricao": "",
    "desde": "10h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH analisa marcação gratuita de assentos para menores de 16 anos em voos",
+   "desde": "11h",
+   "video": "https://www.youtube.com/watch?v=6L3oNtPfbbQ"
   },
   {
    "casa": "senado",
