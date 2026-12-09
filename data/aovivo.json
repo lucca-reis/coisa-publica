@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:15Z",
+ "atualizado": "2026-12-09T14:20Z",
  "itens": [
   {
    "casa": "camara",
@@ -99,7 +99,7 @@
    "tipo": "Sessão especial",
    "descricao": "",
    "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=LI5QDSy0y-M"
+   "video": null
   },
   {
    "casa": "senado",
