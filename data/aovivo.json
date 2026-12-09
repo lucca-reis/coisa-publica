@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:29Z",
+ "atualizado": "2026-12-09T13:34Z",
  "itens": [
   {
    "casa": "camara",
@@ -14,12 +14,22 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação",
-   "tipo": "Comissão de Educação",
-   "descricao": "Mesa redonda: Discussão da pauta e assuntos internos",
-   "desde": "9h30",
-   "video": null
+   "sigla": "CTRAB",
+   "nome": "Comissão de Trabalho",
+   "tipo": "Comissão de Trabalho",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h21",
+   "video": "https://www.youtube.com/watch?v=Mlxw2-65Ln8"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CREDN",
+   "nome": "Comissão de Relações Exteriores e de Defesa Nacional",
+   "tipo": "Comissão de Relações Exteriores e de Defesa Nacional",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h29",
+   "video": "https://www.youtube.com/watch?v=f1m6Dso0_XA"
   },
   {
    "casa": "camara",
@@ -29,7 +39,7 @@
    "tipo": "Comissão de Defesa do Consumidor",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h20",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=c8zQPdws1ek"
   },
   {
    "casa": "camara",
@@ -54,16 +64,6 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CME",
-   "nome": "Comissão de Minas e Energia",
-   "tipo": "Comissão de Minas e Energia",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h14",
-   "video": "https://www.youtube.com/watch?v=YZ2n6deEic0"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CAPADR",
    "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
    "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
@@ -84,32 +84,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CINDRE",
-   "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
-   "tipo": "Comissão de Integração Nacional e Desenvolvimento Regional",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h19",
-   "video": "https://www.youtube.com/watch?v=ydYPVCJn8ik"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
    "tipo": "Comissão de Viação e Transportes",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h20",
-   "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CCTI",
-   "nome": "Comissão de Ciência, Tecnologia e Inovação",
-   "tipo": "Comissão de Ciência, Tecnologia e Inovação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "9h56",
-   "video": "https://www.youtube.com/watch?v=LyAXJpGcidA"
+   "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
   },
   {
    "casa": "senado",
