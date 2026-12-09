@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-09T14:10Z",
+ "atualizado": "2026-12-09T14:15Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão não deliberativa solene",
-   "descricao": "Homenagem ao Dia Internacional Contra a Corrupção",
-   "desde": "9h23",
-   "video": "https://www.youtube.com/watch?v=Avb232PlFHI"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -78,8 +68,8 @@
    "nome": "Comissão de Constituição e Justiça e de Cidadania",
    "tipo": "Comissão de Constituição e Justiça e de Cidadania",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h43",
-   "video": "https://www.youtube.com/watch?v=6RTJ57g1D38"
+   "desde": "11h14",
+   "video": "https://www.youtube.com/watch?v=dVkzsNYsJqI"
   },
   {
    "casa": "camara",
@@ -102,16 +92,6 @@
    "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
   },
   {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CDE",
-   "nome": "Comissão de Desenvolvimento Econômico",
-   "tipo": "Comissão de Desenvolvimento Econômico",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h40",
-   "video": "https://www.youtube.com/watch?v=_sGahm-tGIc"
-  },
-  {
    "casa": "senado",
    "plenario": true,
    "sigla": "Plenário",
@@ -119,7 +99,7 @@
    "tipo": "Sessão especial",
    "descricao": "",
    "desde": "10h",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=LI5QDSy0y-M"
   },
   {
    "casa": "senado",
