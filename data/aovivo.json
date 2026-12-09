@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-09T12:22Z",
+ "atualizado": "2026-12-09T12:32Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem ao Dia Internacional Contra a Corrupção",
+   "desde": "9h23",
+   "video": "https://www.youtube.com/watch?v=Avb232PlFHI"
+  },
   {
    "casa": "camara",
    "plenario": false,
