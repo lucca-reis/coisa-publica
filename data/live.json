@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:17-03:00",
+ "atualizado": "2026-12-09T02:37-03:00",
  "camara": [
   {
    "id": 83087,
@@ -15,7 +15,7 @@
    "id": 83195,
    "inicio": "2026-12-09T09:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia Internacional Contra a Corrupção\r\n Homenagem ao Dia Internacional Contra a Corrupção",
    "video": null,
@@ -75,7 +75,7 @@
    "id": 85466,
    "inicio": "2026-12-09T11:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
    "video": null,
@@ -114,45 +114,25 @@
   {
    "id": 85671,
    "inicio": "2026-12-08T14:42-03:00",
-   "fim": null,
-   "situacao": "Em Andamento",
+   "fim": "2026-12-08T22:03-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "video": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
-   "aoVivo": true
+   "aoVivo": false
+  },
+  {
+   "id": 85690,
+   "inicio": "2026-12-09T13:55-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": null,
+   "aoVivo": false
   }
  ],
  "senado": [
-  {
-   "id": "604412",
-   "inicio": "2026-12-08T09:00-03:00",
-   "fim": null,
-   "situacao": "Encerrada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "604413",
-   "inicio": "2026-12-08T13:00-03:00",
-   "fim": null,
-   "situacao": "Encerrada",
-   "tipo": "SESSÃO DE DEBATES TEMÁTICOS ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "604370",
-   "inicio": "2026-12-08T14:00-03:00",
-   "fim": null,
-   "situacao": "Em andamento",
-   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": true
-  },
   {
    "id": "595428",
    "inicio": "2026-12-09T10:00-03:00",
@@ -226,6 +206,26 @@
   {
    "id": "594195",
    "inicio": "2026-12-15T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "602554",
+   "inicio": "2026-12-16T10:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO SOLENE ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594196",
+   "inicio": "2026-12-16T14:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
