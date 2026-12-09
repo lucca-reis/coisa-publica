@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-09T19:15Z",
+ "atualizado": "2026-12-09T19:30Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "tipo": "Comissão de Desenvolvimento Econômico",
+   "descricao": "Audiência pública: Discussão sobre os desafios estruturais que compõem o Custo Brasil, seus impactos sobre a competitividade da economia nacional e as medidas necessárias a sua red",
+   "desde": "16h19",
+   "video": "https://www.youtube.com/watch?v=MgA_pJmliqs"
+  },
   {
    "casa": "camara",
    "plenario": false,
