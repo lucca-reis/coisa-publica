@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:52Z",
+ "atualizado": "2026-12-09T21:08Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,6 +40,16 @@
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "desde": "15h04",
    "video": "https://www.youtube.com/watch?v=RCb6B3huzGI"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão deliberativa ordinária",
+   "descricao": "",
+   "desde": "14h",
+   "video": null
   }
  ]
 }
