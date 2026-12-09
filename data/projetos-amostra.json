@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2662639",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639",
-   "idDeputadoAutor": "74400",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/74400",
+   "idProposicao": "2663297",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663297",
+   "idDeputadoAutor": "204536",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Paulo Pimenta",
-   "siglaPartidoAutor": "PT",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36844",
-   "siglaUFAutor": "RS",
+   "nomeAutor": "Kim Kataguiri",
+   "siglaPartidoAutor": "MISSÃO",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/38011",
+   "siglaUFAutor": "SP",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1884,4 +1884,4 @@
       {
        "Codigo": "798",
        "Sigla": "RSF",
-       "IR
+    
