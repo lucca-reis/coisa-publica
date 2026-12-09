@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T02:37-03:00",
+ "atualizado": "2026-12-09T17:40-03:00",
  "camara": [
   {
    "id": 83087,
@@ -13,12 +13,12 @@
   },
   {
    "id": 83195,
-   "inicio": "2026-12-09T09:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-09T09:23-03:00",
+   "fim": "2026-12-09T11:06-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia Internacional Contra a Corrupção\r\n Homenagem ao Dia Internacional Contra a Corrupção",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=Avb232PlFHI",
    "aoVivo": false
   },
   {
@@ -73,12 +73,12 @@
   },
   {
    "id": 85466,
-   "inicio": "2026-12-09T11:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-09T11:14-03:00",
+   "fim": "2026-12-09T12:51-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=jdWa4QdqstQ",
    "aoVivo": false
   },
   {
@@ -123,13 +123,13 @@
   },
   {
    "id": 85690,
-   "inicio": "2026-12-09T13:55-03:00",
+   "inicio": "2026-12-09T15:04-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Em Andamento",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": null,
-   "aoVivo": false
+   "video": "https://www.youtube.com/watch?v=RCb6B3huzGI",
+   "aoVivo": true
   }
  ],
  "senado": [
@@ -137,7 +137,7 @@
    "id": "595428",
    "inicio": "2026-12-09T10:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
@@ -147,7 +147,7 @@
    "id": "594192",
    "inicio": "2026-12-09T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Suspensa",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
