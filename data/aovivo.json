@@ -1,26 +1,6 @@
 {
- "atualizado": "2026-12-09T21:08Z",
+ "atualizado": "2026-12-09T21:33Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CSAUDE",
-   "nome": "Comissão de Saúde",
-   "tipo": "Comissão de Saúde",
-   "descricao": "Audiência pública: Implementação da Rede Nacional de Hospitais e Serviços Inteligentes do SUS",
-   "desde": "17h21",
-   "video": "https://www.youtube.com/watch?v=RBOob0yMHs0"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CME",
-   "nome": "Comissão de Minas e Energia",
-   "tipo": "Comissão de Minas e Energia",
-   "descricao": "Audiência pública: Proposta da ANEEL de enquadramento automático de consumidores de baixa tensão na \"Tarifa Hora Certa\" e seus impactos econômicos",
-   "desde": "16h04",
-   "video": "https://www.youtube.com/watch?v=6SHESYZip5c"
-  },
   {
    "casa": "camara",
    "plenario": false,
