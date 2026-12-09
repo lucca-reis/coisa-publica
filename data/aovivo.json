@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:53Z",
+ "atualizado": "2026-12-09T13:03Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,6 +40,16 @@
    "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
    "desde": "9h",
    "video": null
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CCTI",
+   "nome": "Comissão de Ciência, Tecnologia e Inovação",
+   "tipo": "Comissão de Ciência, Tecnologia e Inovação",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "9h56",
+   "video": "https://www.youtube.com/watch?v=LyAXJpGcidA"
   },
   {
    "casa": "camara",
