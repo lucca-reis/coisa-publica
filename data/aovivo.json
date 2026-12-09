@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:47Z",
+ "atualizado": "2026-12-09T17:52Z",
  "itens": [
   {
    "casa": "camara",
@@ -30,6 +30,16 @@
    "descricao": "Audiência pública: Plano Nacional de Políticas Culturais para os Povos Indígenas",
    "desde": "14h44",
    "video": "https://www.youtube.com/watch?v=1Y0PE5uhr0c"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CEXEXPLO",
+   "nome": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
+   "tipo": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
+   "descricao": "Audiência pública: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil",
+   "desde": "14h45",
+   "video": null
   },
   {
    "casa": "senado",
