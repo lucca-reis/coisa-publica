@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-09T17:21Z",
+ "atualizado": "2026-12-09T17:27Z",
  "itens": [
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CIDOSO",
-   "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
-   "tipo": "Comissão de Defesa dos Direitos da Pessoa Idosa",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "13h37",
-   "video": "https://www.youtube.com/watch?v=oGbIa4d02wg"
+   "sigla": "CSPCCO",
+   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "descricao": "Audiência pública: Avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público",
+   "desde": "14h23",
+   "video": "https://www.youtube.com/watch?v=yy-8KSu-KYA"
   },
   {
    "casa": "senado",
@@ -20,6 +20,26 @@
    "descricao": "",
    "desde": "14h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CRA",
+   "nome": "Comissão de Agricultura e Reforma Agrária",
+   "tipo": "Comissão de Agricultura e Reforma Agrária",
+   "descricao": "Reunião deliberativa",
+   "desde": "14h10",
+   "video": "https://www.youtube.com/watch?v=rO-aQI-Ogas"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CSP",
+   "nome": "Comissão de Segurança Pública",
+   "tipo": "Comissão de Segurança Pública",
+   "descricao": "CSP vota abate de drones por forças de segurança e punição a domínio de facções",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=6I0EuXTOOyw"
   }
  ]
 }
