@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:44Z",
+ "atualizado": "2026-12-09T13:54Z",
  "itens": [
   {
    "casa": "camara",
@@ -80,6 +80,26 @@
    "descricao": "Audiência pública: Obras e serviços de engenharia com indícios de irregularidades graves",
    "desde": "10h09",
    "video": "https://www.youtube.com/watch?v=2ECZcDhFKrA"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CCJC",
+   "nome": "Comissão de Constituição e Justiça e de Cidadania",
+   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h43",
+   "video": "https://www.youtube.com/watch?v=6RTJ57g1D38"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDU",
+   "nome": "Comissão de Desenvolvimento Urbano",
+   "tipo": "Comissão de Desenvolvimento Urbano",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h54",
+   "video": "https://www.youtube.com/watch?v=-gVvxE0DS7I"
   },
   {
    "casa": "camara",
