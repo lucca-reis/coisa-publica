@@ -1,26 +1,6 @@
 {
- "atualizado": "2026-12-09T15:58Z",
+ "atualizado": "2026-12-09T16:13Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
-   "tipo": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
-   "descricao": "Audiência pública: Obras e serviços de engenharia com indícios de irregularidades graves",
-   "desde": "10h09",
-   "video": "https://www.youtube.com/watch?v=2ECZcDhFKrA"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão especial",
-   "descricao": "",
-   "desde": "10h",
-   "video": null
-  },
   {
    "casa": "senado",
    "plenario": false,
