@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:05Z",
+ "atualizado": "2026-12-09T14:10Z",
  "itens": [
   {
    "casa": "camara",
@@ -119,7 +119,17 @@
    "tipo": "Sessão especial",
    "descricao": "",
    "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=LI5QDSy0y-M"
+   "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação e Cultura",
+   "tipo": "Comissão de Educação e Cultura",
+   "descricao": "CE analisa projetos sobre educação, alimentação escolar e cultura",
+   "desde": "10h30",
+   "video": "https://www.youtube.com/watch?v=5qUu1uCu7YA"
   },
   {
    "casa": "senado",
@@ -127,9 +137,9 @@
    "sigla": "CCT",
    "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
    "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
-   "descricao": "CCT vota projetos sobre inteligência artificial, finanças abertas e radiodifusão",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=dZvwc8Hplkw"
+   "descricao": "CCT debate avanço da inteligência artificial e impactos na cibersegurança",
+   "desde": "10h30",
+   "video": "https://www.youtube.com/watch?v=awPkkn38wXU"
   },
   {
    "casa": "senado",
