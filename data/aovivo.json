@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:27Z",
+ "atualizado": "2026-12-09T15:37Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h29",
    "video": "https://www.youtube.com/watch?v=f1m6Dso0_XA"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CDC",
-   "nome": "Comissão de Defesa do Consumidor",
-   "tipo": "Comissão de Defesa do Consumidor",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h20",
-   "video": "https://www.youtube.com/watch?v=c8zQPdws1ek"
   },
   {
    "casa": "camara",
