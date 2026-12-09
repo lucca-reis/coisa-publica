@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:41Z",
+ "atualizado": "2026-12-09T14:51Z",
  "itens": [
   {
    "casa": "camara",
@@ -90,6 +90,16 @@
    "descricao": "CDH analisa marcação gratuita de assentos para menores de 16 anos em voos",
    "desde": "11h",
    "video": "https://www.youtube.com/watch?v=6L3oNtPfbbQ"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CI",
+   "nome": "Comissão de Serviços de Infraestrutura",
+   "tipo": "Comissão de Serviços de Infraestrutura",
+   "descricao": "Ministro dos Transportes, George Santoro, explica concessão da Rota Agro Central",
+   "desde": "11h",
+   "video": "https://www.youtube.com/watch?v=UKawqcFxfjA"
   },
   {
    "casa": "senado",
