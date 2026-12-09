@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:51Z",
+ "atualizado": "2026-12-09T14:57Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,16 +40,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "9h46",
    "video": "https://www.youtube.com/watch?v=Vfmi7FvHKj8"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação",
-   "tipo": "Comissão de Educação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h12",
-   "video": "https://www.youtube.com/watch?v=GThrd1SkqSU"
   },
   {
    "casa": "camara",
