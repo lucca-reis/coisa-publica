@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:59Z",
+ "atualizado": "2026-12-09T22:04Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "",
    "desde": "14h",
    "video": null
-  },
-  {
-   "casa": "stf",
-   "plenario": true,
-   "sigla": "",
-   "nome": "STF",
-   "tipo": "Sessão plenária",
-   "descricao": "Consulta a indígenas em obras, conversas de presos com advogados e militares com HIV",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=2cX2WXOtNf8"
   }
  ]
 }
