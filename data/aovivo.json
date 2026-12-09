@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:39Z",
+ "atualizado": "2026-12-09T13:44Z",
  "itens": [
   {
    "casa": "camara",
@@ -90,6 +90,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h20",
    "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "tipo": "Comissão de Desenvolvimento Econômico",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h40",
+   "video": "https://www.youtube.com/watch?v=_sGahm-tGIc"
   },
   {
    "casa": "senado",
