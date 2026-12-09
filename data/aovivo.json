@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:24Z",
+ "atualizado": "2026-12-09T13:29Z",
  "itens": [
   {
    "casa": "camara",
@@ -24,22 +24,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CTRAB",
-   "nome": "Comissão de Trabalho",
-   "tipo": "Comissão de Trabalho",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h21",
-   "video": "https://www.youtube.com/watch?v=Mlxw2-65Ln8"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CDC",
    "nome": "Comissão de Defesa do Consumidor",
    "tipo": "Comissão de Defesa do Consumidor",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h20",
-   "video": "https://www.youtube.com/watch?v=c8zQPdws1ek"
+   "video": null
   },
   {
    "casa": "camara",
@@ -94,12 +84,22 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CINDRE",
+   "nome": "Comissão de Integração Nacional e Desenvolvimento Regional",
+   "tipo": "Comissão de Integração Nacional e Desenvolvimento Regional",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h19",
+   "video": "https://www.youtube.com/watch?v=ydYPVCJn8ik"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
    "tipo": "Comissão de Viação e Transportes",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h20",
-   "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
+   "video": null
   },
   {
    "casa": "camara",
