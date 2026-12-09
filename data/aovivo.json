@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:37Z",
+ "atualizado": "2026-12-09T17:47Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,26 @@
    "descricao": "Audiência pública: Avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público",
    "desde": "14h23",
    "video": "https://www.youtube.com/watch?v=yy-8KSu-KYA"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CPASF",
+   "nome": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
+   "tipo": "Comissão de Previdência, Assistência Social, Infância, Adolescência e Família",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "14h41",
+   "video": "https://www.youtube.com/watch?v=HPLRBQm7fWY"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CCULT",
+   "nome": "Comissão de Cultura",
+   "tipo": "Comissão de Cultura",
+   "descricao": "Audiência pública: Plano Nacional de Políticas Culturais para os Povos Indígenas",
+   "desde": "14h44",
+   "video": "https://www.youtube.com/watch?v=1Y0PE5uhr0c"
   },
   {
    "casa": "senado",
@@ -24,10 +44,20 @@
   {
    "casa": "senado",
    "plenario": false,
+   "sigla": "CTCIVIL",
+   "nome": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
+   "tipo": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
+   "descricao": "Reunião de trabalho da CTCIVIL para apresentação de relatório",
+   "desde": "14h30",
+   "video": "https://www.youtube.com/watch?v=IOAXPUMqQGg"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
    "sigla": "CRA",
    "nome": "Comissão de Agricultura e Reforma Agrária",
    "tipo": "Comissão de Agricultura e Reforma Agrária",
-   "descricao": "Reunião deliberativa",
+   "descricao": "CRA vota obrigatoriedade do uso de cães farejadores na fiscalização agropecuária",
    "desde": "14h10",
    "video": "https://www.youtube.com/watch?v=rO-aQI-Ogas"
   },
