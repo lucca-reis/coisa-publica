@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:57Z",
+ "atualizado": "2026-12-09T17:58Z",
  "itens": [
   {
    "casa": "camara",
@@ -90,6 +90,16 @@
    "descricao": "CSP vota abate de drones por forças de segurança e punição a domínio de facções",
    "desde": "14h",
    "video": "https://www.youtube.com/watch?v=6I0EuXTOOyw"
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão plenária",
+   "descricao": "Consulta a indígenas em obras, conversas de presos com advogados e militares com HIV",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=2cX2WXOtNf8"
   }
  ]
 }
