@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:59Z",
+ "atualizado": "2026-12-09T14:05Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Homenagem ao Dia Internacional Contra a Corrupção",
    "desde": "9h23",
    "video": "https://www.youtube.com/watch?v=Avb232PlFHI"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CTRAB",
-   "nome": "Comissão de Trabalho",
-   "tipo": "Comissão de Trabalho",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h21",
-   "video": "https://www.youtube.com/watch?v=Mlxw2-65Ln8"
   },
   {
    "casa": "camara",
@@ -90,6 +80,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h43",
    "video": "https://www.youtube.com/watch?v=6RTJ57g1D38"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDU",
+   "nome": "Comissão de Desenvolvimento Urbano",
+   "tipo": "Comissão de Desenvolvimento Urbano",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h54",
+   "video": "https://www.youtube.com/watch?v=-gVvxE0DS7I"
   },
   {
    "casa": "camara",
