@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:44Z",
+ "atualizado": "2026-12-09T16:59Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "13h37",
    "video": "https://www.youtube.com/watch?v=oGbIa4d02wg"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CI",
-   "nome": "Comissão de Serviços de Infraestrutura",
-   "tipo": "Comissão de Serviços de Infraestrutura",
-   "descricao": "Ministro dos Transportes, George Santoro, explica concessão da Rota Agro Central",
-   "desde": "11h",
-   "video": "https://www.youtube.com/watch?v=UKawqcFxfjA"
   },
   {
    "casa": "senado",
