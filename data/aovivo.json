@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:23Z",
+ "atualizado": "2026-12-09T18:28Z",
  "itens": [
   {
    "casa": "camara",
@@ -34,32 +34,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CCOM",
-   "nome": "Comissão de Comunicação",
-   "tipo": "Comissão de Comunicação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "15h01",
-   "video": "https://www.youtube.com/watch?v=vY4pBCGOZl4"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CCULT",
    "nome": "Comissão de Cultura",
    "tipo": "Comissão de Cultura",
    "descricao": "Audiência pública: Plano Nacional de Políticas Culturais para os Povos Indígenas",
    "desde": "14h44",
    "video": "https://www.youtube.com/watch?v=1Y0PE5uhr0c"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CEXEXPLO",
-   "nome": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
-   "tipo": "Comissão Externa de Prevenção e Enfrentamento da Violência Sexual Infantojuvenil",
-   "descricao": "Audiência pública: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil",
-   "desde": "14h45",
-   "video": "https://www.youtube.com/watch?v=1h7vuAsFIF8"
   },
   {
    "casa": "camara",
