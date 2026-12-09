@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:28Z",
+ "atualizado": "2026-12-09T18:44Z",
  "itens": [
   {
    "casa": "camara",
@@ -60,16 +60,6 @@
    "descricao": "CMCVM debate uso de tecnologias para enfrentar violência com uso de IA",
    "desde": "14h30",
    "video": "https://www.youtube.com/watch?v=UwuDQ8qkEYE"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CTCIVIL",
-   "nome": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
-   "tipo": "Comissão Temporária para examinar o Projeto de Lei n° 4, de 2025 (Art. 374 RISF)",
-   "descricao": "Reunião de trabalho da CTCIVIL para apresentação de relatório",
-   "desde": "14h30",
-   "video": "https://www.youtube.com/watch?v=IOAXPUMqQGg"
   },
   {
    "casa": "senado",
