@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:44Z",
+ "atualizado": "2026-12-09T19:04Z",
  "itens": [
   {
    "casa": "camara",
@@ -60,26 +60,6 @@
    "descricao": "CMCVM debate uso de tecnologias para enfrentar violência com uso de IA",
    "desde": "14h30",
    "video": "https://www.youtube.com/watch?v=UwuDQ8qkEYE"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CRA",
-   "nome": "Comissão de Agricultura e Reforma Agrária",
-   "tipo": "Comissão de Agricultura e Reforma Agrária",
-   "descricao": "CRA vota obrigatoriedade do uso de cães farejadores na fiscalização agropecuária",
-   "desde": "14h10",
-   "video": "https://www.youtube.com/watch?v=rO-aQI-Ogas"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CSP",
-   "nome": "Comissão de Segurança Pública",
-   "tipo": "Comissão de Segurança Pública",
-   "descricao": "CSP vota abate de drones por forças de segurança e punição a domínio de facções",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=6I0EuXTOOyw"
   }
  ]
 }
