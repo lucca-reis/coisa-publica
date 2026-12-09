@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T11:47Z",
+ "atualizado": "2026-12-09T12:07Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Mesa redonda: Discussão da pauta e outros assuntos relativos à comissão",
    "desde": "8h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CCJ",
+   "nome": "Comissão de Constituição, Justiça e Cidadania",
+   "tipo": "Comissão de Constituição, Justiça e Cidadania",
+   "descricao": "Estupro e feminicídio podem se tornar crimes imprescritíveis",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=ZIkwvrlc-MU"
   }
  ]
 }
