@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-09T16:24Z",
+ "atualizado": "2026-12-09T16:44Z",
  "itens": [
   {
-   "casa": "senado",
+   "casa": "camara",
    "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH analisa marcação gratuita de assentos para menores de 16 anos em voos",
-   "desde": "11h",
-   "video": "https://www.youtube.com/watch?v=6L3oNtPfbbQ"
+   "sigla": "CIDOSO",
+   "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "tipo": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "13h37",
+   "video": "https://www.youtube.com/watch?v=oGbIa4d02wg"
   },
   {
    "casa": "senado",
