@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:26Z",
+ "atualizado": "2026-12-09T14:36Z",
  "itens": [
   {
    "casa": "camara",
@@ -54,16 +54,6 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CAPADR",
-   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h10",
-   "video": "https://www.youtube.com/watch?v=YQQ6NAgqOKE"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CMO",
    "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
    "tipo": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
@@ -80,26 +70,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "11h14",
    "video": "https://www.youtube.com/watch?v=dVkzsNYsJqI"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CDU",
-   "nome": "Comissão de Desenvolvimento Urbano",
-   "tipo": "Comissão de Desenvolvimento Urbano",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h54",
-   "video": "https://www.youtube.com/watch?v=-gVvxE0DS7I"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CVT",
-   "nome": "Comissão de Viação e Transportes",
-   "tipo": "Comissão de Viação e Transportes",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h20",
-   "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
   },
   {
    "casa": "senado",
