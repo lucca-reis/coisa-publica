@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:13Z",
+ "atualizado": "2026-12-09T13:19Z",
  "itens": [
   {
    "casa": "camara",
@@ -44,32 +44,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação",
-   "tipo": "Comissão de Educação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h12",
-   "video": null
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CAPADR",
-   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h10",
-   "video": "https://www.youtube.com/watch?v=YQQ6NAgqOKE"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CMO",
    "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
    "tipo": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
    "descricao": "Audiência pública: Obras e serviços de engenharia com indícios de irregularidades graves",
    "desde": "10h09",
-   "video": "https://www.youtube.com/watch?v=2ECZcDhFKrA"
+   "video": null
   },
   {
    "casa": "camara",
