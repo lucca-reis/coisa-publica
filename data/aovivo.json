@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:34Z",
+ "atualizado": "2026-12-09T13:39Z",
  "itens": [
   {
    "casa": "camara",
@@ -93,6 +93,16 @@
   },
   {
    "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=LI5QDSy0y-M"
+  },
+  {
+   "casa": "senado",
    "plenario": false,
    "sigla": "CCT",
    "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
@@ -100,16 +110,6 @@
    "descricao": "CCT vota projetos sobre inteligência artificial, finanças abertas e radiodifusão",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=dZvwc8Hplkw"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CCJ",
-   "nome": "Comissão de Constituição, Justiça e Cidadania",
-   "tipo": "Comissão de Constituição, Justiça e Cidadania",
-   "descricao": "Estupro e feminicídio podem se tornar crimes imprescritíveis",
-   "desde": "9h",
-   "video": "https://www.youtube.com/watch?v=ZIkwvrlc-MU"
   },
   {
    "casa": "senado",
