@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:58Z",
+ "atualizado": "2026-12-09T18:08Z",
  "itens": [
   {
    "casa": "camara",
@@ -34,6 +34,16 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CCOM",
+   "nome": "Comissão de Comunicação",
+   "tipo": "Comissão de Comunicação",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "15h01",
+   "video": "https://www.youtube.com/watch?v=vY4pBCGOZl4"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CCULT",
    "nome": "Comissão de Cultura",
    "tipo": "Comissão de Cultura",
@@ -50,6 +60,16 @@
    "descricao": "Audiência pública: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil",
    "desde": "14h45",
    "video": "https://www.youtube.com/watch?v=1h7vuAsFIF8"
+  },
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "15h04",
+   "video": "https://www.youtube.com/watch?v=RCb6B3huzGI"
   },
   {
    "casa": "senado",
