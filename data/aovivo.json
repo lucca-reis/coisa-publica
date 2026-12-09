@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:16Z",
+ "atualizado": "2026-12-09T20:27Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Audiência pública: Discussão sobre os desafios estruturais que compõem o Custo Brasil, seus impactos sobre a competitividade da economia nacional e as medidas necessárias a sua red",
    "desde": "16h19",
    "video": "https://www.youtube.com/watch?v=MgA_pJmliqs"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CSAUDE",
+   "nome": "Comissão de Saúde",
+   "tipo": "Comissão de Saúde",
+   "descricao": "Audiência pública: Implementação da Rede Nacional de Hospitais e Serviços Inteligentes do SUS",
+   "desde": "17h21",
+   "video": "https://www.youtube.com/watch?v=RBOob0yMHs0"
   },
   {
    "casa": "camara",
