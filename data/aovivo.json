@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-09T12:07Z",
+ "atualizado": "2026-12-09T12:22Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Mesa redonda: Reunião de articulação política e discussão da pauta",
+   "desde": "9h",
+   "video": null
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -20,6 +30,16 @@
    "descricao": "Estupro e feminicídio podem se tornar crimes imprescritíveis",
    "desde": "9h",
    "video": "https://www.youtube.com/watch?v=ZIkwvrlc-MU"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CAS",
+   "nome": "Comissão de Assuntos Sociais",
+   "tipo": "Comissão de Assuntos Sociais",
+   "descricao": "CAS analisa projetos sobre saúde e sobre as profissões da engenharia e agronomia",
+   "desde": "9h",
+   "video": "https://www.youtube.com/watch?v=avNR9ToP9OM"
   }
  ]
 }
