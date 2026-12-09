@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:19Z",
+ "atualizado": "2026-12-09T13:24Z",
  "itens": [
   {
    "casa": "camara",
@@ -24,12 +24,22 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CFT",
-   "nome": "Comissão de Finanças e Tributação",
-   "tipo": "Comissão de Finanças e Tributação",
+   "sigla": "CTRAB",
+   "nome": "Comissão de Trabalho",
+   "tipo": "Comissão de Trabalho",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h03",
-   "video": "https://www.youtube.com/watch?v=nq4IijXHuTI"
+   "desde": "10h21",
+   "video": "https://www.youtube.com/watch?v=Mlxw2-65Ln8"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDC",
+   "nome": "Comissão de Defesa do Consumidor",
+   "tipo": "Comissão de Defesa do Consumidor",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h20",
+   "video": "https://www.youtube.com/watch?v=c8zQPdws1ek"
   },
   {
    "casa": "camara",
@@ -44,12 +54,52 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CE",
+   "nome": "Comissão de Educação",
+   "tipo": "Comissão de Educação",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h12",
+   "video": "https://www.youtube.com/watch?v=GThrd1SkqSU"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CME",
+   "nome": "Comissão de Minas e Energia",
+   "tipo": "Comissão de Minas e Energia",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h14",
+   "video": "https://www.youtube.com/watch?v=YZ2n6deEic0"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h10",
+   "video": "https://www.youtube.com/watch?v=YQQ6NAgqOKE"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CMO",
    "nome": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
    "tipo": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização",
    "descricao": "Audiência pública: Obras e serviços de engenharia com indícios de irregularidades graves",
    "desde": "10h09",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=2ECZcDhFKrA"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CVT",
+   "nome": "Comissão de Viação e Transportes",
+   "tipo": "Comissão de Viação e Transportes",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h20",
+   "video": "https://www.youtube.com/watch?v=K6OETWsj6KQ"
   },
   {
    "casa": "camara",
@@ -62,14 +112,14 @@
    "video": "https://www.youtube.com/watch?v=LyAXJpGcidA"
   },
   {
-   "casa": "camara",
+   "casa": "senado",
    "plenario": false,
-   "sigla": "CTRAB",
-   "nome": "Comissão de Trabalho",
-   "tipo": "Comissão de Trabalho",
-   "descricao": "Mesa redonda: Discussão da pauta e outros assuntos relativos à comissão",
-   "desde": "8h",
-   "video": null
+   "sigla": "CCT",
+   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "descricao": "CCT vota projetos sobre inteligência artificial, finanças abertas e radiodifusão",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=dZvwc8Hplkw"
   },
   {
    "casa": "senado",
