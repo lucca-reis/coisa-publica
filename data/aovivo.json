@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-10T17:14Z",
+ "atualizado": "2026-12-10T17:19Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem ao Dia da Bíblia",
+   "desde": "14h16",
+   "video": "https://www.youtube.com/watch?v=pDFILTjkb1Q"
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -10,6 +20,16 @@
    "descricao": "Mesa redonda: Crise da cacauicultura brasileira: desafios e soluções",
    "desde": "9h30",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão deliberativa ordinária",
+   "descricao": "",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=fcF7Kt4xJwQ"
   }
  ]
 }
