@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:27Z",
+ "atualizado": "2026-12-10T15:42Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,16 +20,6 @@
    "descricao": "",
    "desde": "10h",
    "video": "https://www.youtube.com/watch?v=fcF7Kt4xJwQ"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CAS",
-   "nome": "Comissão de Assuntos Sociais",
-   "tipo": "Comissão de Assuntos Sociais",
-   "descricao": "CAS debate desafios no acesso ao tratamento do câncer",
-   "desde": "10h15",
-   "video": "https://www.youtube.com/watch?v=SGLIbODrAo4"
   }
  ]
 }
