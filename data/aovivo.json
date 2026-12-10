@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-10T19:17Z",
+ "atualizado": "2026-12-10T19:22Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão não deliberativa solene",
-   "descricao": "Homenagem ao Dia da Bíblia",
-   "desde": "14h16",
-   "video": "https://www.youtube.com/watch?v=pDFILTjkb1Q"
-  },
   {
    "casa": "camara",
    "plenario": false,
