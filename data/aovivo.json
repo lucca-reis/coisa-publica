@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:29Z",
+ "atualizado": "2026-12-10T20:49Z",
  "itens": [
   {
    "casa": "camara",
@@ -13,13 +13,13 @@
   },
   {
    "casa": "camara",
-   "plenario": false,
-   "sigla": "CDHMIR",
-   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
-   "descricao": "Audiência pública: Empregados do sistema bancário com transtorno do espectro autista",
-   "desde": "14h18",
-   "video": null
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "17h42",
+   "video": "https://www.youtube.com/watch?v=7JjlV2NwZfM"
   },
   {
    "casa": "senado",
