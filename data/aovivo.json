@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:19Z",
+ "atualizado": "2026-12-10T17:30Z",
  "itens": [
   {
    "casa": "camara",
@@ -22,6 +22,16 @@
    "video": null
   },
   {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDHMIR",
+   "nome": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
+   "descricao": "Audiência pública: Empregados do sistema bancário com transtorno do espectro autista",
+   "desde": "14h18",
+   "video": null
+  },
+  {
    "casa": "senado",
    "plenario": true,
    "sigla": "Plenário",
@@ -29,7 +39,7 @@
    "tipo": "Sessão deliberativa ordinária",
    "descricao": "",
    "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=fcF7Kt4xJwQ"
+   "video": null
   }
  ]
 }
