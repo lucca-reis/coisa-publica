@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:13Z",
+ "atualizado": "2026-12-10T20:29Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,6 +20,16 @@
    "descricao": "Audiência pública: Empregados do sistema bancário com transtorno do espectro autista",
    "desde": "14h18",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "15h",
+   "video": "https://www.youtube.com/watch?v=vZucCnZn7Mg"
   }
  ]
 }
