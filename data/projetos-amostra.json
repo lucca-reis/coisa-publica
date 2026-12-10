@@ -994,7 +994,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "08/12/2026 06:21:23",
+     "Versao": "09/12/2026 08:19:36",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
