@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:53-03:00",
+ "atualizado": "2026-12-10T06:27-03:00",
  "camara": [
   {
    "id": 83087,
@@ -55,7 +55,7 @@
    "id": 83256,
    "inicio": "2026-12-10T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia da Bíblia\r\n Homenagem ao Dia da Bíblia",
    "video": null,
@@ -65,7 +65,7 @@
    "id": 83257,
    "inicio": "2026-12-10T16:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem ao Dia do Fonoaudiólogo\r\n Homengem ao Dia do Fonoaudiólogo",
    "video": null,
@@ -92,73 +92,33 @@
    "aoVivo": false
   },
   {
-   "id": 85545,
-   "inicio": "2026-12-08T11:49-03:00",
-   "fim": "2026-12-08T13:04-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Prêmio Transparência e Fiscalização Pública - edição 2026",
-   "video": "https://www.youtube.com/watch?v=Ykk_rw4M_38",
-   "aoVivo": false
-  },
-  {
-   "id": 85628,
-   "inicio": "2026-12-08T09:29-03:00",
-   "fim": "2026-12-08T11:31-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia Internacional dos Direitos Humanos\r\n Homenagem ao Dia Internacional dos Direitos Humanos",
-   "video": "https://www.youtube.com/watch?v=wYEY4xXOlQM",
-   "aoVivo": false
-  },
-  {
-   "id": 85671,
-   "inicio": "2026-12-08T14:42-03:00",
-   "fim": "2026-12-08T22:03-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=SM33GVrzVAQ",
-   "aoVivo": false
-  },
-  {
    "id": 85690,
    "inicio": "2026-12-09T15:04-03:00",
-   "fim": null,
-   "situacao": "Em Andamento",
+   "fim": "2026-12-10T00:18-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "video": "https://www.youtube.com/watch?v=RCb6B3huzGI",
-   "aoVivo": true
+   "aoVivo": false
+  },
+  {
+   "id": 85715,
+   "inicio": "2026-12-10T11:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": null,
+   "aoVivo": false
   }
  ],
  "senado": [
   {
-   "id": "595428",
-   "inicio": "2026-12-09T10:00-03:00",
+   "id": "608446",
+   "inicio": "2026-12-10T10:00-03:00",
    "fim": null,
-   "situacao": "Encerrada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "594192",
-   "inicio": "2026-12-09T14:00-03:00",
-   "fim": null,
-   "situacao": "Em andamento",
+   "situacao": "Suspensa",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": true
-  },
-  {
-   "id": "607294",
-   "inicio": "2026-12-10T09:30-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO CONJUNTA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
@@ -204,6 +164,16 @@
    "aoVivo": false
   },
   {
+   "id": "608480",
+   "inicio": "2026-12-15T10:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO CONJUNTA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
    "id": "603082",
    "inicio": "2026-12-15T10:00-03:00",
    "fim": null,
@@ -239,6 +209,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "603081",
+   "inicio": "2026-12-17T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
    "aoVivo": false
