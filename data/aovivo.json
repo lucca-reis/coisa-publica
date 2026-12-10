@@ -1,25 +1,4 @@
 {
- "atualizado": "2026-12-10T02:45Z",
- "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "desde": "15h04",
-   "video": "https://www.youtube.com/watch?v=RCb6B3huzGI"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão deliberativa ordinária",
-   "descricao": "",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=vZucCnZn7Mg"
-  }
- ]
+ "atualizado": "2026-12-10T03:01Z",
+ "itens": []
 }
