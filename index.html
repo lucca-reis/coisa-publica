@@ -2418,6 +2418,17 @@ const PROJECTS = {
     links:[{l:'ADI 6528 no portal do STF',u:'https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6528'}],
     sources:[{l:'STF: validadas regras da Lei de Liberdade Econômica para atividades de baixo risco (2/12)',u:'https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/'},{l:'STF: pauta de 2/12',u:'https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-2-2/'}] },
 
+  'adi-5905':{ house:'stf', type:'Ação Direta de Inconstitucionalidade', code:'ADI 5905',
+    title:'Consulta prévia a povos indígenas antes de obras',
+    summary:'O governo de Roraima questionou os decretos que trouxeram para o Brasil a Convenção 169 da OIT (Decreto Legislativo 143/2002 e Decreto 5.051/2004), que mandam consultar antes os povos indígenas e tradicionais sobre obras e medidas que os afetem diretamente.',
+    points:['O STF manteve a consulta prévia: ela é obrigatória e deve ser feita de boa-fé, sem pressão e com informações suficientes para as comunidades avaliarem os impactos.','A consulta não dá poder de veto. Como regra, o Estado pode seguir com a medida sem consenso, desde que leve em conta o que as comunidades disseram e explique a decisão.'],
+    author:'Governo de Roraima', rapporteur:'Luiz Fux',
+    status:'Julgada em 9/12/2026: consulta prévia mantida, por unanimidade',
+    steps:[['2026-12-09','STF rejeita a ação de Roraima e mantém a consulta prévia, por unanimidade']],
+    votes:{label:'Plenário do STF, 9/12/2026', result:'Ação rejeitada, por unanimidade', note:'Os ministros acompanharam o relator, Luiz Fux. Edson Fachin e Cármen Lúcia estavam ausentes, com justificativa. Placar em números não informado na fonte.'},
+    links:[{l:'ADI 5905 no portal do STF',u:'https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5905'}],
+    sources:[{l:'News Rondônia: STF mantém consulta prévia aos povos indígenas (9/12)',u:'https://newsrondonia.com.br/politica/2026/12/09/stf-mantem-consulta-previa-aos-povos-indigenas'},{l:'Alma Preta: decisão do STF sobre consulta prévia (10/12)',u:'https://almapreta.com.br/sessao/politica/stf-consulta-previa-obras-povos-tradicionais'},{l:'Roraima 1: STF rejeita ação que questionava a consulta prévia (10/12)',u:'https://roraima1.com.br/stf-rejeita-acao-que-questionava-consulta-previa-a-povos-indigenas/'}] },
+
   'adi-8044':{ house:'stf', type:'Ação Direta de Inconstitucionalidade', code:'ADI 8044',
     title:'Velocidade da internet nas faturas em Mato Grosso',
     summary:'A Abrint, associação de provedores de internet, questionou a lei de Mato Grosso (Lei 12.826/2025) que obriga as empresas a mostrar nas faturas gráficos com a velocidade média da conexão.',
@@ -2673,6 +2684,8 @@ const STF_MIN = [
   {n:null, role:'Cadeira vaga', vacant:true, note:'Vaga desde a aposentadoria de Luís Roberto Barroso, em outubro de 2025. O Senado rejeitou a indicação de Jorge Messias em 29 de abril de 2026, por 42 votos a 34. Ainda não há novo nome.'}
 ];
 const STF_SOURCES = [
+  {l:'News Rondônia: STF mantém consulta prévia aos povos indígenas (9/12)',u:'https://newsrondonia.com.br/politica/2026/12/09/stf-mantem-consulta-previa-aos-povos-indigenas'},
+  {l:'ConJur: STF começa a julgar o monitoramento de conversas entre presos e advogados (9/12)',u:'https://conjur.com.br/2026-dez-09/stf-comeca-a-julgar-monitoramento-de-conversas-entre-presos-e-advogados/'},
   {l:'Folha do Progresso: STF confirma suspensão de lei de MT sobre velocidade da internet nas contas (8/12)',u:'https://news.folhadoprogresso.com.br/stf-confirma-suspensao-de-lei-que-obrigava-provedores-a-informar-velocidade-media-da-internet-nas-contas-em-mt/'},
   {l:'Bahia Notícias: STF cobra explicações do governo sobre regras da escala 5x2 e reúne ações no Plenário (3/12)',u:'https://www.bahianoticias.com.br/justica/noticia/75998-stf-cobra-explicacoes-do-governo-sobre-regras-da-escala-5x2-e-reune-acoes-no-plenario'},
   {l:'Agência Brasil: Dino pede esclarecimentos sobre decreto que regulamentou a escala 5x2 (2/12)',u:'https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/dino-pede-esclarecimentos-sobre-decreto-que-regulamentou-escala-5x2'},
@@ -3211,6 +3224,9 @@ const AGENDA = {
       {id:'Sem expediente', short:'STF sem expediente na segunda (7/12) e na terça (8/12)', t:'Segundo o STF (4/12), não há expediente na segunda, ponto facultativo, nem na terça, feriado do Dia da Justiça (Lei 5.010/1966), conforme a Portaria 189/2025. Os prazos seguem as regras do Código de Processo Civil e do Código de Processo Penal.', r:'Sem expediente'}]},
     {date:'2026-12-09', time:'14h', kind:'Sessão plenária', items:[
       {id:'Pauta de 9 e 10/12', short:'Consulta a indígenas em obras, conversas de presos com advogados e militares com HIV', t:'Destaques da pauta de 9 e 10/12 publicada pelo STF (1º/12): ADI 5905 (consulta prévia a povos indígenas antes de obras de infraestrutura); ADI 7768, da OAB, contra a regra do Pacote Anticrime que permite monitorar conversas entre presos e advogados em presídios federais de segurança máxima; RE 1447945 (Tema 1.310), sobre a reforma obrigatória de militares com HIV sem sintomas; referendo da liminar de Alexandre de Moraes na ADPF 1181 (adicional de insalubridade de merendeiras terceirizadas do Espírito Santo); e a RCL 78354, de uma emissora do Paraná condenada por reportagem crítica a um policial militar. Relatores não informados na fonte; as datas podem mudar.', r:'Na pauta'}]},
+    {date:'2026-12-09', kind:'Julgamento', items:[
+      {ref:'adi-5905', t:'O Plenário rejeitou, por unanimidade, a ação do governo de Roraima e manteve a consulta prévia a povos indígenas e tradicionais antes de obras e medidas que os afetem, sem poder de veto. Relator: Luiz Fux (News Rondônia, 9/12; Alma Preta, 10/12).', r:'Ação rejeitada, por unanimidade'},
+      {id:'ADI 7768', short:'Começa o julgamento do monitoramento de conversas entre presos e advogados', t:'O Plenário ouviu as sustentações orais na ação da OAB contra a regra do Pacote Anticrime (Lei 13.964/2019) que permite gravar os atendimentos entre advogados e presos em regime disciplinar diferenciado nos presídios federais. Relator: Alexandre de Moraes. A PGR defendeu a regra. Não houve votos; o julgamento continua em data não informada (ConJur, 9/12).', r:'Suspenso; sem data para continuar'}]},
     {date:'2026-12-16', time:'14h', kind:'Sessão plenária', items:[
       {id:'Pauta de 16 a 18/12', short:'Marco Civil da Internet, esterilização voluntária e agrotóxicos no Ceará', t:'Destaques da pauta das últimas sessões do ano publicada pelo STF (1º/12): proclamação do resultado dos embargos no RE 1057258 (Tema 533, remoção de conteúdo e o Marco Civil da Internet), julgados no plenário virtual; ADI 5911, sobre regras da esterilização voluntária, levada ao plenário presencial a pedido de Flávio Dino; e ADI 7611, sobre agrotóxicos no Ceará, com o voto-vista de Gilmar Mendes pendente. O Ano Judiciário termina em 18/12, às 10h. As datas podem mudar.', r:'Na pauta'}]},
     {date:'2026-12-04', kind:'Sessão virtual', items:[
