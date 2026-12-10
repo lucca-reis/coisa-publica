@@ -194,16 +194,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2663297",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2663297",
-   "idDeputadoAutor": "204536",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/204536",
+   "idProposicao": "2664120",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664120",
+   "idDeputadoAutor": "178946",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Kim Kataguiri",
-   "siglaPartidoAutor": "MISSÃO",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/38011",
-   "siglaUFAutor": "SP",
+   "nomeAutor": "Soraya Santos",
+   "siglaPartidoAutor": "PL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+   "siglaUFAutor": "RJ",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -994,7 +994,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "09/12/2026 08:19:36",
+     "Versao": "10/12/2026 10:19:57",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
@@ -1884,4 +1884,4 @@
       {
        "Codigo": "798",
        "Sigla": "RSF",
-    
+       "
