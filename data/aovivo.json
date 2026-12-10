@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:33Z",
+ "atualizado": "2026-12-10T16:48Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Mesa redonda: Crise da cacauicultura brasileira: desafios e soluções",
    "desde": "9h30",
    "video": null
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão deliberativa ordinária",
-   "descricao": "",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=fcF7Kt4xJwQ"
   }
  ]
 }
