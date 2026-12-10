@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:48Z",
+ "atualizado": "2026-12-10T20:13Z",
  "itens": [
   {
    "casa": "camara",
@@ -19,16 +19,6 @@
    "tipo": "Comissão de Direitos Humanos, Minorias e Igualdade Racial",
    "descricao": "Audiência pública: Empregados do sistema bancário com transtorno do espectro autista",
    "desde": "14h18",
-   "video": null
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão deliberativa ordinária",
-   "descricao": "",
-   "desde": "10h",
    "video": null
   }
  ]
