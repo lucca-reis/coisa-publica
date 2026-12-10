@@ -1,4 +1,45 @@
 {
- "atualizado": "2026-12-10T03:52Z",
- "itens": []
+ "atualizado": "2026-12-10T14:15Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CFT",
+   "nome": "Comissão de Finanças e Tributação",
+   "tipo": "Comissão de Finanças e Tributação",
+   "descricao": "Audiência pública: Impactos das inovações normativas relativas a ativos virtuais no Brasil",
+   "desde": "10h37",
+   "video": "https://www.youtube.com/watch?v=pDUPXicvixg"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Audiência pública: Preservação do Galo Mura como patrimônio cultural brasileiro",
+   "desde": "10h02",
+   "video": "https://www.youtube.com/watch?v=QFTGBD1TT90"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CAPADR",
+   "nome": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "tipo": "Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural",
+   "descricao": "Mesa redonda: Crise da cacauicultura brasileira: desafios e soluções",
+   "desde": "9h30",
+   "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CAS",
+   "nome": "Comissão de Assuntos Sociais",
+   "tipo": "Comissão de Assuntos Sociais",
+   "descricao": "CAS debate desafios no acesso ao tratamento do câncer",
+   "desde": "10h15",
+   "video": "https://www.youtube.com/watch?v=SGLIbODrAo4"
+  }
+ ]
 }
