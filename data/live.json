@@ -1,31 +1,11 @@
 {
- "atualizado": "2026-12-10T06:27-03:00",
+ "atualizado": "2026-12-11T00:19-03:00",
  "camara": [
-  {
-   "id": 83087,
-   "inicio": "2026-12-16T09:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia Nacional do Empreendedor\r\n Homenaagem ao Dia Nacional do Empreendedor",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83195,
-   "inicio": "2026-12-09T09:23-03:00",
-   "fim": "2026-12-09T11:06-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia Internacional Contra a Corrupção\r\n Homenagem ao Dia Internacional Contra a Corrupção",
-   "video": "https://www.youtube.com/watch?v=Avb232PlFHI",
-   "aoVivo": false
-  },
   {
    "id": 83197,
    "inicio": "2026-12-11T09:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP\r\n Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP",
    "video": null,
@@ -53,32 +33,12 @@
   },
   {
    "id": 83256,
-   "inicio": "2026-12-10T14:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia da Bíblia\r\n Homenagem ao Dia da Bíblia",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 83257,
-   "inicio": "2026-12-10T16:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem ao Dia do Fonoaudiólogo\r\n Homengem ao Dia do Fonoaudiólogo",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 85466,
-   "inicio": "2026-12-09T11:14-03:00",
-   "fim": "2026-12-09T12:51-03:00",
+   "inicio": "2026-12-10T14:16-03:00",
+   "fim": "2026-12-10T16:17-03:00",
    "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos 75 anos da regulamentação da profissão de economista no Brasil\r\n Homenagem aos homenagem aos 75 anos da regulamentação da profissão de economista no Brasil",
-   "video": "https://www.youtube.com/watch?v=jdWa4QdqstQ",
+   "descricao": "Homenagem ao Dia da Bíblia\r\n Homenagem ao Dia da Bíblia",
+   "video": "https://www.youtube.com/watch?v=pDFILTjkb1Q",
    "aoVivo": false
   },
   {
@@ -92,47 +52,27 @@
    "aoVivo": false
   },
   {
-   "id": 85690,
-   "inicio": "2026-12-09T15:04-03:00",
-   "fim": "2026-12-10T00:18-03:00",
+   "id": 85715,
+   "inicio": "2026-12-10T17:42-03:00",
+   "fim": "2026-12-11T00:08-03:00",
    "situacao": "Encerrada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=RCb6B3huzGI",
+   "video": "https://www.youtube.com/watch?v=7JjlV2NwZfM",
    "aoVivo": false
   },
   {
-   "id": 85715,
-   "inicio": "2026-12-10T11:00-03:00",
+   "id": 85719,
+   "inicio": "2026-12-14T09:00-03:00",
    "fim": null,
-   "situacao": "Convocada",
-   "tipo": "Sessão Deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "situacao": "Agendada",
+   "tipo": "Sessão Não Deliberativa Solene",
+   "descricao": "Homenagem aos 30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL\r\n Homenagem aos  30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL",
    "video": null,
    "aoVivo": false
   }
  ],
  "senado": [
-  {
-   "id": "608446",
-   "inicio": "2026-12-10T10:00-03:00",
-   "fim": null,
-   "situacao": "Suspensa",
-   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "577682",
-   "inicio": "2026-12-10T15:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": "594193",
    "inicio": "2026-12-11T10:00-03:00",
@@ -164,21 +104,21 @@
    "aoVivo": false
   },
   {
-   "id": "608480",
-   "inicio": "2026-12-15T10:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO CONJUNTA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
    "id": "603082",
    "inicio": "2026-12-15T10:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "608480",
+   "inicio": "2026-12-15T10:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO CONJUNTA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
@@ -216,6 +156,26 @@
   {
    "id": "603081",
    "inicio": "2026-12-17T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594197",
+   "inicio": "2026-12-18T10:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO NÃO DELIBERATIVA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "603283",
+   "inicio": "2026-12-18T14:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
