@@ -1,11 +1,13 @@
-import urllib.request, json, re
-def get(u):
-    r = urllib.request.urlopen(urllib.request.Request(u, headers={'Accept':'application/json','User-Agent':'coisa-publica'}), timeout=60)
-    return r.read().decode('utf-8','replace')
-B = 'https://legis.senado.leg.br/dadosabertos/legislacao/'
-for u in ['44513958.json', 'LEI/2026/15564.json', 'lista.json?ano=2026&tipo=LCP', 'lista.json?ano=2026&tipo=EMC', 'lista.json?ano=2026&tipo=DLG', 'lista.json?ano=2026&tipo=DEC&mes=12', 'lista.json?dataInicio=20261201&dataFim=20261206', 'urn.json?urn=urn:lex:br:federal:lei:2026-12-03;15564']:
-    try:
-        t = get(B+u); print('OK', u, len(t)); print(t[:3000]); print('-----', flush=True)
-        open('out/'+re.sub(r'\W','_',u)+'.json','w').write(t)
-    except urllib.error.HTTPError as e: print('ERR', e.code, u, e.read()[:300])
-    except Exception as e: print('EXC', u, e)
+import urllib.request, json, datetime
+def get(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'Accept':'application/json','User-Agent':'coisa-publica'}), timeout=60).read())
+h = datetime.date.today().isoformat()
+ev = get(f'https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio={h}&dataFim={h}&itens=100')['dados']
+for e in ev:
+    if any(o.get('sigla')=='PLEN' for o in e.get('orgaos',[])):
+        print(e['id'], e['situacao'], e['descricao'][:80])
+        pa = get(f"https://dadosabertos.camara.leg.br/api/v2/eventos/{e['id']}/pauta")['dados']
+        print(json.dumps(pa[:2], ensure_ascii=False)[:2500])
+v = get(f'https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio={h}&dataFim={h}&idOrgao=180&itens=5&ordem=DESC&ordenarPor=dataHoraRegistro')['dados']
+print(json.dumps(v[:2], ensure_ascii=False)[:1500])
+if v: print(json.dumps(get(f"https://dadosabertos.camara.leg.br/api/v2/votacoes/{v[0]['id']}")['dados'], ensure_ascii=False)[:2500])
+s = get(f"https://legis.senado.leg.br/dadosabertos/plenario/agenda/dia/{h.replace('-','')}.json"); print(json.dumps(s, ensure_ascii=False)[:1500])

@@ -222,6 +222,29 @@ for ano in anos_leg:
     for nome in ('votacoesObjetos', 'votacoesProposicoes'):
         for r in tabela(nome, ano):
             liga(col(r, 'proposicao_id', 'idProposicao'), col(r, 'proposicao_siglaTipo', 'siglaTipo'), col(r, 'idVotacao', 'id'))
+# os arquivos anuais só são atualizados uma vez por dia: as votações dos últimos dias vêm também da API, que é quase em
+# tempo real (a votação de ontem à noite ou de hoje de manhã entra na rodada seguinte)
+d0 = (HOJE - datetime.timedelta(days=4)).isoformat()
+lst = get(f'{API}votacoes?' + urllib.parse.urlencode({'dataInicio': d0, 'dataFim': FIM, 'idOrgao': 180, 'itens': 200,
+                                                        'ordem': 'DESC', 'ordenarPor': 'dataHoraRegistro'}), 'camara-votacoes-api')
+novas = 0
+for v in ((lst or {}).get('dados') or []):
+    vid = str(v.get('id') or '')
+    if not vid or vid in votacoes: continue
+    det = (get(f'{API}votacoes/{vid}', 'camara-votacao-api') or {}).get('dados') or {}
+    desc = det.get('descricao') or v.get('descricao') or ''
+    votacoes[vid] = {'d': (v.get('data') or det.get('data') or '')[:10], 'h': (v.get('dataHoraRegistro') or '')[11:16], 'desc': desc,
+                     'ap': str(v.get('aprovacao', '')), 'sim': '', 'nao': ''}
+    for x in (det.get('proposicoesAfetadas') or []) + ([det['proposicaoObjeto']] if isinstance(det.get('proposicaoObjeto'), dict) else []):
+        liga(str(x.get('id') or ''), x.get('siglaTipo') or '', vid)
+    # sem os números na descrição, conta os votos nominais
+    if peso(desc) >= 2 and not any(placar(votacoes[vid])):
+        vts = (get(f'{API}votacoes/{vid}/votos', 'camara-votos-api') or {}).get('dados') or []
+        if vts:
+            votacoes[vid]['sim'] = str(sum(1 for x in vts if norm(x.get('tipoVoto', '')) == 'SIM'))
+            votacoes[vid]['nao'] = str(sum(1 for x in vts if norm(x.get('tipoVoto', '')) == 'NAO'))
+    novas += 1
+print(f'Câmara: {novas} votações recentes da API', flush=True)
 print(f'Câmara: {len(votacoes)} votações no Plenário, {len(alvo)} proposições votadas', flush=True)
 
 # ---------- proposições (anos do mandato e anteriores, quando votadas agora) ----------
@@ -479,15 +502,40 @@ def publicacao(d):
             'extra': 'Extra' in str(p.get('fonte', '')) or 'Edição extra' in str(p.get('fonte', ''))}
 
 corte_pub = (HOJE - datetime.timedelta(days=75)).isoformat()
+stf_por_texto = {}
 detalhes = 0
+PARADAS = set('ALTERA INSTITUI DISPOE SOBRE PARA COMO PELA PELO DOS DAS NOS NAS COM QUE LEI ESTABELECE CRIA PREVER PREVE DETERMINA AUTORIZA DENOMINA'.split())
+def palavras(e): return {w for w in re.findall(r'[A-Z0-9]{4,}', norm(e).split('NOVA EMENTA:')[-1]) if w not in PARADAS}
+# a mesma proposta com números diferentes nas duas Casas (a PEC do Senado que ganha outro número na Câmara): um cartão só,
+# com o número do Senado, as etapas das duas Casas e o número da Câmara em `aka`
+so_senado = [k for k, c in cards.items() if c['steps'] and c['steps'][0][1] == 'Apresentado no Senado' and not any(st[1].startswith('Câmara') for st in c['steps'])]
+vindas = [k for k, c in cards.items() if any(st[1] == 'Chega à Câmara, vinda do Senado' for st in c['steps'])]
+for ks in so_senado:
+    cs = cards.get(ks); ps = palavras(cs.get('summary', ''))
+    if not cs or len(ps) < 4: continue
+    melhor, nota = None, 0.0
+    for kc in vindas:
+        cc = cards.get(kc)
+        if not cc or kc == ks or kc.split('-')[0] != ks.split('-')[0]: continue
+        pc = palavras(cc.get('summary', '')); j = len(ps & pc) / len(ps | pc) if pc else 0
+        if j > nota: melhor, nota = kc, j
+    if melhor and nota >= 0.55:
+        cc = cards.pop(melhor)
+        for st in cc['steps']:
+            if st not in cs['steps']: cs['steps'].append(st)
+        cs['steps'].sort(key=lambda x: x[0])
+        cs['links'] += [l for l in cc['links'] if l not in cs['links']]; cs['sources'] += [x for x in cc['sources'] if x not in cs['sources']]
+        if cc.get('votes'): cs['votes'] = cc['votes']
+        cs['status'] = cc.get('status') or cs['status']
+        cs['code'] = f"{cs['code']} (na Câmara, {cc['code']})"; cs['aka'] = [melhor]
+        if cc.get('norma'): cs['norma'] = cc['norma']
+        vindas.remove(melhor)
 por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
 # sem o número no despacho: a proposição que virou norma com a mesma ementa (a lei repete a ementa do projeto, ou a "nova ementa")
 def chave_ementa(e):
     e = norm(e).split('NOVA EMENTA:')[-1]
     return re.sub(r'[^A-Z0-9]', '', e)[:90]
 # por fim, a proposta registrada como norma na Câmara poucos dias depois da assinatura, com as mesmas palavras na ementa
-PARADAS = set('ALTERA INSTITUI DISPOE SOBRE PARA COMO PELA PELO DOS DAS NOS NAS COM QUE LEI ESTABELECE CRIA PREVER PREVE DETERMINA AUTORIZA DENOMINA'.split())
-def palavras(e): return {w for w in re.findall(r'[A-Z0-9]{4,}', norm(e).split('NOVA EMENTA:')[-1]) if w not in PARADAS}
 registradas = [(k, st[0]) for k, c in cards.items() for st in c['steps'] if 'data do registro na Câmara' in st[1]]
 def parecida(e, ass):
     pe = palavras(e)
@@ -537,6 +585,13 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
     nome_ato = f'{nome} nº {numf}/{ass[:4]}' if casa != 'stf' else f'{cod} {numf}'
     if casa == 'stf':
         sl = f'{pre}-{num}'
+        # um julgamento conjunto (ADPFs 1.185 e 1.241) tem o mesmo acórdão: um cartão só, com os dois números
+        irma = stf_por_texto.get(e[:300]) if len(e) > 80 else None
+        if irma and irma in cards and irma != sl:
+            c = cards[irma]
+            if codigo not in c['code']: c['code'] += f' e {codigo}'
+            continue
+        if len(e) > 80: stf_por_texto[e[:300]] = sl
         res = re.split(r'(?<=[a-z])\.\s', e, 1)[0]
         passos = [[ass, 'STF julga a ação (acórdão do Plenário)']]
         if pub and pub['d']: passos.append([pub['d'], 'Decisão publicada no Diário Oficial da União'])
@@ -575,6 +630,7 @@ for d in sorted(normas, key=lambda x: iso(x.get('dataassinatura')), reverse=True
             if c['house'] == 'camara' and t in ('LEI', 'LCP'): pass
         else:
             c['steps'] = [st for st in c['steps'] if not st[1].startswith('Presidente edita a MP, publicada')]
+            if c.get('status') in (None, '', 'Não informado'): c['status'] = 'Em vigor; aguarda o Congresso'
     else:
         st0 = {'MPV': 'Em vigor; aguarda o Congresso', 'DEC': 'Em vigor', 'EMC': 'Promulgada; em vigor', 'DLG': 'Promulgado; em vigor'}.get(t, 'Sancionada; em vigor')
         c = novo(sl, house=casa, type=nome, code=codigo, title=titulo(e, t) or nome_ato,
