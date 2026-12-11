@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-11T17:55Z",
+ "atualizado": "2026-12-11T18:11Z",
  "itens": [
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate impactos individuais e sociais do vício em pornografia",
-   "desde": "10h",
-   "video": "https://www.youtube.com/watch?v=oB4e4N1ZjYo"
-  },
   {
    "casa": "stf",
    "plenario": true,
