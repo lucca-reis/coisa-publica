@@ -194,15 +194,15 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2664120",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664120",
-   "idDeputadoAutor": "178946",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/178946",
+   "idProposicao": "2664601",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664601",
+   "idDeputadoAutor": "220598",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220598",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Soraya Santos",
-   "siglaPartidoAutor": "PL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+   "nomeAutor": "Tarcísio Motta",
+   "siglaPartidoAutor": "PSOL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
    "siglaUFAutor": "RJ",
    "ordemAssinatura": "1",
    "proponente": "1"
@@ -1884,4 +1884,4 @@
       {
        "Codigo": "798",
        "Sigla": "RSF",
-       "
+     
