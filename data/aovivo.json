@@ -1,4 +1,35 @@
 {
- "atualizado": "2026-12-11T06:11Z",
- "itens": []
+ "atualizado": "2026-12-11T14:51Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "10h36",
+   "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH debate impactos individuais e sociais do vício em pornografia",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=oB4e4N1ZjYo"
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão virtual",
+   "descricao": "STF marca o julgamento da súmula contra as \"pautas-bomba\"",
+   "desde": "11h",
+   "video": null
+  }
+ ]
 }
