@@ -237,13 +237,22 @@ for pag in range(1, 5):
 novas = 0
 for v in recentes_api:
     vid = str(v.get('id') or '')
-    if not vid or vid in votacoes: continue
+    if not vid: continue
     det = (get(f'{API}votacoes/{vid}', 'camara-votacao-api') or {}).get('dados') or {}
     desc = det.get('descricao') or v.get('descricao') or ''
+    # já no arquivo anual: só liga às proposições (os arquivos de ligação às vezes chegam depois)
+    if vid in votacoes:
+        for x in (det.get('proposicoesAfetadas') or []) + ([det['proposicaoObjeto']] if isinstance(det.get('proposicaoObjeto'), dict) else []):
+            liga(str(x.get('id') or ''), x.get('siglaTipo') or '', vid)
+        if v.get('proposicaoObjeto') and v.get('uriProposicaoObjeto'):
+            liga(v['uriProposicaoObjeto'].rstrip('/').split('/')[-1], (v.get('proposicaoObjeto') or '').split(' ')[0], vid)
+        continue
     votacoes[vid] = {'d': (v.get('data') or det.get('data') or '')[:10], 'h': (v.get('dataHoraRegistro') or '')[11:16], 'desc': desc,
                      'ap': str(v.get('aprovacao', '')), 'sim': '', 'nao': ''}
     for x in (det.get('proposicoesAfetadas') or []) + ([det['proposicaoObjeto']] if isinstance(det.get('proposicaoObjeto'), dict) else []):
         liga(str(x.get('id') or ''), x.get('siglaTipo') or '', vid)
+    if v.get('proposicaoObjeto') and v.get('uriProposicaoObjeto'):
+        liga(v['uriProposicaoObjeto'].rstrip('/').split('/')[-1], (v.get('proposicaoObjeto') or '').split(' ')[0], vid)
     # sem os números na descrição, conta os votos nominais
     if peso(desc) >= 2 and not any(placar(votacoes[vid])):
         vts = (get(f'{API}votacoes/{vid}/votos', 'camara-votos-api') or {}).get('dados') or []
