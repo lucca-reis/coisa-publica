@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:29-03:00",
+ "atualizado": "2026-12-11T17:44-03:00",
  "camara": [
   {
    "id": 83197,
@@ -45,7 +45,7 @@
    "id": 85471,
    "inicio": "2026-12-14T11:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília\r\n Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília",
    "video": null,
@@ -65,7 +65,7 @@
    "id": 85719,
    "inicio": "2026-12-14T09:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Convocada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL\r\n Homenagem aos  30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL",
    "video": null,
@@ -80,25 +80,35 @@
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
    "aoVivo": false
+  },
+  {
+   "id": 85735,
+   "inicio": "2026-12-14T18:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": null,
+   "aoVivo": false
   }
  ],
  "senado": [
-  {
-   "id": "609553",
-   "inicio": "2026-12-11",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO SOLENE ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": "594193",
    "inicio": "2026-12-11T10:00-03:00",
    "fim": null,
    "situacao": "Encerrada",
    "tipo": "SESSÃO NÃO DELIBERATIVA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "609553",
+   "inicio": "2026-12-11T17:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO SOLENE ",
    "descricao": "",
    "video": null,
    "aoVivo": false
