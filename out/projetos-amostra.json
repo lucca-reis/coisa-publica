@@ -113,6 +113,32 @@
   "resposta": {
    "dados": [
     {
+     "id": "2119881-465",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465",
+     "data": "2026-12-11",
+     "dataHoraRegistro": "2026-12-11T13:46:35",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2119881-463",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463",
+     "data": "2026-12-11",
+     "dataHoraRegistro": "2026-12-11T13:45:55",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
+     "aprovacao": null
+    },
+    {
      "id": "2119881-459",
      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
      "data": "2026-12-11",
@@ -1130,21 +1156,21 @@
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?idOrgao=180&dataInicio=2026-12-07&dataFim=2026-12-12&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?idOrgao=180&dataInicio=2026-12-07&dataFim=2026-12-12&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?idOrgao=180&dataInicio=2026-12-07&dataFim=2026-12-12&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     }
    ]
   }
  },
  "camara-votacao-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465",
   "resposta": {
    "dados": {
     "efeitosRegistrados": [],
@@ -1160,19 +1186,19 @@
       "dataApresentacao": "2016-12-05T13:09"
      }
     ],
-    "id": "2119881-459",
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
+    "id": "2119881-465",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465",
     "data": "2026-12-11",
-    "dataHoraRegistro": "2026-12-11T13:14:26",
+    "dataHoraRegistro": "2026-12-11T13:46:35",
     "siglaOrgao": "PLEN",
     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
     "idOrgao": 180,
     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
     "idEvento": 85725,
-    "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
-    "aprovacao": null,
-    "descUltimaAberturaVotacao": "Votação do DTQ 22 (NOVO): Destaque para Votação em Separado do § 5º do art. 149 da Constituição Federal, incluído pelo art. 1º da Proposta de Emenda à Constituição nº 26 - 2º Turno. (161, I) .",
-    "dataHoraUltimaAberturaVotacao": "2026-12-11T13:03:25",
+    "descricao": "Aprovada a Redação Final.",
+    "aprovacao": 1,
+    "descUltimaAberturaVotacao": "Votação da Redação Final.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-11T13:46:13",
     "ultimaApresentacaoProposicao": {
      "dataHoraRegistro": "2017-03-14T15:18:43",
      "descricao": "Apresentação do Requerimento n. 6072/2017, pela Deputada Professora Dorinha Seabra Rezende (DEM-TO), que: \"Requer a prorrogação de prazo para apresentação de emendas na Comissão Especial destinada a proferir parecer à PEC 287 de 2016\".",
@@ -1452,30 +1478,4 @@
      {
       "id": 2664430,
       "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664430",
-      "siglaTipo": "DTQ",
-      "codTipo": 846,
-      "numero": 10,
-      "ano": 0,
-      "ementa": "Destaque para Votação em Separado - PEC 287/2016 Turno 1",
-      "dataApresentacao": "2026-12-10T18:35"
-     },
-     {
-      "id": 2664570,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664570",
-      "siglaTipo": "RPD",
-      "codTipo": 331,
-      "numero": 15,
-      "ano": 0,
-      "ementa": "Requerimento de Encerramento da Discussão - Plenário - PEC 287/2016 - Turno 1",
-      "dataApresentacao": "2026-12-10T18:25"
-     },
-     {
-      "id": 2664415,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664415",
-      "siglaTipo": "RPD",
-      "codTipo": 486,
-      "numero": 9,
-      "ano": 0,
-      "ementa": "Requerimento Procedimental Genérico - PEC 287/2016",
-      "dataApresentacao": "2026-12-10T18:09"
-  
+      "sig
