@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-11T20:44Z",
- "itens": []
+ "atualizado": "2026-12-11T20:49Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CN",
+   "nome": "CONGRESSO NACIONAL",
+   "tipo": "CONGRESSO NACIONAL",
+   "descricao": "Sessão não deliberativa solene: Promulgação da Proposta de Emenda à Constituição nº 26, de 2026",
+   "desde": "17h41",
+   "video": "https://www.youtube.com/watch?v=XTQRLD3tl0g"
+  }
+ ]
 }
