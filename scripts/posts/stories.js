@@ -69,10 +69,13 @@ function pautaCamara(dados){
     if (!q.siglaTipo || !q.numero) continue;
     const code = `${q.siglaTipo} ${q.numero}/${q.ano}`;
     if (vistos.has(code)) continue; vistos.add(code);
-    out.push({code, sigla:q.siglaTipo, numero:+q.numero, ano:+q.ano, ementa: limpa(q.ementa).slice(0, 300), sit: limpa(it.situacaoItem || it.situacao || '')});
+    // o item já decidido traz o resultado em situacaoItem ("Aprovado, por unanimidade, o Requerimento..."): fica de fora,
+    // porque a votação entra no cartão pelos dados de votações; o que ainda não tem resultado está em pauta agora
+    const sit = limpa(it.situacaoItem || it.situacao || '');
+    if (/aprovad|rejeitad|retirad|adiad|prejudicad|encerrad/i.test(sit)) continue;
+    out.push({code, sigla:q.siglaTipo, numero:+q.numero, ano:+q.ano, ementa: limpa(q.ementa).slice(0, 300), sit: /vota[çc][ãa]o|em discuss/i.test(sit) ? 'em votação' : ''});
   }
-  const agora = x=> /vota|discuss|aprecia|andamento/i.test(x.sit) ? 0 : 1;
-  return out.sort((a,b)=> agora(a) - agora(b)).slice(0, 6);
+  return out.slice(0, 6);
 }
 // ---------- Senado: sessão do Plenário de hoje aberta ou em andamento ----------
 function achar(o, k){ if (Array.isArray(o)) { for (const v of o){ const r = achar(v, k); if (r.length) return r; } return []; }
