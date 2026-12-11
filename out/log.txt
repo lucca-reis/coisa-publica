@@ -1,8 +1,9 @@
-Câmara: 7081 votações no Plenário, 2484 proposições votadas
-Câmara: 4411 proposições guardadas
-Câmara: 2556 cartões
-Senado: 441 votações
-Total: 2588 cartões
-Diário Oficial: 5165 normas na base de Legislação Federal
-Diário Oficial: 168 publicações conferidas; 5125 cartões
-{"cartoes": 5125, "camara": 2143, "senado": 53, "exec": 2672, "com_placar": 303, "erros": []}
+Câmara: 0 votações recentes da API
+Câmara: 7150 votações no Plenário, 2497 proposições votadas
+Câmara: 4464 proposições guardadas
+Câmara: 2570 cartões
+Senado: 446 votações
+Total: 2603 cartões
+Diário Oficial: 5232 normas na base de Legislação Federal
+Diário Oficial: 173 publicações conferidas; 5115 cartões
+{"cartoes": 5115, "camara": 2155, "senado": 54, "exec": 2686, "com_placar": 305, "erros": []}
