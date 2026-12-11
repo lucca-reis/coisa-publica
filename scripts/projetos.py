@@ -513,7 +513,10 @@ for sl, vs in desvio.items():
         if st not in c['steps']: c['steps'].append(st)
     c['steps'].sort(key=lambda x: x[0])
     if votes and (not c.get('votes') or votes['_d'] >= c['votes'].get('_d', '0')):
-        c['votes'] = votes; c['status'] = 'Câmara: ' + votes['result']
+        r = norm(votes['result'])
+        c['votes'] = votes
+        c['status'] = ('Aprovada na Câmara em 2º turno' if 'SEGUNDO TURNO' in r else 'Aprovada na Câmara em 1º turno; falta o 2º') if 'APROVAD' in r and 'TURNO' in r \
+            else 'Câmara: ' + votes['result']
 print(f'Câmara: {sum(len(v) for v in desvio.values())} votações registradas em outra proposta, levadas ao cartão da que votaram', flush=True)
 for c in cards.values():
     (c.get('votes') or {}).pop('_d', None)
