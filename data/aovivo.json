@@ -1,1 +1,35 @@
-{"atualizado": "2026-12-11T16:06Z", "itens": [{"casa": "camara", "plenario": true, "sigla": "Plenário", "nome": "Plenário da Câmara", "tipo": "Sessão deliberativa", "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)", "desde": "10h36", "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo", "pauta": [{"code": "PEC 999/2026", "sigla": "PEC", "numero": 999, "ano": 2026, "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.", "sit": "Em votação"}]}, {"casa": "senado", "plenario": false, "sigla": "CDH", "nome": "Comissão de Direitos Humanos e Legislação Participativa", "tipo": "Comissão de Direitos Humanos e Legislação Participativa", "descricao": "CDH debate impactos individuais e sociais do vício em pornografia", "desde": "10h", "video": "https://www.youtube.com/watch?v=oB4e4N1ZjYo"}, {"casa": "stf", "plenario": true, "sigla": "", "nome": "STF", "tipo": "Sessão virtual", "descricao": "STF marca o julgamento da súmula contra as \"pautas-bomba\"", "desde": "11h", "video": null}]}
+{
+ "atualizado": "2026-12-11T15:42Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "10h36",
+   "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CDH",
+   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
+   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
+   "descricao": "CDH debate impactos individuais e sociais do vício em pornografia",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=oB4e4N1ZjYo"
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão virtual",
+   "descricao": "STF marca o julgamento da súmula contra as \"pautas-bomba\"",
+   "desde": "11h",
+   "video": null
+  }
+ ]
+}
