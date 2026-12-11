@@ -45,14 +45,34 @@ async function camara(hoje){
   const js = await get(`https://dadosabertos.camara.leg.br/api/v2/eventos?dataInicio=${hoje}&dataFim=${hoje}&ordem=ASC&ordenarPor=dataHoraInicio&itens=100`);
   // a Câmara deixa no ar, às vezes, eventos de teste do próprio sistema ("TESTE PARA GERAÇÃO DO ESPELHO ... (COMISSÃO FICTÍCIA)")
   const teste = e=> /fict[ií]cia|^\s*teste\b/i.test([e.descricao, ...(e.orgaos||[]).map(o=> `${o.nome||''} ${o.sigla||''}`)].join(' '));
-  return (js.dados||[]).filter(e=> /andamento/i.test(e.situacao||'') && !teste(e)).map(e=>{
+  const evs = (js.dados||[]).filter(e=> /andamento/i.test(e.situacao||'') && !teste(e));
+  // o que está em pauta na sessão do Plenário (pauta oficial do evento), para o site ligar a sessão ao cartão da proposta
+  const pautas = {};
+  for (const e of evs.filter(e=> (e.orgaos||[]).some(x=> x.sigla==='PLEN' || x.id===180))){
+    try { pautas[e.id] = pautaCamara((await get(`https://dadosabertos.camara.leg.br/api/v2/eventos/${e.id}/pauta`)).dados || []); } catch (er) {}
+  }
+  return evs.map(e=>{
     const o = (e.orgaos||[])[0] || {}, plen = (e.orgaos||[]).some(x=> x.sigla==='PLEN' || x.id===180);
     const desc = limpa((e.descricao||'').split(/\r?\n/)[0]).slice(0, 180);
     return {chave:`camara-${e.id}`, casa:'camara', plenario:plen, sigla: plen ? 'Plenário' : (o.sigla||''), nome: plen ? 'Plenário da Câmara' : (o.nome||o.nomePublicacao||''),
       desde: minIso(e.dataHoraInicio)!=null ? hTxt(minIso(e.dataHoraInicio)) : '', video: e.urlRegistro || null,
       tipo: plen ? tipoBonito(e.descricaoTipo) : (o.nome || tipoBonito(e.descricaoTipo)),
-      descricao: plen ? desc : [tipoBonito(e.descricaoTipo), desc].filter(Boolean).join(': ').slice(0, 180)};
+      descricao: plen ? desc : [tipoBonito(e.descricaoTipo), desc].filter(Boolean).join(': ').slice(0, 180), pauta: pautas[e.id] || []};
   });
+}
+// itens da pauta: a proposta (sigla, número, ano, ementa) e a situação do item; o que está em votação vem primeiro
+function pautaCamara(dados){
+  const vistos = new Set(), out = [];
+  for (const it of dados){
+    const p = it.proposicao_ || it.proposicao || {}, rel = it.proposicaoRelacionada_ || {};
+    const q = p.siglaTipo && !/^(REQ|EMP|EMA|EMC|DTQ|PRLP|PPP|PEP|SBT)/.test(p.siglaTipo) ? p : (rel.siglaTipo ? rel : p);
+    if (!q.siglaTipo || !q.numero) continue;
+    const code = `${q.siglaTipo} ${q.numero}/${q.ano}`;
+    if (vistos.has(code)) continue; vistos.add(code);
+    out.push({code, sigla:q.siglaTipo, numero:+q.numero, ano:+q.ano, ementa: limpa(q.ementa).slice(0, 300), sit: limpa(it.situacaoItem || it.situacao || '')});
+  }
+  const agora = x=> /vota|discuss|aprecia|andamento/i.test(x.sit) ? 0 : 1;
+  return out.sort((a,b)=> agora(a) - agora(b)).slice(0, 6);
 }
 // ---------- Senado: sessão do Plenário de hoje aberta ou em andamento ----------
 function achar(o, k){ if (Array.isArray(o)) { for (const v of o){ const r = achar(v, k); if (r.length) return r; } return []; }
@@ -66,8 +86,20 @@ async function senado(hoje){
     const hora = s.HoraInicioSessao || s.HoraInicio || s.Hora || '';
     return {sit: String(sit), x: {chave:`senado-${s.CodigoSessao || hoje}`, casa:'senado', plenario:true, sigla:'Plenário', nome:'Plenário do Senado',
       desde: hora ? hTxt(hm(hora.slice(0,5).replace(':','h'))) : '', video:null,
-      tipo: tipoBonito(tipo), descricao: limpa(s.NomeSessao || s.DescricaoSessao || '').slice(0, 180)}};
+      tipo: tipoBonito(tipo), descricao: limpa(s.NomeSessao || s.DescricaoSessao || '').slice(0, 180), pauta: pautaSenado(s)}};
   }).filter(o=> ABERTA.test(o.sit)).map(o=> o.x);
+}
+function pautaSenado(s){
+  const pega = (o, ...ks)=> { for (const k of ks) if (o && o[k] != null && typeof o[k] !== 'object') return String(o[k]); return ''; };
+  const vistos = new Set(), out = [];
+  for (const m of achar(s, 'Materia')){
+    const sig = pega(m, 'SiglaMateria', 'Sigla', 'SiglaSubtipoMateria'), num = pega(m, 'NumeroMateria', 'Numero'), ano = pega(m, 'AnoMateria', 'Ano');
+    if (!sig || !num) continue;
+    const code = `${sig} ${+num}/${ano}`;
+    if (vistos.has(code)) continue; vistos.add(code);
+    out.push({code, sigla:sig, numero:+num, ano:+ano, ementa: limpa(pega(m, 'Ementa', 'EmentaMateria')).slice(0, 300), sit:''});
+  }
+  return out.slice(0, 6);
 }
 // ---------- Senado: reuniões de comissão abertas (agenda das comissões, com o vídeo oficial de cada uma) ----------
 async function senadoComissoes(hoje){
@@ -199,7 +231,7 @@ async function confirmar(x){
 // com o vídeo de cada um, para o site
 const AOVIVO = path.join(ROOT, 'data', 'aovivo.json');
 function gravarAoVivo(lista){
-  const itens = lista.map(({casa, plenario, sigla, nome, tipo, descricao, desde, video})=> ({casa, plenario:!!plenario, sigla, nome, tipo, descricao, desde, video: video || null}));
+  const itens = lista.map(({casa, plenario, sigla, nome, tipo, descricao, desde, video, pauta})=> Object.assign({casa, plenario:!!plenario, sigla, nome, tipo, descricao, desde, video: video || null}, pauta && pauta.length ? {pauta} : {}));
   const velho = ler(AOVIVO, null), mesmo = velho && JSON.stringify(velho.itens) === JSON.stringify(itens);
   if (mesmo && Date.now() - Date.parse(velho.atualizado) < 25*60e3) return;
   fs.writeFileSync(AOVIVO, JSON.stringify({atualizado: new Date().toISOString().slice(0,16) + 'Z', itens}, null, 1));

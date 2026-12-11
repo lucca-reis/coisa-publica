@@ -985,6 +985,10 @@ body.morphing #frame,body.morphing #stf-frame,body.morphing #pres-frame{visibili
 .fd-date{margin:0;align-self:flex-start;padding:2px 4px 0;font-size:12px;line-height:1.2;color:var(--muted)}
 .fd.is-today .fd-date{color:var(--ink);font-weight:500}
 .fd-up{display:flex;flex-direction:column;gap:12px;padding-bottom:22px;border-bottom:1px solid color-mix(in srgb, var(--ink) 12%, var(--bg))}
+.fd-now .fd-uph{display:flex;align-items:center;gap:7px}
+.lvc-pa{margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13.5px;line-height:1.35}
+.lvc-pa span{width:100%;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.lvc-pa a{color:inherit;font-weight:600;text-underline-offset:3px}
 .fd-uph{margin:0;padding:0 4px;font-size:12px;line-height:1.2;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--ink)}
 .fd-upl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
 .c-when{display:block;margin-bottom:3px;font-size:12.5px;line-height:1.3;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -3504,6 +3508,31 @@ function liveState(key){
 // STF and Presidência with the official video playing when there is one, then the committees open now, each with a
 // frame of its own broadcast (the YouTube thumbnail, refreshed while it is live) that opens the video
 const ytId = u => (/(?:v=|youtu\.be\/|\/live\/|\/embed\/)([\w-]{11})/.exec(u||'') || [])[1] || null;
+// the items on the agenda of a plenary session on air (data/aovivo.json, from the official agenda of the session),
+// matched to the cards: by slug, by code, or by the words of the official summary (a PEC from the Senado can carry
+// another number in the Câmara)
+const pfold = t=> String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const pWords = t=> new Set(pfold(t).split(/[^a-z0-9]+/).filter(w=> w.length > 3 && !/^(altera|institui|dispoe|sobre|para|como|pela|pelo|lei|constituicao|federal|emenda|arts?)$/.test(w)));
+function pautaCard(it){
+  const sl = `${String(it.sigla||'').toLowerCase()}-${it.numero}-${it.ano}`;
+  let c = CARDS.find(x=> x.slug===sl) || CARDS.find(x=> (x.P.aka||[]).includes(sl)) || CARDS.find(x=> pfold(x.P.code||'').replace(/\s+/g,'')===pfold(it.code).replace(/\s+/g,''));
+  if (!c && it.ementa){
+    const a = pWords(it.ementa); let best = 0;
+    if (a.size > 3) CARDS.forEach(x=>{ const b = pWords((x.P.summary||'')+' '+(x.P.title||'')); let n = 0; a.forEach(w=>{ if (b.has(w)) n++; });
+      const j = n / (a.size + b.size - n); if (j > best && j >= .35){ best = j; c = x; } });
+  }
+  return c || null;
+}
+function votingNow(){
+  const out = [], seen = new Set();
+  (aoVivo() || []).filter(x=> x.plenario && (x.casa==='camara' || x.casa==='senado') && Array.isArray(x.pauta)).forEach(x=>{
+    x.pauta.forEach((it, i)=>{ const c = pautaCard(it); if (c && !seen.has(c.slug)){ seen.add(c.slug); out.push({c, key:x.casa, it, first: i===0});
+      // the card is on the agenda of this house now: its label follows (the vote itself comes later from the official records)
+      const t = todayISO(), r = `Na pauta do Plenário ${x.casa==='senado' ? 'do Senado' : 'da Câmara'} (sessão de hoje)`;
+      if (!c.ev.some(e=> e.date===t && e.r===r)){ c.ev.push({date:t, time:x.desde||'', key:x.casa, kind:'', r}); c.ev.sort(byWhen); } } });
+  });
+  return out;
+}
 function liveSection(on){
   const cap = s => String(s||'Sessão').trim().replace(/^(SESS[ÃA]O)/, 'Sessão').toLowerCase().replace(/^./, c=> c.toUpperCase());
   const cards = on.map(([k,n], i)=>{
@@ -3522,6 +3551,7 @@ function liveSection(on){
     return {lk:k, st:st.st, html:`<article class="lvc" data-lk="${k}" aria-label="${esc(n)} ao vivo">
       <div class="lvc-top"><span class="lvc-pill ${pwClass(k)}"><span class="lv-dot" aria-hidden="true"></span>${n}<span class="lvc-av">· ao vivo</span></span><span class="lvc-since">desde as ${h}</span></div>
       <p class="lvc-t">${esc(cap(st.day.kind))}</p>${desc ? `<p class="lvc-d">${esc(desc)}</p>` : ''}
+      ${(()=>{ const v = votingNow().filter(x=> x.key===k).slice(0, 3); return v.length ? `<p class="lvc-pa"><span>Em pauta</span>${v.map(x=> `<a href="#p-${x.c.slug}">${esc(x.c.P.title)}</a>`).join('')}</p>` : ''; })()}
       ${video}
       <div class="lvc-links"><button type="button" class="lv-tag" data-go="${k}">Ver a pauta no site</button>${links}</div>
     </article>`};
@@ -4670,13 +4700,13 @@ function renderToday(){
   document.getElementById('today-date').textContent = `${wd}, ${d} ${MO[m-1]}`;
   // only the cards of today (what is still to come today, and from 18h tomorrow's too, then what happened today);
   // everything else waits behind "Ver mais"
-  const ups = upcomingWeek(), upSlugs = new Set(ups.filter(u=> u.c).map(u=> u.c.slug));
+  const now = votingNow(), ups = upcomingWeek().filter(u=> !u.c || !now.some(x=> x.c.slug===u.c.slug)), upSlugs = new Set(ups.filter(u=> u.c).map(u=> u.c.slug).concat(now.map(x=> x.c.slug)));
   const list = feedList(null).filter(x=> !upSlugs.has(x.c.slug)), wk0 = t;
   let wkN = list.filter(x=> x.L && x.L.date >= wk0).length;
   if (!wkN && !ups.length && list.length){ const d0 = list[0].L ? list[0].L.date : ''; wkN = list.filter(x=> (x.L ? x.L.date : '')===d0).length; }
   todayExtra = Math.max(0, list.length - wkN);
   todayEl.innerHTML = `<div class="feed-h"><div class="feed-live" id="feed-live"></div></div>
-    <ol class="feed" aria-label="Propostas e julgamentos: o que ainda vem hoje e, depois, do mais recente ao mais antigo">${upcomingHTML(ups)}${feedHTML(null, null, wkN + FEED_PAGE, list)}</ol>`;
+    <ol class="feed" aria-label="Propostas e julgamentos: o que ainda vem hoje e, depois, do mais recente ao mais antigo">${now.length ? `<li class="fd-up fd-now"><p class="fd-uph"><span class="lv-dot" aria-hidden="true"></span>Em pauta agora</p><ol class="fd-upl"><li class="fd" data-d="${t}"><ol class="fd-cards">${now.map(x=> cardHTML(x.c, null, esc(`${x.key==='senado' ? 'Plenário do Senado' : 'Plenário da Câmara'} · ao vivo${x.it.sit ? ' · '+x.it.sit.toLowerCase() : ''}`))).join('')}</ol></li></ol></li>` : ''}${upcomingHTML(ups)}${feedHTML(null, null, wkN + FEED_PAGE, list)}</ol>`;
   // today shows; earlier days wait behind "Ver mais". A day with nothing yet (and nothing still to come) shows the
   // most recent day instead, so the page never starts empty.
   const days = [...todayEl.querySelectorAll('.feed > .fd')], wk = wk0;
