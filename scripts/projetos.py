@@ -225,10 +225,17 @@ for ano in anos_leg:
 # os arquivos anuais só são atualizados uma vez por dia: as votações dos últimos dias vêm também da API, que é quase em
 # tempo real (a votação de ontem à noite ou de hoje de manhã entra na rodada seguinte)
 d0 = (HOJE - datetime.timedelta(days=4)).isoformat()
-lst = get(f'{API}votacoes?' + urllib.parse.urlencode({'dataInicio': d0, 'dataFim': FIM, 'idOrgao': 180, 'itens': 200,
-                                                        'ordem': 'DESC', 'ordenarPor': 'dataHoraRegistro'}), 'camara-votacoes-api')
+# (dataFim exclui o próprio dia: vai até amanhã; no máximo 100 por página)
+d1 = (HOJE + datetime.timedelta(days=1)).isoformat()
+recentes_api = []
+for pag in range(1, 5):
+    lst = get(f'{API}votacoes?' + urllib.parse.urlencode({'dataInicio': d0, 'dataFim': d1, 'idOrgao': 180, 'itens': 100, 'pagina': pag,
+                                                            'ordem': 'DESC', 'ordenarPor': 'dataHoraRegistro'}), 'camara-votacoes-api')
+    ds = (lst or {}).get('dados') or []
+    recentes_api += ds
+    if len(ds) < 100: break
 novas = 0
-for v in ((lst or {}).get('dados') or []):
+for v in recentes_api:
     vid = str(v.get('id') or '')
     if not vid or vid in votacoes: continue
     det = (get(f'{API}votacoes/{vid}', 'camara-votacao-api') or {}).get('dados') or {}
