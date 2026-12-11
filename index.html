@@ -2440,6 +2440,17 @@ const PROJECTS = {
     links:[{l:'ADI 8044 no portal do STF',u:'https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=8044'}],
     sources:[{l:'Folha do Progresso: STF confirma suspensão de lei de MT sobre velocidade da internet nas contas (8/12)',u:'https://news.folhadoprogresso.com.br/stf-confirma-suspensao-de-lei-que-obrigava-provedores-a-informar-velocidade-media-da-internet-nas-contas-em-mt/'}] },
 
+  'rcl-78354':{ house:'stf', type:'Reclamação', code:'Rcl 78354',
+    title:'Condenação de TV por críticas a policial',
+    summary:'A Rádio e Televisão Iguaçu, de Curitiba, foi condenada pelo Tribunal de Justiça do Paraná a pagar R$ 15 mil por danos morais e a tirar da internet o programa em que um apresentador criticou duramente um policial militar preso em 2019, acusado de homicídio. A emissora pediu ao STF que anulasse a condenação.',
+    points:['O STF anulou a decisão do Tribunal de Justiça do Paraná, que terá de julgar o caso de novo.','Para o relator, Edson Fachin, a decisão não seguiu o que o STF definiu nas ADIs 6792 e 7055 sobre liberdade de imprensa, que exigem prova clara da intenção de ofender.','Alexandre de Moraes abriu a divergência: para ele, o apresentador condenou o acusado antes do julgamento.'],
+    author:'Rádio e Televisão Iguaçu', rapporteur:'Edson Fachin',
+    status:'Julgada em 10/12/2026: condenação anulada, por maioria',
+    steps:[['2026-11-19','STF tem 5 votos a 3 para anular a condenação; julgamento suspenso à espera de Gilmar Mendes e Nunes Marques'],['2026-12-10','STF conclui o julgamento com o voto de Gilmar Mendes e anula a condenação, por maioria']],
+    votes:{label:'Plenário do STF, 10/12/2026', result:'Condenação anulada, por maioria', note:'Acompanharam o relator, Edson Fachin, os ministros Cármen Lúcia, Flávio Dino, Cristiano Zanin, André Mendonça e Gilmar Mendes. Ficaram vencidos Alexandre de Moraes, Luiz Fux e Dias Toffoli. O voto de Nunes Marques não foi informado nas fontes consultadas, por isso o placar em números não foi preenchido.'},
+    links:[{l:'Rcl 78354 no portal do STF',u:'https://portal.stf.jus.br/processos/listarProcessos.asp?classe=Rcl&numeroProcesso=78354'}],
+    sources:[{l:'STF: anulada condenação de TV por críticas de apresentador a policial acusado de homicídio (10/12)',u:'https://noticias.stf.jus.br/postsnoticias/stf-anula-condenacao-de-tv-por-criticas-de-apresentador-a-policial-acusado-de-homicidio/'},{l:'STF: cinco votos para anular a condenação (novembro)',u:'https://noticias.stf.jus.br/?p=168041'},{l:'JuriNews: STF anula condenação de emissora (11/12)',u:'https://jurinews.com.br/stf-noticias/stf-anula-condenacao-de-emissora-de-tv-por-criticas-a-policial-acusado-de-homicidio'},{l:'JuriNews: cinco votos para anular (22/11)',u:'https://jurinews.com.br/stf-noticias/stf-tem-cinco-votos-para-anular-condenacao-de-tv-por-criticas-a-policial-acusado-de-homicidio'}] },
+
   'plp-299-2026':{ house:'camara', type:'Projeto de Lei Complementar', code:'PLP 299/2026',
     title:'Ajuste fiscal',
     summary:'Projeto do governo, apresentado pelo líder do governo no Senado, sen. Jaques Wagner (PT-BA), que dá ao Poder Executivo novos instrumentos para segurar gastos e mexe no arcabouço fiscal (Lei Complementar 200/2023). O governo estima melhora de R$ 45 bilhões a R$ 56 bilhões nas contas de 2027.',
@@ -3229,6 +3240,7 @@ const AGENDA = {
       {id:'ADI 7768', short:'Começa o julgamento do monitoramento de conversas entre presos e advogados', t:'O Plenário ouviu as sustentações orais na ação da OAB contra a regra do Pacote Anticrime (Lei 13.964/2019) que permite gravar os atendimentos entre advogados e presos em regime disciplinar diferenciado nos presídios federais. Relator: Alexandre de Moraes. A PGR defendeu a regra. Não houve votos; o julgamento continua em data não informada (ConJur, 9/12).', r:'Suspenso; sem data para continuar'}]},
     {date:'2026-12-10', kind:'Julgamento', items:[
       {ref:'re-1447945', t:'O Plenário fixou, por unanimidade, que o militar com HIV só tem direito à reforma se uma junta superior de saúde confirmar incapacidade definitiva; o diagnóstico, sozinho, não basta. No caso concreto, o recurso da União foi rejeitado. Relator: Alexandre de Moraes (Migalhas e Correio Braziliense, 10/12).', r:'Tese fixada, por unanimidade'},
+      {ref:'rcl-78354', t:'Com o voto de Gilmar Mendes, o Plenário concluiu o julgamento e anulou, por maioria, a condenação da Rádio e Televisão Iguaçu pelo Tribunal de Justiça do Paraná, que terá de julgar o caso de novo. Relator: Edson Fachin; vencidos Alexandre de Moraes, Luiz Fux e Dias Toffoli (STF e JuriNews, 10 e 11/12).', r:'Condenação anulada, por maioria'},
       {ref:'pec-221-2019', t:'O ministro Luiz Fux cancelou o pedido de destaque, e o referendo da liminar de Flávio Dino sobre a transição da escala 5x2 volta ao plenário virtual. A jornada de 42 horas continua prevista para 16/12 (Metrópoles, 10/12).', r:'Destaque retirado; volta ao plenário virtual'}]},
     {date:'2026-12-16', time:'14h', kind:'Sessão plenária', items:[
       {id:'Pauta de 16 a 18/12', short:'Marco Civil da Internet, esterilização voluntária e agrotóxicos no Ceará', t:'Destaques da pauta das últimas sessões do ano publicada pelo STF (1º/12): proclamação do resultado dos embargos no RE 1057258 (Tema 533, remoção de conteúdo e o Marco Civil da Internet), julgados no plenário virtual; ADI 5911, sobre regras da esterilização voluntária, levada ao plenário presencial a pedido de Flávio Dino; e ADI 7611, sobre agrotóxicos no Ceará, com o voto-vista de Gilmar Mendes pendente. O Ano Judiciário termina em 18/12, às 10h. As datas podem mudar.', r:'Na pauta'}]},
@@ -5440,6 +5452,7 @@ const PENDING = [
     ['re-1506410','Suspenso por pedido de vista de Dias Toffoli em 28/10.'],
     ['adpf-165','Na pauta de 28/10. O resultado ainda não foi divulgado.'],
     ['re-1415115','Os processos sobre o tema estão suspensos até a decisão.','Na pauta','2026-10-29'],
+    ['rcl-78354','Julgada em 10/12: anulada, por maioria, a condenação de TV por críticas a policial.','Julgado','2026-12-10'],
     ['re-1447945','Julgado em 10/12: HIV sozinho não garante reforma do militar, por unanimidade.','Julgado','2026-12-10'],
     ['re-1388353','Empatado em 5 a 5 desde maio de 2025.','Na pauta','2026-10-29'],
     ['adi-7717','Julgado em 26/11: mantidas, por maioria, as exigências para o porte de arma das guardas municipais.','Julgado','2026-11-26'],
