@@ -222,6 +222,45 @@ for ano in anos_leg:
     for nome in ('votacoesObjetos', 'votacoesProposicoes'):
         for r in tabela(nome, ano):
             liga(col(r, 'proposicao_id', 'idProposicao'), col(r, 'proposicao_siglaTipo', 'siglaTipo'), col(r, 'idVotacao', 'id'))
+# os arquivos anuais só são atualizados uma vez por dia: as votações dos últimos dias vêm também da API, que é quase em
+# tempo real (a votação de ontem à noite ou de hoje de manhã entra na rodada seguinte)
+d0 = (HOJE - datetime.timedelta(days=4)).isoformat()
+# (dataFim exclui o próprio dia: vai até amanhã; no máximo 100 por página)
+d1 = (HOJE + datetime.timedelta(days=1)).isoformat()
+recentes_api = []
+for pag in range(1, 5):
+    lst = get(f'{API}votacoes?' + urllib.parse.urlencode({'dataInicio': d0, 'dataFim': d1, 'idOrgao': 180, 'itens': 100, 'pagina': pag,
+                                                            'ordem': 'DESC', 'ordenarPor': 'dataHoraRegistro'}), 'camara-votacoes-api')
+    ds = (lst or {}).get('dados') or []
+    recentes_api += ds
+    if len(ds) < 100: break
+novas = 0
+for v in recentes_api:
+    vid = str(v.get('id') or '')
+    if not vid: continue
+    det = (get(f'{API}votacoes/{vid}', 'camara-votacao-api') or {}).get('dados') or {}
+    desc = det.get('descricao') or v.get('descricao') or ''
+    # já no arquivo anual: só liga às proposições (os arquivos de ligação às vezes chegam depois)
+    if vid in votacoes:
+        for x in (det.get('proposicoesAfetadas') or []) + ([det['proposicaoObjeto']] if isinstance(det.get('proposicaoObjeto'), dict) else []):
+            liga(str(x.get('id') or ''), x.get('siglaTipo') or '', vid)
+        if v.get('proposicaoObjeto') and v.get('uriProposicaoObjeto'):
+            liga(v['uriProposicaoObjeto'].rstrip('/').split('/')[-1], (v.get('proposicaoObjeto') or '').split(' ')[0], vid)
+        continue
+    votacoes[vid] = {'d': (v.get('data') or det.get('data') or '')[:10], 'h': (v.get('dataHoraRegistro') or '')[11:16], 'desc': desc,
+                     'ap': str(v.get('aprovacao', '')), 'sim': '', 'nao': ''}
+    for x in (det.get('proposicoesAfetadas') or []) + ([det['proposicaoObjeto']] if isinstance(det.get('proposicaoObjeto'), dict) else []):
+        liga(str(x.get('id') or ''), x.get('siglaTipo') or '', vid)
+    if v.get('proposicaoObjeto') and v.get('uriProposicaoObjeto'):
+        liga(v['uriProposicaoObjeto'].rstrip('/').split('/')[-1], (v.get('proposicaoObjeto') or '').split(' ')[0], vid)
+    # sem os números na descrição, conta os votos nominais
+    if peso(desc) >= 2 and not any(placar(votacoes[vid])):
+        vts = (get(f'{API}votacoes/{vid}/votos', 'camara-votos-api') or {}).get('dados') or []
+        if vts:
+            votacoes[vid]['sim'] = str(sum(1 for x in vts if norm(x.get('tipoVoto', '')) == 'SIM'))
+            votacoes[vid]['nao'] = str(sum(1 for x in vts if norm(x.get('tipoVoto', '')) == 'NAO'))
+    novas += 1
+print(f'Câmara: {novas} votações recentes da API', flush=True)
 print(f'Câmara: {len(votacoes)} votações no Plenário, {len(alvo)} proposições votadas', flush=True)
 
 # ---------- proposições (anos do mandato e anteriores, quando votadas agora) ----------
@@ -285,6 +324,48 @@ def autoria(pid):
 
 def slug(s, n, a): return f'{s.lower()}-{int(n)}-{a}' if str(n).isdigit() else f'{s.lower()}-{n}-{a}'
 
+def principais_de(vs):
+    """As votações principais de uma lista (uma por dia, a de mais peso) e o placar a mostrar."""
+    por_dia = {}
+    for v in sorted(vs, key=lambda x: (x['d'], x['h'])):
+        w = peso(v['desc'])
+        k = (w, 1 if any(placar(v)) else 0)
+        if w and (v['d'] not in por_dia or k >= por_dia[v['d']][0]): por_dia[v['d']] = (k, v)
+    principais = [v for _, v in sorted(por_dia.values(), key=lambda x: (x[1]['d'], x[1]['h']))]
+    votes = None
+    if principais:
+        # a última votação principal; se ela não tem placar e uma anterior do mesmo peso tem, mostra a que tem números
+        fortes = [x for x in principais if peso(x['desc']) == 3]
+        com = [x for x in fortes if any(placar(x))]
+        v = com[-1] if com else fortes[-1] if fortes else principais[-1]
+        sim, nao = placar(v)
+        dn = norm(v['desc'])
+        res = re.split(r'\.\s*Sim:|\. Sim|\.\s*$', re.sub(r'\s+', ' ', v['desc']).strip(), flags=re.I)[0].strip()
+        if len(res) > 120: res = res[:120].rsplit(' ', 1)[0] + '…'
+        if not res: res = 'Rejeitado' if 'REJEITAD' in dn else 'Aprovado' if ('APROVAD' in dn or v['ap'] == '1') else 'Não informado'
+        if not (sim or nao) and 'UNANIMIDADE' in dn and 'unanimidade' not in res.lower(): res += ' por unanimidade'
+        votes = {'label': f'Câmara · Plenário, {br(v["d"])}', 'result': res, '_d': v['d']}
+        if sim or nao: votes['tally'] = [['Votação', sim, nao]]
+        else: votes['note'] = 'Placar não divulgado nos dados abertos (votação simbólica ou sem registro nominal).'
+    return principais, votes
+
+# a proposta votada "dentro" de outra (a PEC do Senado apensada a uma PEC antiga da Câmara: a votação fica registrada na
+# antiga, mas a descrição diz "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026"):
+# a votação vai para o cartão da proposta que a descrição nomeia
+SIGLA_DE = {'PROPOSTA DE EMENDA A CONSTITUICAO': 'PEC', 'PROJETO DE LEI COMPLEMENTAR': 'PLP', 'PROJETO DE LEI': 'PL',
+            'MEDIDA PROVISORIA': 'MPV', 'PROJETO DE DECRETO LEGISLATIVO': 'PDL'}
+def nomeada(desc):
+    m = re.search(r'(PROPOSTA DE EMENDA A CONSTITUICAO|PROJETO DE LEI COMPLEMENTAR|PROJETO DE LEI|MEDIDA PROVISORIA|PROJETO DE DECRETO LEGISLATIVO)\s+N[O.º°]*\s*(\d[\d.]*),?\s+DE\s+(\d{4})', norm(desc))
+    return (SIGLA_DE[m.group(1)], str(int(m.group(2).replace('.', ''))), m.group(3)) if m else None
+desvio = {}
+for pid, vids in alvo.items():
+    p = props.get(pid)
+    if not p: continue
+    for vid in list(vids):
+        nm = nomeada(votacoes.get(vid, {}).get('desc', '')) if vid in votacoes else None
+        if nm and (nm[0], nm[1], nm[2]) != (p['s'], str(int(p['n'])) if str(p['n']).isdigit() else p['n'], p['a']):
+            vids.remove(vid); desvio.setdefault(slug(*nm), []).append(votacoes[vid])
+
 cards = {}
 def novo(sl, **kw):
     c = {'house': 'camara', 'type': '', 'code': '', 'title': '', 'summary': '', 'author': 'Não informado', 'rapporteur': 'Não informado',
@@ -318,13 +399,7 @@ for pid, p in props.items():
         elif exe: steps.append([p['ap'], 'Projeto enviado pelo Governo à Câmara'])
         elif norm(aut).startswith('SENADO'): steps.append([p['ap'], 'Chega à Câmara, vinda do Senado'])
         else: steps.append([p['ap'], 'Apresentado na Câmara'])
-    vs = sorted((votacoes[v] for v in alvo.get(pid, []) if v in votacoes), key=lambda x: (x['d'], x['h']))
-    por_dia = {}
-    for v in vs:
-        w = peso(v['desc'])
-        k = (w, 1 if any(placar(v)) else 0)
-        if w and (v['d'] not in por_dia or k >= por_dia[v['d']][0]): por_dia[v['d']] = (k, v)
-    principais = [v for _, v in sorted(por_dia.values(), key=lambda x: (x[1]['d'], x[1]['h']))]
+    principais, votes = principais_de([votacoes[v] for v in alvo.get(pid, []) if v in votacoes])
     for v in principais:
         txt = re.sub(r'\s+', ' ', v['desc']).strip().rstrip('.')
         steps.append([v['d'], f'Câmara: {txt[:200]}'])
@@ -343,21 +418,6 @@ for pid, p in props.items():
     # sem nada além da apresentação e fora do mandato: não entra
     if not (p['ap'] >= INICIO or principais or ('NORMA JURIDICA' in sn and p['std'] >= INICIO)): continue
     steps.sort(key=lambda x: x[0])
-    votes = None
-    if principais:
-        # a última votação principal; se ela não tem placar e uma anterior do mesmo peso tem, mostra a que tem números
-        fortes = [x for x in principais if peso(x['desc']) == 3]
-        com = [x for x in fortes if any(placar(x))]
-        v = com[-1] if com else fortes[-1] if fortes else principais[-1]
-        sim, nao = placar(v)
-        dn = norm(v['desc'])
-        res = re.split(r'\.\s*Sim:|\. Sim|\.\s*$', re.sub(r'\s+', ' ', v['desc']).strip(), flags=re.I)[0].strip()
-        if len(res) > 120: res = res[:120].rsplit(' ', 1)[0] + '…'
-        if not res: res = 'Rejeitado' if 'REJEITAD' in dn else 'Aprovado' if ('APROVAD' in dn or v['ap'] == '1') else 'Não informado'
-        if not (sim or nao) and 'UNANIMIDADE' in dn and 'unanimidade' not in res.lower(): res += ' por unanimidade'
-        votes = {'label': f'Câmara · Plenário, {br(v["d"])}', 'result': res, '_d': v['d']}
-        if sim or nao: votes['tally'] = [['Votação', sim, nao]]
-        else: votes['note'] = 'Placar não divulgado nos dados abertos (votação simbólica ou sem registro nominal).'
     links = [{'l': 'Ficha de tramitação na Câmara', 'u': ficha}]
     if p['teor']: links.append({'l': 'Texto original (PDF)', 'u': p['teor']})
     c = novo(slug(s, n, a), house='exec' if exe else 'camara', type=NOME_TIPO[s], code=f'{"MP" if s == "MPV" else s} {n}/{a}',
@@ -444,6 +504,20 @@ for (s, n, a), todas in sen_info.items():
     if not c.get('votes') or last['d'] >= (re.search(r'(\d{2})/(\d{2})/(\d{4})', c['votes']['label']) and '-'.join(reversed(re.search(r'(\d{2})/(\d{2})/(\d{4})', c['votes']['label']).groups())) or ''):
         c['votes'] = {'label': f'Senado · Plenário, {br(last["d"])}', 'result': last['res'], '_d': last['d']}
         if last['sim'] or last['nao']: c['votes']['tally'] = [['Votação', last['sim'], last['nao']]]
+for sl, vs in desvio.items():
+    c = cards.get(sl)
+    if not c: continue
+    principais, votes = principais_de(vs)
+    for v in principais:
+        st = [v['d'], 'Câmara: ' + re.sub(r'\s+', ' ', v['desc']).strip().rstrip('.')[:200]]
+        if st not in c['steps']: c['steps'].append(st)
+    c['steps'].sort(key=lambda x: x[0])
+    if votes and (not c.get('votes') or votes['_d'] >= c['votes'].get('_d', '0')):
+        r = norm(votes['result'])
+        c['votes'] = votes
+        c['status'] = ('Aprovada na Câmara em 2º turno' if 'SEGUNDO TURNO' in r else 'Aprovada na Câmara em 1º turno; falta o 2º') if 'APROVAD' in r and 'TURNO' in r \
+            else 'Câmara: ' + votes['result']
+print(f'Câmara: {sum(len(v) for v in desvio.values())} votações registradas em outra proposta, levadas ao cartão da que votaram', flush=True)
 for c in cards.values():
     (c.get('votes') or {}).pop('_d', None)
     for k in ('rapporteur', 'author'):
@@ -481,14 +555,38 @@ def publicacao(d):
 corte_pub = (HOJE - datetime.timedelta(days=75)).isoformat()
 stf_por_texto = {}
 detalhes = 0
+PARADAS = set('ALTERA INSTITUI DISPOE SOBRE PARA COMO PELA PELO DOS DAS NOS NAS COM QUE LEI ESTABELECE CRIA PREVER PREVE DETERMINA AUTORIZA DENOMINA'.split())
+def palavras(e): return {w for w in re.findall(r'[A-Z0-9]{4,}', norm(e).split('NOVA EMENTA:')[-1]) if w not in PARADAS}
+# a mesma proposta com números diferentes nas duas Casas (a PEC do Senado que ganha outro número na Câmara): um cartão só,
+# com o número do Senado, as etapas das duas Casas e o número da Câmara em `aka`
+so_senado = [k for k, c in cards.items() if c['steps'] and c['steps'][0][1] == 'Apresentado no Senado' and not any(st[1].startswith('Câmara') for st in c['steps'])]
+vindas = [k for k, c in cards.items() if any(st[1] == 'Chega à Câmara, vinda do Senado' for st in c['steps'])]
+for ks in so_senado:
+    cs = cards.get(ks); ps = palavras(cs.get('summary', ''))
+    if not cs or len(ps) < 4: continue
+    melhor, nota = None, 0.0
+    for kc in vindas:
+        cc = cards.get(kc)
+        if not cc or kc == ks or kc.split('-')[0] != ks.split('-')[0]: continue
+        pc = palavras(cc.get('summary', '')); j = len(ps & pc) / len(ps | pc) if pc else 0
+        if j > nota: melhor, nota = kc, j
+    if melhor and nota >= 0.55:
+        cc = cards.pop(melhor)
+        for st in cc['steps']:
+            if st not in cs['steps']: cs['steps'].append(st)
+        cs['steps'].sort(key=lambda x: x[0])
+        cs['links'] += [l for l in cc['links'] if l not in cs['links']]; cs['sources'] += [x for x in cc['sources'] if x not in cs['sources']]
+        if cc.get('votes'): cs['votes'] = cc['votes']
+        cs['status'] = cc.get('status') or cs['status']
+        cs['code'] = f"{cs['code']} (na Câmara, {cc['code']})"; cs['aka'] = [melhor]
+        if cc.get('norma'): cs['norma'] = cc['norma']
+        vindas.remove(melhor)
 por_norma = {c['norma']: k for k, c in cards.items() if c.get('norma')}
 # sem o número no despacho: a proposição que virou norma com a mesma ementa (a lei repete a ementa do projeto, ou a "nova ementa")
 def chave_ementa(e):
     e = norm(e).split('NOVA EMENTA:')[-1]
     return re.sub(r'[^A-Z0-9]', '', e)[:90]
 # por fim, a proposta registrada como norma na Câmara poucos dias depois da assinatura, com as mesmas palavras na ementa
-PARADAS = set('ALTERA INSTITUI DISPOE SOBRE PARA COMO PELA PELO DOS DAS NOS NAS COM QUE LEI ESTABELECE CRIA PREVER PREVE DETERMINA AUTORIZA DENOMINA'.split())
-def palavras(e): return {w for w in re.findall(r'[A-Z0-9]{4,}', norm(e).split('NOVA EMENTA:')[-1]) if w not in PARADAS}
 registradas = [(k, st[0]) for k, c in cards.items() for st in c['steps'] if 'data do registro na Câmara' in st[1]]
 def parecida(e, ass):
     pe = palavras(e)
