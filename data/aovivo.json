@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-11T16:59Z",
+ "atualizado": "2026-12-11T17:09Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário da Câmara",
-   "tipo": "Sessão deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "desde": "10h36",
-   "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo"
-  },
   {
    "casa": "senado",
    "plenario": false,
