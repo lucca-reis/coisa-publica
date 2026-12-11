@@ -1,9 +1,9 @@
-Câmara: 0 votações recentes da API
-Câmara: 7150 votações no Plenário, 2497 proposições votadas
-Câmara: 4464 proposições guardadas
-Câmara: 2570 cartões
+Câmara: 13 votações recentes da API
+Câmara: 7163 votações no Plenário, 2499 proposições votadas
+Câmara: 4466 proposições guardadas
+Câmara: 2572 cartões
 Senado: 446 votações
-Total: 2603 cartões
+Total: 2604 cartões
 Diário Oficial: 5232 normas na base de Legislação Federal
-Diário Oficial: 173 publicações conferidas; 5115 cartões
-{"cartoes": 5115, "camara": 2155, "senado": 54, "exec": 2686, "com_placar": 305, "erros": []}
+Diário Oficial: 173 publicações conferidas; 5116 cartões
+{"cartoes": 5116, "camara": 2157, "senado": 53, "exec": 2686, "com_placar": 305, "erros": ["https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436: HTTP Error 404: Not Found"]}
