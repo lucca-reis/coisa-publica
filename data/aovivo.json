@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:49Z",
+ "atualizado": "2026-12-11T20:54Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Sessão não deliberativa solene: Promulgação da Proposta de Emenda à Constituição nº 26, de 2026",
    "desde": "17h41",
    "video": "https://www.youtube.com/watch?v=XTQRLD3tl0g"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão solene",
+   "descricao": "",
+   "desde": "17h",
+   "video": "https://www.youtube.com/watch?v=VZX2VhMab64"
   }
  ]
 }
