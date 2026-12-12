@@ -109,7 +109,7 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-08&dataFim=2026-12-13&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [
     {
@@ -1208,15 +1208,15 @@
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-08&dataFim=2026-12-13&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-08&dataFim=2026-12-13&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-07&dataFim=2026-12-12&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-08&dataFim=2026-12-13&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     }
    ]
   }
@@ -1298,18 +1298,6 @@
     {
      "rel": "self",
      "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10"
-    }
-   ]
-  }
- },
- "camara-votos-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22/votos",
-  "resposta": {
-   "dados": [],
-   "links": [
-    {
-     "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22/votos"
     }
    ]
   }
@@ -1400,16 +1388,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2664601",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664601",
-   "idDeputadoAutor": "220598",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220598",
+   "idProposicao": "2664840",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664840",
+   "idDeputadoAutor": "62881",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Tarcísio Motta",
-   "siglaPartidoAutor": "PSOL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
-   "siglaUFAutor": "RJ",
+   "nomeAutor": "Danilo Forte",
+   "siglaPartidoAutor": "PP",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
+   "siglaUFAutor": "CE",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1427,4 +1415,12 @@
     "dataApresentacao": "2023-02-03",
     "dataSessao": "2023-02-08",
     "descricaoVotacao": "Votação nominal do Projeto de Decreto Legislativo nº 2, de 2023.",
-    "ementa": "Escolhe o Senhor Johnathan Pereira de Jesus para o cargo de Ministro do Tribunal de Contas da Uni
+    "ementa": "Escolhe o Senhor Johnathan Pereira de Jesus para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal.",
+    "idProcesso": 8361684,
+    "identificacao": "PDL 2/2023",
+    "informeLegislativo": {
+     "casaColegiado": "SF",
+     "casaEnteAdm": "SF",
+     "codigoColegiado": 1998,
+     "data": "2023-02-08",
+     "id
