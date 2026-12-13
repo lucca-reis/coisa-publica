@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-12T23:46-03:00",
+ "atualizado": "2026-12-13T14:26-03:00",
  "camara": [
-  {
-   "id": 83197,
-   "inicio": "2026-12-11T09:11-03:00",
-   "fim": "2026-12-11T09:51-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP\r\n Homenagem aos 40 anos da Associação dos Profissionais dos Correios – ADCAP",
-   "video": "https://www.youtube.com/watch?v=BuEKvlJOE8M",
-   "aoVivo": false
-  },
   {
    "id": 83239,
    "inicio": "2026-12-16T11:00-03:00",
@@ -52,16 +42,6 @@
    "aoVivo": false
   },
   {
-   "id": 85725,
-   "inicio": "2026-12-11T10:36-03:00",
-   "fim": "2026-12-11T14:04-03:00",
-   "situacao": "Encerrada",
-   "tipo": "Sessão Deliberativa",
-   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=y6sK4SRnUSo",
-   "aoVivo": false
-  },
-  {
    "id": 85735,
    "inicio": "2026-12-14T18:00-03:00",
    "fim": null,
@@ -94,21 +74,21 @@
    "aoVivo": false
   },
   {
-   "id": "608480",
-   "inicio": "2026-12-15T10:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO CONJUNTA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
    "id": "603082",
    "inicio": "2026-12-15T10:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "608480",
+   "inicio": "2026-12-15T10:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO CONJUNTA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
