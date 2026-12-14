@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-14T14:00Z",
+ "atualizado": "2026-12-14T14:25Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília",
+   "desde": "11h17",
+   "video": "https://www.youtube.com/watch?v=jqENnZPcSmY"
+  },
   {
    "casa": "senado",
    "plenario": true,
