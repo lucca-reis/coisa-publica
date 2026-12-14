@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:56Z",
+ "atualizado": "2026-12-14T15:11Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília",
    "desde": "11h17",
    "video": "https://www.youtube.com/watch?v=jqENnZPcSmY"
-  },
-  {
-   "casa": "stf",
-   "plenario": true,
-   "sigla": "",
-   "nome": "STF",
-   "tipo": "Sessão virtual",
-   "descricao": "Fim da escala 6x1 (PEC 221/2019)",
-   "desde": "9h",
-   "video": null
   }
  ]
 }
