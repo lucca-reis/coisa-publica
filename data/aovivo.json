@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:49Z",
+ "atualizado": "2026-12-14T21:10Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Audiência pública: Inserção das doulas no Sistema Único de Saúde (SUS), os mecanismos de financiamento no Orçamento da União e a valorização profissional",
    "desde": "16h50",
    "video": "https://www.youtube.com/watch?v=SnPTGpbZMFc"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CDH",
-   "nome": "Comissão de Direitos Humanos e Legislação Participativa",
-   "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
-   "descricao": "CDH debate episódios de censura e liberdade de imprensa no Brasil",
-   "desde": "15h",
-   "video": "https://www.youtube.com/watch?v=eyxkP9JoFfg"
   }
  ]
 }
