@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:26-03:00",
+ "atualizado": "2026-12-14T04:43-03:00",
  "camara": [
   {
    "id": 83239,
@@ -84,16 +84,6 @@
    "aoVivo": false
   },
   {
-   "id": "608480",
-   "inicio": "2026-12-15T10:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
-   "tipo": "SESSÃO CONJUNTA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
    "id": "594195",
    "inicio": "2026-12-15T14:00-03:00",
    "fim": null,
@@ -124,11 +114,31 @@
    "aoVivo": false
   },
   {
+   "id": "609730",
+   "inicio": "2026-12-17T12:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO CONJUNTA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
    "id": "603081",
    "inicio": "2026-12-17T14:00-03:00",
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "609869",
+   "inicio": "2026-12-17T16:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DELIBERATIVA EXTRAORDINÁRIA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
@@ -149,6 +159,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO ESPECIAL ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594198",
+   "inicio": "2026-12-21T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO NÃO DELIBERATIVA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
