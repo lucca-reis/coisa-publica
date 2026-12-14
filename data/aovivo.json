@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:47Z",
+ "atualizado": "2026-12-14T22:52Z",
  "itens": [
   {
    "casa": "camara",
@@ -11,38 +11,6 @@
    "desde": "18h19",
    "video": "https://www.youtube.com/watch?v=gv-wvLpDsp0",
    "pauta": [
-    {
-     "code": "PL 565/2020",
-     "sigla": "PL",
-     "numero": 565,
-     "ano": 2020,
-     "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
-     "sit": ""
-    },
-    {
-     "code": "PL 5974/2023",
-     "sigla": "PL",
-     "numero": 5974,
-     "ano": 2023,
-     "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
-     "sit": ""
-    },
-    {
-     "code": "PL 4724/2024",
-     "sigla": "PL",
-     "numero": 4724,
-     "ano": 2024,
-     "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
-     "sit": ""
-    },
-    {
-     "code": "PL 464/2026",
-     "sigla": "PL",
-     "numero": 464,
-     "ano": 2026,
-     "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
-     "sit": ""
-    },
     {
      "code": "PL 3967/2025",
      "sigla": "PL",
@@ -57,6 +25,38 @@
      "numero": 878,
      "ano": 2026,
      "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
+     "sit": ""
+    },
+    {
+     "code": "PL 6569/2025",
+     "sigla": "PL",
+     "numero": 6569,
+     "ano": 2025,
+     "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+     "sit": ""
+    },
+    {
+     "code": "PL 6063/2026",
+     "sigla": "PL",
+     "numero": 6063,
+     "ano": 2026,
+     "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+     "sit": ""
+    },
+    {
+     "code": "PDL 1293/2026",
+     "sigla": "PDL",
+     "numero": 1293,
+     "ano": 2026,
+     "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
+     "sit": ""
+    },
+    {
+     "code": "PL 6461/2019",
+     "sigla": "PL",
+     "numero": 6461,
+     "ano": 2019,
+     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
      "sit": ""
     }
    ]
