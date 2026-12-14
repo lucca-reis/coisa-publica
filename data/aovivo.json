@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-14T18:41Z",
+ "atualizado": "2026-12-14T18:51Z",
  "itens": [
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão não deliberativa",
-   "descricao": "",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=qWc8tUqyd6Y"
-  },
   {
    "casa": "senado",
    "plenario": false,
