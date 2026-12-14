@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:10Z",
+ "atualizado": "2026-12-14T21:30Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,66 @@
    "descricao": "Audiência pública: Inserção das doulas no Sistema Único de Saúde (SUS), os mecanismos de financiamento no Orçamento da União e a valorização profissional",
    "desde": "16h50",
    "video": "https://www.youtube.com/watch?v=SnPTGpbZMFc"
+  },
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "18h19",
+   "video": "https://www.youtube.com/watch?v=gv-wvLpDsp0",
+   "pauta": [
+    {
+     "code": "PL 8754/2017",
+     "sigla": "PL",
+     "numero": 8754,
+     "ano": 2017,
+     "ementa": "Dispõe sobre o uso e a proteção do emblema da cruz vermelha, do crescente vermelho e do cristal vermelho, em conformidade com o direito internacional humanitário.",
+     "sit": ""
+    },
+    {
+     "code": "PL 565/2020",
+     "sigla": "PL",
+     "numero": 565,
+     "ano": 2020,
+     "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para tratar de ações de educação em saúde executadas pelos profissionais do Sistema Único de Saúde.",
+     "sit": ""
+    },
+    {
+     "code": "PL 5974/2023",
+     "sigla": "PL",
+     "numero": 5974,
+     "ano": 2023,
+     "ementa": "Dispõe sobre a permissão de reprodução adaptada de obras para pessoas com deficiência intelectual.",
+     "sit": ""
+    },
+    {
+     "code": "PL 4724/2024",
+     "sigla": "PL",
+     "numero": 4724,
+     "ano": 2024,
+     "ementa": "Acrescenta o § 1º ao artigo 299 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para prever causa de aumento de pena quando o crime for cometido por meio de associações ou organizações criminosas.",
+     "sit": ""
+    },
+    {
+     "code": "PL 464/2026",
+     "sigla": "PL",
+     "numero": 464,
+     "ano": 2026,
+     "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil) e a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa) para dispor sobre a responsabilização por interdição abusiva",
+     "sit": ""
+    },
+    {
+     "code": "PL 3967/2025",
+     "sigla": "PL",
+     "numero": 3967,
+     "ano": 2025,
+     "ementa": "Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para dispor sobre a obrigatoriedade de identificação de conteúdo gerado por inteligência artificial.",
+     "sit": ""
+    }
+   ]
   }
  ]
 }
