@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:52Z",
+ "atualizado": "2026-12-14T23:03Z",
  "itens": [
   {
    "casa": "camara",
@@ -28,14 +28,6 @@
      "sit": ""
     },
     {
-     "code": "PL 6569/2025",
-     "sigla": "PL",
-     "numero": 6569,
-     "ano": 2025,
-     "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
-     "sit": ""
-    },
-    {
      "code": "PL 6063/2026",
      "sigla": "PL",
      "numero": 6063,
@@ -57,6 +49,14 @@
      "numero": 6461,
      "ano": 2019,
      "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+     "sit": ""
+    },
+    {
+     "code": "PL 8132/2014",
+     "sigla": "PL",
+     "numero": 8132,
+     "ano": 2014,
+     "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabele",
      "sit": ""
     }
    ]
