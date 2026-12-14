@@ -1,4 +1,35 @@
 {
- "atualizado": "2026-12-14T04:08Z",
- "itens": []
+ "atualizado": "2026-12-14T13:50Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão não deliberativa solene",
+   "descricao": "Homenagem aos 30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL",
+   "desde": "9h09",
+   "video": "https://www.youtube.com/watch?v=gHkF0A2luQA"
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão especial",
+   "descricao": "",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=YMAUizZ7vr4"
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão virtual",
+   "descricao": "Fim da escala 6x1 (PEC 221/2019)",
+   "desde": "9h",
+   "video": null
+  }
+ ]
 }
