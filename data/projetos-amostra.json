@@ -109,7 +109,7 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-10&dataFim=2026-12-15&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [
     {
@@ -501,189 +501,20 @@
      "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660033",
      "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
      "aprovacao": 1
-    },
-    {
-     "id": "2662639-116",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-116",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-11T00:11:25",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Claudio Cajado (PP/BA).",
-     "aprovacao": 1
-    },
-    {
-     "id": "2662639-114",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-114",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-11T00:10:36",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Emenda de Redação.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2662639-112",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-112",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-11T00:08:37",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Emenda do Senado n° 6.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2662639-109",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-109",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-11T00:00:53",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitadas as Emendas do Senado Federal nºs 1, 3 e 5 ao Projeto de Lei nº 6.155, de 2026.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2662639-107",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-107",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:50:53",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovadas as Emendas do Senado Federal nºs 2, 4, 6, 7, 8 e 9 ao Projeto de Lei nº 6.155, de 2026.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2662639-106",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-106",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:47:27",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2662639-100",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-100",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:35:51",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2662639-98",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-98",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:30:25",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2662639-96",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662639-96",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:30:08",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2119881-412",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-412",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:29:11",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada, em primeiro turno, a Proposta de Emenda à Constituição nº 26, de 2026, ressalvados os destaques. Sim: 356; Não: 116; Abstenção: 3; Total: 475.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-410",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-410",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T23:06:37",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Preferência. Sim: 339; Não: 102; Total: 441.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-405",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-405",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T22:32:38",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovado o Requerimento.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-401",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-401",
-     "data": "2026-12-10",
-     "dataHoraRegistro": "2026-12-10T21:00:22",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85715",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento.",
-     "aprovacao": 0
     }
    ],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-10&dataFim=2026-12-15&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-10&dataFim=2026-12-15&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-10&dataFim=2026-12-15&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     }
    ]
   }
@@ -729,18 +560,6 @@
     {
      "rel": "self",
      "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28"
-    }
-   ]
-  }
- },
- "camara-votos-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28/votos",
-  "resposta": {
-   "dados": [],
-   "links": [
-    {
-     "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28/votos"
     }
    ]
   }
@@ -831,62 +650,62 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2664840",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664840",
-   "idDeputadoAutor": "62881",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/62881",
+   "idProposicao": "2665219",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665219",
+   "idDeputadoAutor": "220645",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220645",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Danilo Forte",
-   "siglaPartidoAutor": "PP",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37903",
-   "siglaUFAutor": "CE",
+   "nomeAutor": "Erika Hilton",
+   "siglaPartidoAutor": "PSOL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
+   "siglaUFAutor": "SP",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
  },
  "senado-votacao": {
-  "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2023-02-01&dataFim=2023-02-28",
+  "url": "https://legis.senado.leg.br/dadosabertos/votacao?dataInicio=2023-06-01&dataFim=2023-06-30",
   "resposta": [
    {
-    "ano": 2023,
+    "ano": 2022,
     "casaSessao": "SF",
-    "codigoMateria": 155773,
-    "codigoSessao": 320695,
+    "codigoMateria": 155501,
+    "codigoSessao": 339863,
     "codigoSessaoLegislativa": 868,
-    "codigoSessaoVotacao": 6674,
-    "dataApresentacao": "2023-02-03",
-    "dataSessao": "2023-02-08",
-    "descricaoVotacao": "Votação nominal do Projeto de Decreto Legislativo nº 2, de 2023.",
-    "ementa": "Escolhe o Senhor Johnathan Pereira de Jesus para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal.",
-    "idProcesso": 8361684,
-    "identificacao": "PDL 2/2023",
+    "codigoSessaoVotacao": 6705,
+    "dataApresentacao": "2022-12-16",
+    "dataSessao": "2023-06-06",
+    "descricaoVotacao": "Votação nominal da Proposta de Emenda à Constituição nº 43, de 2022, nos termos do Parecer (1º Turno).",
+    "ementa": "Acrescenta o art. 121 ao Ato das Disposições Constitucionais Transitórias, para assegurar prazo de vigência adicional aos instrumentos de permissão lotérica.",
+    "idProcesso": 8330459,
+    "identificacao": "PEC 43/2022",
     "informeLegislativo": {
      "casaColegiado": "SF",
      "casaEnteAdm": "SF",
      "codigoColegiado": 1998,
-     "data": "2023-02-08",
-     "id": 2117980,
+     "data": "2023-06-06",
+     "id": 2142637,
      "idEnteAdm": 13594,
-     "idEvento": 10407331,
+     "idEvento": 10527548,
      "nomeColegiado": "Plenário do Senado Federal",
      "nomeEnteAdm": "Secretaria de Atas e Diários",
      "numeroAutuacao": 1,
      "siglaColegiado": "PLEN",
      "siglaEnteAdm": "SEADI",
-     "texto": "(Sessão Deliberativa Ordinária, realizada em 08/02/2023)  \r\nAprovada a indicação do Senhor Johnathan Pereira de Jesus para exercer o cargo de Ministro do Tribunal de Contas da União, com o seguinte resultado: Sim - 72, Não - 2, Abst. - 1, Total - 75. \r\nA matéria vai à promulgação. \r\nSerá feita a devida comunicação à Câmara dos Deputados e à Presidência da República."
+     "texto": "(Sessão Deliberativa Ordinária, realizada em 06/06/2023) \r\nEncaminhado à publicação e aprovado o RQS nº 552/2023, da autoria de Líderes, solicitando calendário especial para a matéria. \r\nDiscussão encerrada, em primeiro turno. \r\nAprovada em primeiro turno, com o seguinte resultado: Sim 65, Não 1, Presidente 1, Total 67. \r\nDiscussão encerrada, em segundo turno. \r\nAprovada em segundo turno, com o seguinte resultado: Sim 62, Presidente 1, Total 63. \r\nA Presidência comunica que, durante a tramitação da matéria, foram inseridos no Ato das Disposições Constitucionais Transitórias os arts. 121 e 122, pela Emenda Constitucional nº 126. \r\nDessa forma, a Presidência determina que seja renumerado, nos próprios autógrafos da matéria, como artigo 123, o novo dispositivo que está sendo inserido no ADCT. \r\nSerá convocada, oportunamente, Sessão Solene do Congresso Nacional destinada à promulgação da Emenda Constitucional. \r\n(Houve manifestação favorável dos Senadores Cleitinho e Dr. Hiran)"
     },
-    "numero": "2",
-    "numeroSessao": 1,
+    "numero": "43",
+    "numeroSessao": 62,
     "resultadoVotacao": "A",
     "sequencialSessao": 1,
-    "sequencialVotacao": 3995,
-    "sigla": "PDL",
+    "sequencialVotacao": 4026,
+    "sigla": "PEC",
     "siglaTipoSessao": "DOR",
-    "totalVotosAbstencao": 1,
-    "totalVotosNao": 2,
-    "totalVotosSim": 72,
-    "votacaoSecreta": "S",
+    "totalVotosAbstencao": null,
+    "totalVotosNao": null,
+    "totalVotosSim": null,
+    "votacaoSecreta": "N",
     "votos": [
      {
       "codigoParlamentar": 5672,
@@ -895,7 +714,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "AC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5982,
@@ -904,7 +723,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSDB",
       "siglaUFParlamentar": "SE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6358,
@@ -913,7 +732,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSB",
       "siglaUFParlamentar": "MA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5967,
@@ -922,7 +741,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "BA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6009,
@@ -931,16 +750,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "SP",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6350,
-      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Augusta Brito",
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "CE",
-      "siglaVotoParlamentar": "AP"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4639,
@@ -949,16 +768,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "PA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5936,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Licença saúde",
       "nomeParlamentar": "Carlos Portinho",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "RJ",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "LS"
      },
      {
       "codigoParlamentar": 5990,
@@ -967,7 +786,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PODE",
       "siglaUFParlamentar": "MG",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 470,
@@ -976,16 +795,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSB",
       "siglaUFParlamentar": "RR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5973,
-      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Cid Gomes",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PDT",
       "siglaUFParlamentar": "CE",
-      "siglaVotoParlamentar": "AP"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 739,
@@ -994,25 +813,25 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "PI",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6337,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Cleitinho",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "REPUBLICANOS",
       "siglaUFParlamentar": "MG",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 475,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
       "nomeParlamentar": "Confúcio Moura",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "RO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "P-NRV"
      },
      {
       "codigoParlamentar": 6335,
@@ -1021,7 +840,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "REPUBLICANOS",
       "siglaUFParlamentar": "DF",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5998,
@@ -1030,7 +849,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "PB",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 3830,
@@ -1039,16 +858,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "AP",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5793,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Dr. Hiran",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "RR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 6021,
@@ -1057,16 +876,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "RO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4994,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Eduardo Braga",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "AM",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 5976,
@@ -1075,7 +894,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "NOVO",
       "siglaUFParlamentar": "CE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 3777,
@@ -1084,16 +903,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "TO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4642,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Efraim Filho",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "PB",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 5718,
@@ -1102,7 +921,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "MA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 22,
@@ -1111,7 +930,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "SC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5953,
@@ -1120,7 +939,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "ES",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5917,
@@ -1129,7 +948,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "PE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6345,
@@ -1138,7 +957,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "AL",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 345,
@@ -1147,7 +966,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSB",
       "siglaUFParlamentar": "PR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5894,
@@ -1156,16 +975,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "RJ",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6008,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
       "nomeParlamentar": "Giordano",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "SP",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "P-NRV"
      },
      {
       "codigoParlamentar": 6341,
@@ -1174,16 +993,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "REPUBLICANOS",
       "siglaUFParlamentar": "RS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5008,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Humberto Costa",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "PE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 5385,
@@ -1192,7 +1011,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "TO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Não"
      },
      {
       "codigoParlamentar": 6010,
@@ -1201,7 +1020,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "SC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4770,
@@ -1210,25 +1029,25 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSDB",
       "siglaUFParlamentar": "DF",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 35,
-      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Jader Barbalho",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "PA",
-      "siglaVotoParlamentar": "AP"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6340,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Jaime Bagattoli",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "RO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 581,
@@ -1237,7 +1056,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "BA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4531,
@@ -1246,7 +1065,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "MT",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5895,
@@ -1255,7 +1074,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSB",
       "siglaUFParlamentar": "GO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6342,
@@ -1264,7 +1083,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "SC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6369,
@@ -1273,7 +1092,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "PI",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4811,
@@ -1282,25 +1101,25 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "SE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5979,
-      "descricaoVotoParlamentar": "Licença saúde",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Leila Barros",
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PDT",
       "siglaUFParlamentar": "DF",
-      "siglaVotoParlamentar": "LS"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5926,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
       "nomeParlamentar": "Lucas Barreto",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "AP",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "P-NRV"
      },
      {
       "codigoParlamentar": 1186,
@@ -1309,7 +1128,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "RS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 631,
@@ -1318,16 +1137,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "ES",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5376,
-      "descricaoVotoParlamentar": "Licença saúde",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Mara Gabrilli",
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "SP",
-      "siglaVotoParlamentar": "LS"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 742,
@@ -1336,7 +1155,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "PI",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 285,
@@ -1345,7 +1164,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "AC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5942,
@@ -1354,7 +1173,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PODE",
       "siglaUFParlamentar": "ES",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6304,
@@ -1363,7 +1182,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "MT",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6027,
@@ -1372,25 +1191,25 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "REPUBLICANOS",
       "siglaUFParlamentar": "RR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5985,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Missão da Casa no País/exterior",
       "nomeParlamentar": "Nelsinho Trad",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "MS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "MIS"
      },
      {
       "codigoParlamentar": 5525,
-      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Omar Aziz",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "AM",
-      "siglaVotoParlamentar": "AP"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5924,
@@ -1399,16 +1218,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PODE",
       "siglaUFParlamentar": "PR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5523,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Otto Alencar",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "BA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 825,
@@ -1417,7 +1236,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "RS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5502,
@@ -1426,7 +1245,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSDB",
       "siglaUFParlamentar": "AM",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5386,
@@ -1435,7 +1254,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "TO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5012,
@@ -1444,7 +1263,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "REDE",
       "siglaUFParlamentar": "AP",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 70,
@@ -1453,7 +1272,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "AL",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5905,
@@ -1462,7 +1281,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "AL",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5732,
@@ -1471,7 +1290,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "MG",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Presidente (art. 51 RISF)"
      },
      {
       "codigoParlamentar": 4694,
@@ -1480,7 +1299,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5352,
@@ -1489,7 +1308,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "SE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5322,
@@ -1498,7 +1317,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "RJ",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6331,
@@ -1507,7 +1326,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "PR",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5988,
@@ -1516,7 +1335,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "UNIÃO",
       "siglaUFParlamentar": "MS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5959,
@@ -1525,7 +1344,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PODE",
       "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 4560,
@@ -1534,16 +1353,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "AC",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 6338,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
       "nomeParlamentar": "Teresa Leitão",
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PT",
       "siglaUFParlamentar": "PE",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "P-NRV"
      },
      {
       "codigoParlamentar": 5736,
@@ -1552,7 +1371,7 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PP",
       "siglaUFParlamentar": "MS",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5899,
@@ -1561,7 +1380,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "GO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5748,
@@ -1570,7 +1389,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "MDB",
       "siglaUFParlamentar": "PB",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 1173,
@@ -1579,16 +1398,16 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "MT",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5411,
-      "descricaoVotoParlamentar": null,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
       "nomeParlamentar": "Weverton",
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PDT",
       "siglaUFParlamentar": "MA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "AP"
      },
      {
       "codigoParlamentar": 5070,
@@ -1597,7 +1416,7 @@
       "sexoParlamentar": "M",
       "siglaPartidoParlamentar": "PL",
       "siglaUFParlamentar": "GO",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 5783,
@@ -1606,48 +1425,225 @@
       "sexoParlamentar": "F",
       "siglaPartidoParlamentar": "PSD",
       "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      },
      {
       "codigoParlamentar": 3806,
       "descricaoVotoParlamentar": null,
       "nomeParlamentar": "Zequinha Marinho",
       "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
+      "siglaPartidoParlamentar": "PODE",
       "siglaUFParlamentar": "PA",
-      "siglaVotoParlamentar": "Votou"
+      "siglaVotoParlamentar": "Sim"
      }
     ]
-   }
-  ]
- },
- "senado-processo": {
-  "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=332&ano=2018",
-  "resposta": []
- },
- "normas-tipos": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma.json",
-  "resposta": {
-   "ListaTiposDocumento": {
-    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
-    "Metadados": {
-     "Versao": "14/12/2026 01:20:20",
-     "VersaoServico": "3",
-     "DataVersaoServico": "2017-02-01",
-     "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
+   },
+   {
+    "ano": 2022,
+    "casaSessao": "SF",
+    "codigoMateria": 155501,
+    "codigoSessao": 339863,
+    "codigoSessaoLegislativa": 868,
+    "codigoSessaoVotacao": 6706,
+    "dataApresentacao": "2022-12-16",
+    "dataSessao": "2023-06-06",
+    "descricaoVotacao": "Votação nominal da Proposta de Emenda à Constituição nº 43, de 2022, nos termos do Parecer (2º Turno).",
+    "ementa": "Acrescenta o art. 121 ao Ato das Disposições Constitucionais Transitórias, para assegurar prazo de vigência adicional aos instrumentos de permissão lotérica.",
+    "idProcesso": 8330459,
+    "identificacao": "PEC 43/2022",
+    "informeLegislativo": {
+     "casaColegiado": "SF",
+     "casaEnteAdm": "SF",
+     "codigoColegiado": 1998,
+     "data": "2023-06-06",
+     "id": 2142637,
+     "idEnteAdm": 13594,
+     "idEvento": 10527548,
+     "nomeColegiado": "Plenário do Senado Federal",
+     "nomeEnteAdm": "Secretaria de Atas e Diários",
+     "numeroAutuacao": 1,
+     "siglaColegiado": "PLEN",
+     "siglaEnteAdm": "SEADI",
+     "texto": "(Sessão Deliberativa Ordinária, realizada em 06/06/2023) \r\nEncaminhado à publicação e aprovado o RQS nº 552/2023, da autoria de Líderes, solicitando calendário especial para a matéria. \r\nDiscussão encerrada, em primeiro turno. \r\nAprovada em primeiro turno, com o seguinte resultado: Sim 65, Não 1, Presidente 1, Total 67. \r\nDiscussão encerrada, em segundo turno. \r\nAprovada em segundo turno, com o seguinte resultado: Sim 62, Presidente 1, Total 63. \r\nA Presidência comunica que, durante a tramitação da matéria, foram inseridos no Ato das Disposições Constitucionais Transitórias os arts. 121 e 122, pela Emenda Constitucional nº 126. \r\nDessa forma, a Presidência determina que seja renumerado, nos próprios autógrafos da matéria, como artigo 123, o novo dispositivo que está sendo inserido no ADCT. \r\nSerá convocada, oportunamente, Sessão Solene do Congresso Nacional destinada à promulgação da Emenda Constitucional. \r\n(Houve manifestação favorável dos Senadores Cleitinho e Dr. Hiran)"
     },
-    "TiposDocumento": {
-     "TipoDocumento": [
-      {
-       "Codigo": "18",
-       "Sigla": "ACD",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDoPresidenteDaCamaraDosDeputados",
-       "Descricao": "Ato do Presidente da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "36606984",
-       "Sigla": "ACG",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDaSecretariaGeralDaMesaDoSenadoFederalEDaSecretariaGeralDaMesaDaCamaraDosDeputados",
-       "Descricao": "Ato Conjunto da Secretaria-Geral da Mesa do Senado 
+    "numero": "43",
+    "numeroSessao": 62,
+    "resultadoVotacao": "A",
+    "sequencialSessao": 2,
+    "sequencialVotacao": 4027,
+    "sigla": "PEC",
+    "siglaTipoSessao": "DOR",
+    "totalVotosAbstencao": null,
+    "totalVotosNao": null,
+    "totalVotosSim": null,
+    "votacaoSecreta": "N",
+    "votos": [
+     {
+      "codigoParlamentar": 5672,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
+      "nomeParlamentar": "Alan Rick",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "AC",
+      "siglaVotoParlamentar": "P-NRV"
+     },
+     {
+      "codigoParlamentar": 5982,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Alessandro Vieira",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSDB",
+      "siglaUFParlamentar": "SE",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 6358,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Ana Paula Lobato",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PSB",
+      "siglaUFParlamentar": "MA",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 5967,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Angelo Coronel",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "BA",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 6009,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Astronauta Marcos Pontes",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "SP",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 6350,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Augusta Brito",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PT",
+      "siglaUFParlamentar": "CE",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 4639,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Beto Faro",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PT",
+      "siglaUFParlamentar": "PA",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 5936,
+      "descricaoVotoParlamentar": "Licença saúde",
+      "nomeParlamentar": "Carlos Portinho",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "RJ",
+      "siglaVotoParlamentar": "LS"
+     },
+     {
+      "codigoParlamentar": 5990,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Carlos Viana",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PODE",
+      "siglaUFParlamentar": "MG",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 470,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Chico Rodrigues",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSB",
+      "siglaUFParlamentar": "RR",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 5973,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Cid Gomes",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PDT",
+      "siglaUFParlamentar": "CE",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 739,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Ciro Nogueira",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PP",
+      "siglaUFParlamentar": "PI",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 6337,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "nomeParlamentar": "Cleitinho",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "REPUBLICANOS",
+      "siglaUFParlamentar": "MG",
+      "siglaVotoParlamentar": "AP"
+     },
+     {
+      "codigoParlamentar": 475,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Confúcio Moura",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "MDB",
+      "siglaUFParlamentar": "RO",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 6335,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Damares Alves",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "REPUBLICANOS",
+      "siglaUFParlamentar": "DF",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 5998,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Daniella Ribeiro",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "PB",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 3830,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Davi Alcolumbre",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "AP",
+      "siglaVotoParlamentar": "Sim"
+     },
+     {
+      "codigoParlamentar": 5793,
+      "descricaoVotoParlamentar": "Atividade parlamentar",
+      "nomeParlamentar": "Dr. Hiran",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PP",
+      "siglaUFParlamentar": "RR",
+      "siglaVotoParlamentar": "AP"
+     },
+     {
+      "codigoParlamentar": 6021,
+      "descricaoVotoParlamentar": "Presente – Não registrou voto",
+      "nomeParlamentar": "Dr. Samuel Araújo",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar
