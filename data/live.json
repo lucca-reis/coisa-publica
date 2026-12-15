@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T04:43-03:00",
+ "atualizado": "2026-12-15T01:57-03:00",
  "camara": [
   {
    "id": 83239,
@@ -15,7 +15,7 @@
    "id": 83241,
    "inicio": "2026-12-15T10:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Cancelada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Medalha Prefeitos pela Alfabetização das Crianças",
    "video": null,
@@ -23,27 +23,37 @@
   },
   {
    "id": 85471,
-   "inicio": "2026-12-14T11:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-14T11:17-03:00",
+   "fim": "2026-12-14T12:42-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília\r\n Homenagem aos 48 anos de fundação da Comunidade Canção Nova e aos 25 anos da Casa de Missão da Canção Nova em Brasília",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=jqENnZPcSmY",
    "aoVivo": false
   },
   {
    "id": 85719,
-   "inicio": "2026-12-14T09:00-03:00",
-   "fim": null,
-   "situacao": "Convocada",
+   "inicio": "2026-12-14T09:09-03:00",
+   "fim": "2026-12-14T10:56-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Homenagem aos 30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL\r\n Homenagem aos  30 anos do SIMPLES e aos 20 anos do SIMPLES NACIONAL",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=gHkF0A2luQA",
    "aoVivo": false
   },
   {
    "id": 85735,
-   "inicio": "2026-12-14T18:00-03:00",
+   "inicio": "2026-12-14T18:19-03:00",
+   "fim": "2026-12-14T20:23-03:00",
+   "situacao": "Encerrada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": "https://www.youtube.com/watch?v=gv-wvLpDsp0",
+   "aoVivo": false
+  },
+  {
+   "id": 85757,
+   "inicio": "2026-12-15T11:00-03:00",
    "fim": null,
    "situacao": "Convocada",
    "tipo": "Sessão Deliberativa",
@@ -53,26 +63,6 @@
   }
  ],
  "senado": [
-  {
-   "id": "593268",
-   "inicio": "2026-12-14T10:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO ESPECIAL ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "594194",
-   "inicio": "2026-12-14T14:00-03:00",
-   "fim": null,
-   "situacao": "Agendada",
-   "tipo": "SESSÃO NÃO DELIBERATIVA ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
   {
    "id": "603082",
    "inicio": "2026-12-15T10:00-03:00",
@@ -169,6 +159,16 @@
    "fim": null,
    "situacao": "Agendada",
    "tipo": "SESSÃO NÃO DELIBERATIVA ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  },
+  {
+   "id": "594199",
+   "inicio": "2026-12-22T14:00-03:00",
+   "fim": null,
+   "situacao": "Agendada",
+   "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
    "aoVivo": false
