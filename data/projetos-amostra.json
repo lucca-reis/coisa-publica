@@ -113,6 +113,149 @@
   "resposta": {
    "dados": [
     {
+     "id": "2615671-28",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:52:29",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2615671-26",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-26",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:50:02",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 244, de 2026.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2612008-27",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-27",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:49:14",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2612008-25",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2612008-25",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:48:55",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 157, de 2026.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2589379-29",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-29",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:48:15",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2602370-58",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2602370-58",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:48:04",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2589379-27",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2589379-27",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:47:55",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.029, de 2025.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2476576-50",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2476576-50",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:44:39",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2412504-80",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2412504-80",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:40:35",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2238560-63",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2238560-63",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:39:44",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2153731-65",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2153731-65",
+     "data": "2026-12-14",
+     "dataHoraRegistro": "2026-12-14T19:38:43",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
+     "aprovacao": 1
+    },
+    {
      "id": "2662728-10",
      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
      "data": "2026-12-11",
@@ -546,82 +689,58 @@
   }
  },
  "camara-votacao-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
   "resposta": {
    "dados": {
-    "efeitosRegistrados": [
-     {
-      "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
-      "tituloProposicao": "PL 6147/2026",
-      "descResultado": "Aprovado o requerimento nº 4636/2026, Do Sr. Augusto Coutinho e outros, que solicita urgência (art. 155) para o PL 6147/2026.",
-      "dataHoraResultado": "2026-12-11T10:00",
-      "descUltimaAberturaVotacao": null,
-      "dataHoraUltimaAberturaVotacao": null,
-      "descUltimaApresentacaoProposicao": null,
-      "dataHoraUltimaApresentacaoProposicao": null,
-      "uriProposicaoCitada": null,
-      "tituloProposicaoCitada": null
-     },
-     {
-      "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
-      "tituloProposicao": "PL 6147/2026",
-      "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4636/2026.",
-      "dataHoraResultado": "2026-12-11T10:00",
-      "descUltimaAberturaVotacao": null,
-      "dataHoraUltimaAberturaVotacao": null,
-      "descUltimaApresentacaoProposicao": null,
-      "dataHoraUltimaApresentacaoProposicao": null,
-      "uriProposicaoCitada": null,
-      "tituloProposicaoCitada": null
-     }
-    ],
+    "efeitosRegistrados": [],
     "proposicoesAfetadas": [
      {
-      "id": 2662557,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662557",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 6147,
+      "id": 2615671,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615671",
+      "siglaTipo": "PDL",
+      "codTipo": 554,
+      "numero": 244,
       "ano": 2026,
-      "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
-      "dataApresentacao": "2026-12-07T15:46"
+      "ementa": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações Classificadas, assinado no Rio de Janeiro, em 1º de abril de 2025.",
+      "dataApresentacao": "2026-04-13T21:31"
      }
     ],
-    "id": "2662728-10",
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
-    "data": "2026-12-11",
-    "dataHoraRegistro": "2026-12-11T14:03:56",
+    "id": "2615671-28",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
+    "data": "2026-12-14",
+    "dataHoraRegistro": "2026-12-14T19:52:29",
     "siglaOrgao": "PLEN",
     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
     "idOrgao": 180,
-    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-    "idEvento": 85725,
-    "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
+    "idEvento": 85735,
+    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
     "aprovacao": 1,
-    "descUltimaAberturaVotacao": null,
-    "dataHoraUltimaAberturaVotacao": null,
+    "descUltimaAberturaVotacao": "Votação da Redação Final.",
+    "dataHoraUltimaAberturaVotacao": "2026-12-14T19:51:41",
     "ultimaApresentacaoProposicao": {
      "dataHoraRegistro": null,
      "descricao": null,
      "uriProposicaoCitada": null
     },
-    "objetosPossiveis": [
-     {
-      "id": 2662728,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728",
-      "siglaTipo": "REQ",
-      "codTipo": 392,
-      "numero": 4636,
-      "ano": 2026,
-      "ementa": "Requer regime de urgência para apreciação do Projeto de Lei nº 6.147 de 2026, que “altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.”",
-      "dataApresentacao": "2026-12-08T11:17"
-     }
-    ]
+    "objetosPossiveis": []
    },
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28"
+    }
+   ]
+  }
+ },
+ "camara-votos-api": {
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28/votos",
+  "resposta": {
+   "dados": [],
+   "links": [
+    {
+     "rel": "self",
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28/votos"
     }
    ]
   }
@@ -1531,147 +1650,4 @@
        "Codigo": "36606984",
        "Sigla": "ACG",
        "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDaSecretariaGeralDaMesaDoSenadoFederalEDaSecretariaGeralDaMesaDaCamaraDosDeputados",
-       "Descricao": "Ato Conjunto da Secretaria-Geral da Mesa do Senado Federal e da Secretaria-Geral da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "34213542",
-       "Sigla": "ACL",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDoPresidenteDoSenadoFederalEDoPresidenteDaCamaraDosDeputados",
-       "Descricao": "Ato Conjunto do Presidente do Senado Federal e do Presidente da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "23",
-       "Sigla": "ACP",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoComplementar",
-       "Descricao": "Ato Complementar",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "277",
-       "Sigla": "ACR",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDoComandoSupremoDaRevolucao",
-       "Descricao": "Ato do Comando Supremo da Revolução",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "32032587",
-       "Sigla": "ACS",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDasMesasDaCamaraDosDeputadosEDoSenadoFederal",
-       "Descricao": "Ato Conjunto das Mesas da Câmara dos Deputados e do Senado Federal",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "267",
-       "Sigla": "ACV",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorio",
-       "Descricao": "Ato Convocatório",
-       "Instanciavel": "0",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "106",
-       "Sigla": "ACV-n",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorioNumerado",
-       "Descricao": "Ato Convocatório Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "267"
-      },
-      {
-       "Codigo": "430",
-       "Sigla": "ACV-sn",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorioNaoNumerado",
-       "Descricao": "Ato Convocatório não Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "267"
-      },
-      {
-       "Codigo": "388",
-       "Sigla": "ADC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorio",
-       "Descricao": "Ato Declaratório",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "627",
-       "Sigla": "ADC-n",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorioNumerado",
-       "Descricao": "Ato Declaratório Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "388"
-      },
-      {
-       "Codigo": "457",
-       "Sigla": "ADC-sn",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorioNaoNumerado",
-       "Descricao": "Ato Declaratório não Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "388"
-      },
-      {
-       "Codigo": "688",
-       "Sigla": "ADCT",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDasDisposicoesConstitucionaisTransitorias",
-       "Descricao": "Ato das Disposições Constitucionais Transitórias",
-       "Instanciavel": "1",
-       "CodigoPai": "734"
-      },
-      {
-       "Codigo": "164",
-       "Sigla": "ADCon",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDeclaratoriaDeConstitucionalidade",
-       "Descricao": "Acórdão da Ação Declaratória de Constitucionalidade",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "848",
-       "Sigla": "ADI",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDiretaDeInconstitucionalidade",
-       "Descricao": "Acórdão da Ação Direta de Inconstitucionalidade",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "17760941",
-       "Sigla": "ADO",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDiretaDeInconstitucionalidadePorOmissao",
-       "Descricao": "Acórdão da Ação Direta de Inconstitucionalidade por Omissão",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "479",
-       "Sigla": "ADPF",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaArguicaoDeDescumprimentoDePreceitoFundamental",
-       "Descricao": "Acórdão da Arguição de Descumprimento de Preceito Fundamental",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "201",
-       "Sigla": "ADT",
-       "IRI": "http://www.lexml.gov.br/sigen#AditamentoAoAtoConvocatorio",
-       "Descricao": "Aditamento ao Ato Convocatório",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "17708700",
-       "Sigla": "AIEMC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
-       "Descricao": "Ato Internacional com Força de Emenda Constitucional",
-       "Instanciavel": "1",
-       "CodigoPai": "734"
-      },
-      {
-       "Codigo": "17708700",
-       "Sigla": "AIEMC",
-       "IRI": "http:
+       "Descricao": "Ato Conjunto da Secretaria-Geral da Mesa do Senado 
