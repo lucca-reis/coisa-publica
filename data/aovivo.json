@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:44Z",
+ "atualizado": "2026-12-15T19:49Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,6 +10,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "14h10",
    "video": "https://www.youtube.com/watch?v=Zc13126-WPE"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "tipo": "Comissão de Desenvolvimento Econômico",
+   "descricao": "Audiência pública: Bioeconomia e saúde: inovação em açúcares de algas e oportunidades industriais para o Brasil",
+   "desde": "16h42",
+   "video": "https://www.youtube.com/watch?v=NVvRRsJNbqM"
   },
   {
    "casa": "camara",
