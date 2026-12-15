@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:59Z",
+ "atualizado": "2026-12-15T22:04Z",
  "itens": [
   {
    "casa": "camara",
@@ -129,16 +129,6 @@
    "tipo": "Representação Brasileira no Parlamento do Mercosul",
    "descricao": "Reunião audiência pública interativa",
    "desde": "14h30",
-   "video": null
-  },
-  {
-   "casa": "stf",
-   "plenario": true,
-   "sigla": "",
-   "nome": "STF",
-   "tipo": "Sessão virtual",
-   "descricao": "Fim da escala 6x1 (PEC 221/2019)",
-   "desde": "14h",
    "video": null
   }
  ]
