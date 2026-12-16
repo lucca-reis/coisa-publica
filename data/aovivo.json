@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:05Z",
+ "atualizado": "2026-12-16T16:15Z",
  "itens": [
   {
    "casa": "camara",
@@ -134,32 +134,12 @@
   {
    "casa": "senado",
    "plenario": false,
-   "sigla": "CE",
-   "nome": "Comissão de Educação e Cultura",
-   "tipo": "Comissão de Educação e Cultura",
-   "descricao": "Reunião deliberativa da Comissão de Educação",
-   "desde": "11h",
-   "video": "https://www.youtube.com/watch?v=08DWr9nxpQg"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
    "sigla": "CDH",
    "nome": "Comissão de Direitos Humanos e Legislação Participativa",
    "tipo": "Comissão de Direitos Humanos e Legislação Participativa",
    "descricao": "Comissão de Direitos Humanos analisa projetos de lei",
    "desde": "11h",
    "video": "https://www.youtube.com/watch?v=mxySj0cWgUc"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CCTVACIN",
-   "nome": "Subcomissão Permanente do Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional",
-   "tipo": "Subcomissão Permanente do Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional",
-   "descricao": "Subcomissão debate vacinas de interesse nacional",
-   "desde": "10h30",
-   "video": "https://www.youtube.com/watch?v=XGL-lkP6l-4"
   }
  ]
 }
