@@ -1,26 +1,6 @@
 {
- "atualizado": "2026-12-16T15:24Z",
+ "atualizado": "2026-12-16T15:34Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CFT",
-   "nome": "Comissão de Finanças e Tributação",
-   "tipo": "Comissão de Finanças e Tributação",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "11h11",
-   "video": "https://www.youtube.com/watch?v=28zX7qG-e-k"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CSAUDE",
-   "nome": "Comissão de Saúde",
-   "tipo": "Comissão de Saúde",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h06",
-   "video": "https://www.youtube.com/watch?v=zFllWQTQQp4"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -34,12 +14,72 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CSPCCO",
-   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
-   "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h58",
-   "video": "https://www.youtube.com/watch?v=wbd-LOiIL_4"
+   "sigla": "CMULHER",
+   "nome": "Comissão de Defesa dos Direitos da Mulher",
+   "tipo": "Comissão de Defesa dos Direitos da Mulher",
+   "descricao": "Homenagem: Sessão Solene - Entrega do Diploma Mulher-Cidadã Carlota Pereira de Queirós - Ediçao 2026",
+   "desde": "12h31",
+   "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão deliberativa ordinária",
+   "descricao": "",
+   "desde": "12h",
+   "video": null,
+   "pauta": [
+    {
+     "code": "PL 1874/2022",
+     "sigla": "PL",
+     "numero": 1874,
+     "ano": 2022,
+     "ementa": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade na gestão corporativa, a produção e o consumo sustentáveis, e dá outras providências.",
+     "sit": ""
+    },
+    {
+     "code": "PL 4675/2025",
+     "sigla": "PL",
+     "numero": 4675,
+     "ano": 2025,
+     "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a esses agentes e de criar a Superintendência Especial de Relevância",
+     "sit": ""
+    },
+    {
+     "code": "PL 2231/2022",
+     "sigla": "PL",
+     "numero": 2231,
+     "ano": 2022,
+     "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
+     "sit": ""
+    },
+    {
+     "code": "PL 6124/2026",
+     "sigla": "PL",
+     "numero": 6124,
+     "ano": 2026,
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira",
+     "sit": ""
+    },
+    {
+     "code": "PL 6601/2025",
+     "sigla": "PL",
+     "numero": 6601,
+     "ano": 2025,
+     "ementa": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
+     "sit": ""
+    },
+    {
+     "code": "PL 5621/2023",
+     "sigla": "PL",
+     "numero": 5621,
+     "ano": 2023,
+     "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
+     "sit": ""
+    }
+   ]
   },
   {
    "casa": "senado",
