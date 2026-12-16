@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T13:43Z",
+ "atualizado": "2026-12-16T13:48Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,6 +20,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h22",
    "video": "https://www.youtube.com/watch?v=YL9YjEobjaU"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDU",
+   "nome": "Comissão de Desenvolvimento Urbano",
+   "tipo": "Comissão de Desenvolvimento Urbano",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h43",
+   "video": "https://www.youtube.com/watch?v=GQCtvBtvKq8"
   },
   {
    "casa": "camara",
