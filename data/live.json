@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-16T09:17-03:00",
+ "atualizado": "2026-12-16T18:39-03:00",
  "camara": [
   {
    "id": 83239,
    "inicio": "2026-12-16T11:00-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Cancelada",
    "tipo": "Sessão Não Deliberativa Solene",
    "descricao": "Diploma Mulher-Cidadã Carlota Pereira de Queirós",
    "video": null,
@@ -33,13 +33,13 @@
   },
   {
    "id": 85774,
-   "inicio": "2026-12-16T12:00-03:00",
+   "inicio": "2026-12-16T12:36-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Em Andamento",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": null,
-   "aoVivo": false
+   "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
+   "aoVivo": true
   }
  ],
  "senado": [
@@ -47,7 +47,7 @@
    "id": "602554",
    "inicio": "2026-12-16T10:00-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO SOLENE ",
    "descricao": "",
    "video": null,
@@ -57,11 +57,11 @@
    "id": "612032",
    "inicio": "2026-12-16T12:00-03:00",
    "fim": null,
-   "situacao": "Suspensa",
+   "situacao": "Em andamento",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
-   "aoVivo": false
+   "aoVivo": true
   },
   {
    "id": "609730",
