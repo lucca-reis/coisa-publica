@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T01:13Z",
+ "atualizado": "2026-12-16T01:28Z",
  "itens": [
   {
    "casa": "camara",
@@ -96,6 +96,14 @@
      "sit": ""
     },
     {
+     "code": "PL 3543/2025",
+     "sigla": "PL",
+     "numero": 3543,
+     "ano": 2025,
+     "ementa": "Altera o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência, e a Lei nº 13.812, de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denom",
+     "sit": ""
+    },
+    {
      "code": "PL 3630/2025",
      "sigla": "PL",
      "numero": 3630,
@@ -104,19 +112,11 @@
      "sit": ""
     },
     {
-     "code": "PL 4133/2023",
-     "sigla": "PL",
-     "numero": 4133,
-     "ano": 2023,
-     "ementa": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira; altera as Leis nºs 15.122, de 11 de abril de 2025, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), 8.987, de 13 de fevereiro de 1995, e 11.079, de 30 de dezembro de 2004; e",
-     "sit": ""
-    },
-    {
-     "code": "PL 6047/2026",
-     "sigla": "PL",
-     "numero": 6047,
+     "code": "MSF 74/2026",
+     "sigla": "MSF",
+     "numero": 74,
      "ano": 2026,
-     "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
+     "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal, autorização para contratação de operação de crédito externo no valor de US$ 278.000.000,00 (duzentos e setenta e oito milhões de dólares dos Estados Unidos da América), entre a República Federati",
      "sit": ""
     }
    ]
