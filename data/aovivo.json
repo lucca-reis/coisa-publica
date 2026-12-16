@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T14:32Z",
+ "atualizado": "2026-12-16T14:37Z",
  "itens": [
   {
    "casa": "camara",
@@ -30,6 +30,16 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h06",
    "video": "https://www.youtube.com/watch?v=zFllWQTQQp4"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CCJC",
+   "nome": "Comissão de Constituição e Justiça e de Cidadania",
+   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "11h29",
+   "video": "https://www.youtube.com/watch?v=q4HVcK4Cvzo"
   },
   {
    "casa": "camara",
