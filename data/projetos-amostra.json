@@ -109,9 +109,113 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-12&dataFim=2026-12-17&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [
+    {
+     "id": "2661204-14",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T23:03:21",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": "REQ 4591/2026",
+     "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661204",
+     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2360367-88",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-88",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T23:02:24",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Prof. Reginaldo Veras (PV-DF).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2360367-85",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2360367-85",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T23:01:44",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.374, de 2023, adotada pelo relator da Comissão de Educação.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647400-37",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-37",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T22:34:26",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Duarte Jr. (AVANTE/MA).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647400-34",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647400-34",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T22:33:04",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 5.538, de 2026, adotado pelo relator da Comissão de Defesa dos Direitos das Pessoas com Deficiência.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2224115-98",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-98",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T22:08:50",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Luiz Gastão (PSD/CE).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2224115-96",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-96",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T22:07:49",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Mantido o texto.",
+     "aprovacao": null
+    },
+    {
+     "id": "2224115-93",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2224115-93",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T22:04:24",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.389, de 2019, adotada pelo relator da Comissão de Finanças e Tributação, ressalvado o destaque.",
+     "aprovacao": 1
+    },
     {
      "id": "2626137-55",
      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
@@ -527,375 +631,113 @@
      "uriProposicaoObjeto": null,
      "descricao": "Aprovada a Redação Final nos termos do art. 198, parágrafo 5º do Regimento Interno da Câmara dos Deputados.",
      "aprovacao": 1
-    },
-    {
-     "id": "2662728-10",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2662728-10",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T14:03:56",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": "REQ 4636/2026",
-     "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662728",
-     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
-     "aprovacao": 1
-    },
-    {
-     "id": "2661296-10",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661296-10",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T14:03:02",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": "REQ 4597/2026",
-     "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661296",
-     "descricao": "Aprovado o Requerimento de Urgência (Art. 155 do RICD).",
-     "aprovacao": 1
-    },
-    {
-     "id": "2631193-22",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-22",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T14:02:42",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Bruno Ganem (PODE/SP).",
-     "aprovacao": 1
-    },
-    {
-     "id": "2631193-20",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2631193-20",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T14:02:13",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovado o Projeto de Decreto Legislativo nº 1.367, de 2026, adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-465",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-465",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T13:46:35",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada a Redação Final.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-463",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-463",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T13:45:55",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Mantido o texto. Sim: 342; Não: 145; Abstenção: 3; Total: 490.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-459",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-459",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T13:14:26",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Mantido o texto. Sim: 360; Não: 104; Total: 464.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-457",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-457",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T13:04:09",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Suprimido o texto. Sim: 14; Não: 418; Abstenção: 1; Total: 433.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-454",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-454",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:55:30",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovada, em segundo turno, a Proposta de Emenda à Constituição nº 26, de 2026. Sim: 362; Não: 121; Abstenção: 2; Total: 485.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-437",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-437",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:22:27",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-436",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-436",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:20:38",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": null,
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Aprovado o requerimento nº 4663/2026, Do Sr. Paulo Pimenta que requer dispensa de interstício entre o primeiro e o segundo turnos de deliberação da Proposta de Emenda à Constituição nº 26, de 2026.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2664586-5",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2664586-5",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:20:37",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": "REQ 4663/2026",
-     "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664586",
-     "descricao": "Aprovado o Requerimento nº 4.663/2026, dos Senhores Líderes, que solicita a quebra de interstício de 5 sessões previsto no § 6º do art. 202 do RICD, para apreciação do segundo turno da PEC 26, de 2026.",
-     "aprovacao": 1
-    },
-    {
-     "id": "2119881-433",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-433",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:18:48",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Suprimido o texto. Sim: 10; Não: 446; Total: 456.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-431",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-431",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T12:09:45",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Mantido o texto. Sim: 421; Não: 38; Total: 459.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-428",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-428",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T11:58:39",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Mantido o texto. Sim: 367; Não: 120; Total: 487.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-425",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-425",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T11:31:05",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Suprimido o texto. Sim: 212; Não: 174; Abstenção: 1; Total: 387.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-422",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-422",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T11:20:29",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Mantido o texto. Sim: 358; Não: 122; Total: 480.",
-     "aprovacao": null
-    },
-    {
-     "id": "2119881-419",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2119881-419",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T10:52:11",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": null,
-     "uriProposicaoObjeto": null,
-     "descricao": "Rejeitado o Requerimento. Sim: 107; Não: 285; Total: 392.",
-     "aprovacao": 0
-    },
-    {
-     "id": "2660033-11",
-     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660033-11",
-     "data": "2026-12-11",
-     "dataHoraRegistro": "2026-12-11T10:40:18",
-     "siglaOrgao": "PLEN",
-     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
-     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85725",
-     "proposicaoObjeto": "REQ 4538/2026",
-     "uriProposicaoObjeto": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660033",
-     "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
-     "aprovacao": 1
     }
    ],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-12&dataFim=2026-12-17&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-12&dataFim=2026-12-17&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-11&dataFim=2026-12-16&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-12&dataFim=2026-12-17&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     }
    ]
   }
  },
  "camara-votacao-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14",
   "resposta": {
    "dados": {
-    "efeitosRegistrados": [],
-    "proposicoesAfetadas": [
+    "efeitosRegistrados": [
      {
-      "id": 2626137,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2626137",
-      "siglaTipo": "PL",
-      "codTipo": 139,
-      "numero": 2493,
-      "ano": 2026,
-      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
-      "dataApresentacao": "2026-05-20T09:16"
+      "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581",
+      "tituloProposicao": "PL 6569/2025",
+      "descResultado": "Aprovado o requerimento nº 4591/2026, Da Sra. Duda Salabert, que solicita urgência (art. 155) para o PL 6569/2025.",
+      "dataHoraResultado": "2026-12-15T11:00",
+      "descUltimaAberturaVotacao": null,
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaApresentacaoProposicao": null,
+      "dataHoraUltimaApresentacaoProposicao": null,
+      "uriProposicaoCitada": null,
+      "tituloProposicaoCitada": null
+     },
+     {
+      "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581",
+      "tituloProposicao": "PL 6569/2025",
+      "descResultado": "Alteração do Regime de Tramitação desta proposição em virtude da Aprovação do REQ 4591/2026.",
+      "dataHoraResultado": "2026-12-15T11:00",
+      "descUltimaAberturaVotacao": null,
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaApresentacaoProposicao": null,
+      "dataHoraUltimaApresentacaoProposicao": null,
+      "uriProposicaoCitada": null,
+      "tituloProposicaoCitada": null
+     },
+     {
+      "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581",
+      "tituloProposicao": "PL 6569/2025",
+      "descResultado": "Realizar o encaminhamento do PL-6569/2025 à CCJC (tramitação simultânea), em razão da aprovação de requerimento de urgência.",
+      "dataHoraResultado": "2026-12-15T11:00",
+      "descUltimaAberturaVotacao": null,
+      "dataHoraUltimaAberturaVotacao": null,
+      "descUltimaApresentacaoProposicao": null,
+      "dataHoraUltimaApresentacaoProposicao": null,
+      "uriProposicaoCitada": null,
+      "tituloProposicaoCitada": null
      }
     ],
-    "id": "2626137-55",
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
+    "proposicoesAfetadas": [
+     {
+      "id": 2598581,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598581",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 6569,
+      "ano": 2025,
+      "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
+      "dataApresentacao": "2025-12-18T15:31"
+     }
+    ],
+    "id": "2661204-14",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14",
     "data": "2026-12-15",
-    "dataHoraRegistro": "2026-12-15T21:45:36",
+    "dataHoraRegistro": "2026-12-15T23:03:21",
     "siglaOrgao": "PLEN",
     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
     "idOrgao": 180,
     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
     "idEvento": 85757,
-    "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
+    "descricao": "Aprovado, por unanimidade, o Requerimento de Urgência (Art. 155 do RICD).",
     "aprovacao": 1,
-    "descUltimaAberturaVotacao": "Votação da Redação Final.",
-    "dataHoraUltimaAberturaVotacao": "2026-12-15T21:45:30",
+    "descUltimaAberturaVotacao": null,
+    "dataHoraUltimaAberturaVotacao": null,
     "ultimaApresentacaoProposicao": {
-     "dataHoraRegistro": "2026-12-15T21:40:30",
-     "descricao": "Parecer proferido em Plenário pela Relatora Dep. Laura Carneiro (PSD/RJ) pela:\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026.\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.493, de 2026; e, no mérito, pela aprovação na forma do Substitutivo adotado.",
-     "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665909"
+     "dataHoraRegistro": null,
+     "descricao": null,
+     "uriProposicaoCitada": null
     },
     "objetosPossiveis": [
      {
-      "id": 2665910,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665910",
-      "siglaTipo": "SBT",
-      "codTipo": 255,
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
-      "dataApresentacao": "2026-12-15T21:40"
-     },
-     {
-      "id": 2665909,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665909",
-      "siglaTipo": "PPP",
-      "codTipo": 192,
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Parecer proferido em Plenário pela Relatora Dep. Laura Carneiro (PSD/RJ) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026. • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.493, de 2026; e, no mérito, pela aprovação na forma do Substitutivo adotado.",
-      "dataApresentacao": "2026-12-15T11:00"
-     },
-     {
-      "id": 2664110,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664110",
-      "siglaTipo": "PRLP",
-      "codTipo": 891,
-      "numero": 2,
-      "ano": 0,
-      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
-      "dataApresentacao": "2026-12-09T21:20"
-     },
-     {
-      "id": 2662582,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662582",
-      "siglaTipo": "PRLP",
-      "codTipo": 891,
-      "numero": 1,
-      "ano": 0,
-      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
-      "dataApresentacao": "2026-12-07T16:57"
-     },
-     {
-      "id": 2660013,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660013",
+      "id": 2661204,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661204",
       "siglaTipo": "REQ",
       "codTipo": 392,
-      "numero": 4537,
+      "numero": 4591,
       "ano": 2026,
-      "ementa": "Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei 2493/2026, que tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica”.",
-      "dataApresentacao": "2026-11-25T17:05"
+      "ementa": "Requer regime de urgência para o Projeto de Lei nº 6.569, de 2025, que institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”.",
+      "dataApresentacao": "2026-12-02T13:28"
      }
     ]
    },
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55"
-    }
-   ]
-  }
- },
- "camara-votos-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55/votos",
-  "resposta": {
-   "dados": [],
-   "links": [
-    {
-     "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55/votos"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661204-14"
     }
    ]
   }
@@ -986,16 +828,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2665219",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665219",
-   "idDeputadoAutor": "220645",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220645",
+   "idProposicao": "2665928",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665928",
+   "idDeputadoAutor": "220533",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/220533",
    "codTipoAutor": "10000",
    "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Erika Hilton",
-   "siglaPartidoAutor": "PSOL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36839",
-   "siglaUFAutor": "SP",
+   "nomeAutor": "Prof. Reginaldo Veras",
+   "siglaPartidoAutor": "PV",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/36851",
+   "siglaUFAutor": "DF",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1557,4 +1399,246 @@
       "siglaVotoParlamentar": "Votou"
      },
      {
-      "codigoParl
+      "codigoParlamentar": 5523,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Otto Alencar",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "BA",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 825,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Paulo Paim",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PT",
+      "siglaUFParlamentar": "RS",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5502,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Plínio Valério",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSDB",
+      "siglaUFParlamentar": "AM",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5386,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Professora Dorinha Seabra",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "TO",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5012,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Randolfe Rodrigues",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "REDE",
+      "siglaUFParlamentar": "AP",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 70,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Renan Calheiros",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "MDB",
+      "siglaUFParlamentar": "AL",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5905,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Rodrigo Cunha",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "AL",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5732,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Rodrigo Pacheco",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "MG",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 4694,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Rogerio Marinho",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "RN",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5352,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Rogério Carvalho",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PT",
+      "siglaUFParlamentar": "SE",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5322,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Romário",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "RJ",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 6331,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Sergio Moro",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "PR",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5988,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Soraya Thronicke",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "UNIÃO",
+      "siglaUFParlamentar": "MS",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5959,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Styvenson Valentim",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PODE",
+      "siglaUFParlamentar": "RN",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 4560,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Sérgio Petecão",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "AC",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 6338,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Teresa Leitão",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PT",
+      "siglaUFParlamentar": "PE",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5736,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Tereza Cristina",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PP",
+      "siglaUFParlamentar": "MS",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5899,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Vanderlan Cardoso",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "GO",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5748,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Veneziano Vital do Rêgo",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "MDB",
+      "siglaUFParlamentar": "PB",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 1173,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Wellington Fagundes",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "MT",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5411,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Weverton",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PDT",
+      "siglaUFParlamentar": "MA",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5070,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Wilder Morais",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "GO",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 5783,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Zenaide Maia",
+      "sexoParlamentar": "F",
+      "siglaPartidoParlamentar": "PSD",
+      "siglaUFParlamentar": "RN",
+      "siglaVotoParlamentar": "Votou"
+     },
+     {
+      "codigoParlamentar": 3806,
+      "descricaoVotoParlamentar": null,
+      "nomeParlamentar": "Zequinha Marinho",
+      "sexoParlamentar": "M",
+      "siglaPartidoParlamentar": "PL",
+      "siglaUFParlamentar": "PA",
+      "siglaVotoParlamentar": "Votou"
+     }
+    ]
+   }
+  ]
+ },
+ "senado-processo": {
+  "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=332&ano=2018",
+  "resposta": []
+ },
+ "normas-tipos": {
+  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma.json",
+  "resposta": {
+   "ListaTiposDocumento": {
+    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
+    "Metadados": {
+     "Versao": "16/12/2026 08:19:26",
+     "VersaoServico": "3",
+     "DataVersaoServico": "2017-02-01",
+     "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
+    },
+    "TiposDocumento": {
+     "TipoDocumento": [
+      {
+       "Codigo": "18",
+       "Sigla": "ACD",
+       "IRI": "http://www.lexml.gov.br/sigen#AtoDoPresidenteDaCamaraDosDeputados",
+       "Descricao": "Ato do Presidente da Câmara dos Deputados",
+       "Instanciavel": "1",
+       "CodigoPai": "412"
