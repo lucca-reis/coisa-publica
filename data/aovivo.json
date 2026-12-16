@@ -1,15 +1,85 @@
 {
- "atualizado": "2026-12-16T12:56Z",
+ "atualizado": "2026-12-16T13:18Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CMADS",
+   "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+   "tipo": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h05",
+   "video": "https://www.youtube.com/watch?v=BXAI0epJZDM"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CSAUDE",
+   "nome": "Comissão de Saúde",
+   "tipo": "Comissão de Saúde",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h06",
+   "video": "https://www.youtube.com/watch?v=zFllWQTQQp4"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CFT",
+   "nome": "Comissão de Finanças e Tributação",
+   "tipo": "Comissão de Finanças e Tributação",
+   "descricao": "Audiência pública: Regulamentação da Reforma Tributária, com o Secretário da Receita Federal",
+   "desde": "9h47",
+   "video": "https://www.youtube.com/watch?v=d9x_jd5CIfk"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CVT",
+   "nome": "Comissão de Viação e Transportes",
+   "tipo": "Comissão de Viação e Transportes",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h07",
+   "video": "https://www.youtube.com/watch?v=GkcHmyXjyvw"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "tipo": "Comissão de Desenvolvimento Econômico",
+   "descricao": "Mesa redonda: Discussão de pauta e assuntos internos da CDE",
+   "desde": "9h",
+   "video": null
+  },
   {
    "casa": "senado",
    "plenario": false,
    "sigla": "CRE",
    "nome": "Comissão de Relações Exteriores e Defesa Nacional",
    "tipo": "Comissão de Relações Exteriores e Defesa Nacional",
-   "descricao": "Reunião outros eventos",
-   "desde": "8h30",
-   "video": null
+   "descricao": "Comissão de Relações Exteriores discute desafios da indústria",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=qGkf_5Q7Y7w"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CCT",
+   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
+   "descricao": "Comissão de Ciência e Tecnologia avalia projetos",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=cSK34KA5fq8"
+  },
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CESPNE",
+   "nome": "Subcomissão Permanente do Plano Nacional de Educação",
+   "tipo": "Subcomissão Permanente do Plano Nacional de Educação",
+   "descricao": "Subcomissão da CE delibera plano de trabalho para acompanhar o PNE",
+   "desde": "9h30",
+   "video": "https://www.youtube.com/watch?v=gtY0e4QIDaM"
   }
  ]
 }
