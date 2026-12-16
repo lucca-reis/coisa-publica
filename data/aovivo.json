@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:14Z",
+ "atualizado": "2026-12-16T15:24Z",
  "itens": [
   {
    "casa": "camara",
@@ -34,32 +34,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CESPO",
-   "nome": "Comissão do Esporte",
-   "tipo": "Comissão do Esporte",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "12h02",
-   "video": "https://www.youtube.com/watch?v=2yvONjvMBy8"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CSPCCO",
    "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
    "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h58",
    "video": "https://www.youtube.com/watch?v=wbd-LOiIL_4"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão solene",
-   "descricao": "",
-   "desde": "10h",
-   "video": null
   },
   {
    "casa": "senado",
