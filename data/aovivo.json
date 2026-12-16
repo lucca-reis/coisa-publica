@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:34Z",
+ "atualizado": "2026-12-16T15:39Z",
  "itens": [
   {
    "casa": "camara",
@@ -20,6 +20,66 @@
    "descricao": "Homenagem: Sessão Solene - Entrega do Diploma Mulher-Cidadã Carlota Pereira de Queirós - Ediçao 2026",
    "desde": "12h31",
    "video": null
+  },
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "12h36",
+   "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
+   "pauta": [
+    {
+     "code": "PL 3053/2015",
+     "sigla": "PL",
+     "numero": 3053,
+     "ano": 2015,
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"institui o Código de Trânsito Brasileiro\", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS.",
+     "sit": ""
+    },
+    {
+     "code": "MSC 878/2026",
+     "sigla": "MSC",
+     "numero": 878,
+     "ano": 2026,
+     "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
+     "sit": ""
+    },
+    {
+     "code": "PL 6063/2026",
+     "sigla": "PL",
+     "numero": 6063,
+     "ano": 2026,
+     "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
+     "sit": ""
+    },
+    {
+     "code": "PDL 1293/2026",
+     "sigla": "PDL",
+     "numero": 1293,
+     "ano": 2026,
+     "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
+     "sit": ""
+    },
+    {
+     "code": "PL 2338/2023",
+     "sigla": "PL",
+     "numero": 2338,
+     "ano": 2023,
+     "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana.",
+     "sit": ""
+    },
+    {
+     "code": "PL 6461/2019",
+     "sigla": "PL",
+     "numero": 6461,
+     "ano": 2019,
+     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+     "sit": ""
+    }
+   ]
   },
   {
    "casa": "senado",
