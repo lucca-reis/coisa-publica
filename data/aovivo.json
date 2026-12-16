@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T01:54Z",
+ "atualizado": "2026-12-16T02:09Z",
  "itens": [
   {
    "casa": "camara",
@@ -36,14 +36,6 @@
      "sit": ""
     },
     {
-     "code": "PL 6569/2025",
-     "sigla": "PL",
-     "numero": 6569,
-     "ano": 2025,
-     "ementa": "Institui o Programa Nacional de Incentivo à Leitura na Primeira Infância – “Ler desde o Berço”",
-     "sit": ""
-    },
-    {
      "code": "PL 6063/2026",
      "sigla": "PL",
      "numero": 6063,
@@ -58,65 +50,13 @@
      "ano": 2026,
      "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
      "sit": ""
-    }
-   ]
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão deliberativa ordinária",
-   "descricao": "",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=QL1ttLRVlrY",
-   "pauta": [
+    },
     {
-     "code": "PL 1361/2025",
+     "code": "PL 6461/2019",
      "sigla": "PL",
-     "numero": 1361,
-     "ano": 2025,
-     "ementa": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da reciclagem e ampliar o limite de dedução do imposto sobre a renda devido por pessoas jurídicas.",
-     "sit": ""
-    },
-    {
-     "code": "PL 3402/2026",
-     "sigla": "PL",
-     "numero": 3402,
-     "ano": 2026,
-     "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
-     "sit": ""
-    },
-    {
-     "code": "PLS 49/2015",
-     "sigla": "PLS",
-     "numero": 49,
-     "ano": 2015,
-     "ementa": "Institui a Política Nacional do Livro e regulação de preços.",
-     "sit": ""
-    },
-    {
-     "code": "PL 3543/2025",
-     "sigla": "PL",
-     "numero": 3543,
-     "ano": 2025,
-     "ementa": "Altera o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência, e a Lei nº 13.812, de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denom",
-     "sit": ""
-    },
-    {
-     "code": "PL 3630/2025",
-     "sigla": "PL",
-     "numero": 3630,
-     "ano": 2025,
-     "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial.",
-     "sit": ""
-    },
-    {
-     "code": "MSF 74/2026",
-     "sigla": "MSF",
-     "numero": 74,
-     "ano": 2026,
-     "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal, autorização para contratação de operação de crédito externo no valor de US$ 278.000.000,00 (duzentos e setenta e oito milhões de dólares dos Estados Unidos da América), entre a República Federati",
+     "numero": 6461,
+     "ano": 2019,
+     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
      "sit": ""
     }
    ]
