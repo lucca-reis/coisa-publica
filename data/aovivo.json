@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-16T15:39Z",
+ "atualizado": "2026-12-16T15:50Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CCJC",
-   "nome": "Comissão de Constituição e Justiça e de Cidadania",
-   "tipo": "Comissão de Constituição e Justiça e de Cidadania",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "11h29",
-   "video": "https://www.youtube.com/watch?v=q4HVcK4Cvzo"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -19,7 +9,7 @@
    "tipo": "Comissão de Defesa dos Direitos da Mulher",
    "descricao": "Homenagem: Sessão Solene - Entrega do Diploma Mulher-Cidadã Carlota Pereira de Queirós - Ediçao 2026",
    "desde": "12h31",
-   "video": null
+   "video": "https://www.youtube.com/watch?v=KgCNIYqK7OY"
   },
   {
    "casa": "camara",
