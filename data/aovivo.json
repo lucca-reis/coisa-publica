@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:53Z",
+ "atualizado": "2026-12-16T19:08Z",
  "itens": [
   {
    "casa": "camara",
@@ -120,16 +120,6 @@
      "sit": ""
     }
    ]
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CCT",
-   "nome": "Comissão de Ciência, Tecnologia, Inovação e Informática",
-   "tipo": "Comissão de Ciência, Tecnologia, Inovação e Informática",
-   "descricao": "Comissão discute Programa Nacional de Drones",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=hrGUfV5SGgQ"
   }
  ]
 }
