@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:22Z",
+ "atualizado": "2026-12-16T00:47Z",
  "itens": [
   {
    "casa": "camara",
@@ -80,6 +80,14 @@
      "sit": ""
     },
     {
+     "code": "PL 3402/2026",
+     "sigla": "PL",
+     "numero": 3402,
+     "ano": 2026,
+     "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES).",
+     "sit": ""
+    },
+    {
      "code": "PLS 49/2015",
      "sigla": "PLS",
      "numero": 49,
@@ -109,14 +117,6 @@
      "numero": 6047,
      "ano": 2026,
      "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará.",
-     "sit": ""
-    },
-    {
-     "code": "PL 2720/2023",
-     "sigla": "PL",
-     "numero": 2720,
-     "ano": 2023,
-     "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como",
      "sit": ""
     }
    ]
