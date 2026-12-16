@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:59Z",
+ "atualizado": "2026-12-16T17:04Z",
  "itens": [
   {
    "casa": "camara",
@@ -70,6 +70,16 @@
      "sit": ""
     }
    ]
+  },
+  {
+   "casa": "stf",
+   "plenario": true,
+   "sigla": "",
+   "nome": "STF",
+   "tipo": "Sessão plenária",
+   "descricao": "Marco Civil da Internet, esterilização voluntária e agrotóxicos no Ceará",
+   "desde": "14h",
+   "video": "https://www.youtube.com/watch?v=fHHr9_dx9RU"
   }
  ]
 }
