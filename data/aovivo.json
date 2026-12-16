@@ -1,4 +1,15 @@
 {
- "atualizado": "2026-12-16T12:08Z",
- "itens": []
+ "atualizado": "2026-12-16T12:30Z",
+ "itens": [
+  {
+   "casa": "senado",
+   "plenario": false,
+   "sigla": "CRE",
+   "nome": "Comissão de Relações Exteriores e Defesa Nacional",
+   "tipo": "Comissão de Relações Exteriores e Defesa Nacional",
+   "descricao": "Reunião outros eventos",
+   "desde": "8h30",
+   "video": null
+  }
+ ]
 }
