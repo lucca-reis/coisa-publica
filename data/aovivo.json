@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T19:13Z",
+ "atualizado": "2026-12-16T19:23Z",
  "itens": [
   {
    "casa": "camara",
@@ -17,14 +17,6 @@
      "numero": 1293,
      "ano": 2026,
      "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
-     "sit": ""
-    },
-    {
-     "code": "PL 5808/2026",
-     "sigla": "PL",
-     "numero": 5808,
-     "ano": 2026,
-     "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União e dá outras providências.",
      "sit": ""
     },
     {
@@ -58,6 +50,14 @@
      "ano": 2017,
      "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
      "sit": ""
+    },
+    {
+     "code": "PL 3492/2019",
+     "sigla": "PL",
+     "numero": 3492,
+     "ano": 2019,
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para inclu",
+     "sit": ""
     }
    ]
   },
@@ -69,7 +69,7 @@
    "tipo": "Sessão deliberativa ordinária",
    "descricao": "",
    "desde": "12h",
-   "video": null,
+   "video": "https://www.youtube.com/watch?v=1GxBUpaSOF8",
    "pauta": [
     {
      "code": "PL 1874/2022",
