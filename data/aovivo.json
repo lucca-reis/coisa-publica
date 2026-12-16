@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-16T18:37Z",
+ "atualizado": "2026-12-16T18:53Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CLP",
-   "nome": "Comissão de Legislação Participativa",
-   "tipo": "Comissão de Legislação Participativa",
-   "descricao": "Audiência pública: Regulamentação/enquadramento da Lei “Somos Todas Professoras” nos municípios do Estado do Rio de Janeiro",
-   "desde": "14h10",
-   "video": "https://www.youtube.com/watch?v=iuk32n4XtBw"
-  },
   {
    "casa": "camara",
    "plenario": true,
