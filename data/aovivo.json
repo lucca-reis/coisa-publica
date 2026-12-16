@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T14:05Z",
+ "atualizado": "2026-12-16T14:10Z",
  "itens": [
   {
    "casa": "camara",
@@ -40,6 +40,16 @@
    "descricao": "Audiência pública: Regulamentação da Reforma Tributária, com o Secretário da Receita Federal",
    "desde": "9h47",
    "video": "https://www.youtube.com/watch?v=d9x_jd5CIfk"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CDC",
+   "nome": "Comissão de Defesa do Consumidor",
+   "tipo": "Comissão de Defesa do Consumidor",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "11h",
+   "video": "https://www.youtube.com/watch?v=8G4x6XbpeJ0"
   },
   {
    "casa": "camara",
