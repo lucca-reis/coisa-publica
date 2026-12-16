@@ -1,6 +1,16 @@
 {
- "atualizado": "2026-12-16T14:10Z",
+ "atualizado": "2026-12-16T14:21Z",
  "itens": [
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CFT",
+   "nome": "Comissão de Finanças e Tributação",
+   "tipo": "Comissão de Finanças e Tributação",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "11h11",
+   "video": "https://www.youtube.com/watch?v=28zX7qG-e-k"
+  },
   {
    "casa": "camara",
    "plenario": false,
@@ -14,32 +24,12 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CDU",
-   "nome": "Comissão de Desenvolvimento Urbano",
-   "tipo": "Comissão de Desenvolvimento Urbano",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h43",
-   "video": "https://www.youtube.com/watch?v=GQCtvBtvKq8"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CSAUDE",
    "nome": "Comissão de Saúde",
    "tipo": "Comissão de Saúde",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h06",
    "video": "https://www.youtube.com/watch?v=zFllWQTQQp4"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CFT",
-   "nome": "Comissão de Finanças e Tributação",
-   "tipo": "Comissão de Finanças e Tributação",
-   "descricao": "Audiência pública: Regulamentação da Reforma Tributária, com o Secretário da Receita Federal",
-   "desde": "9h47",
-   "video": "https://www.youtube.com/watch?v=d9x_jd5CIfk"
   },
   {
    "casa": "camara",
