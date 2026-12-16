@@ -113,6 +113,279 @@
   "resposta": {
    "dados": [
     {
+     "id": "2626137-55",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:45:36",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2626137-52",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-52",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:45:05",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei nº 2.493, de 2026, adotado pela relatora da Comissão de Constituição e Justiça e de Cidadania.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2577143-70",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2577143-70",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:39:24",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2577143-67",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2577143-67",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:38:46",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 5.430, de 2025, adotada pela relatora da Comissão de Saúde.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2617268-38",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2617268-38",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:29:43",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Requerimento. Sim: 252; Não: 167; Abstenção: 2; Total: 421.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647154-47",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-47",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:08:46",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647154-45",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-45",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:08:24",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitada a Emenda n. 22.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2647154-42",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-42",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:06:12",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitada a Emenda n. 20.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2647154-39",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-39",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:04:16",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitada a Emenda n. 18.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2647154-36",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-36",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T21:01:00",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Mantido o texto.",
+     "aprovacao": null
+    },
+    {
+     "id": "2647154-33",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-33",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:52:07",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitada a Emenda n. 19.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2647154-30",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-30",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:42:24",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Medida Provisória nº 1.393 de 2026, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 365; Não: 105; Abstenção: 1; Total: 471.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647154-26",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-26",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:30:05",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado, em apreciação preliminar, o Parecer da Comissão Mista, na parte em que manifesta opinião favorável quanto ao atendimento dos pressupostos constitucionais de relevância e urgência e de sua adequação financeira e orçamentária, nos termos do artigo 8º da Resolução nº 01, de 2002-CN.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2647154-23",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-23",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:29:13",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitado o Requerimento.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2647154-20",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-20",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:28:06",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitado o Requerimento.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2660024-38",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-38",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:20:34",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Arnaldo Jardim (CIDADANIA/SP).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2660024-36",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-36",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:19:58",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitada a Emenda de Plenário n. 8. Sim: 115; Não: 161; Total: 276.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2660024-29",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-29",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:12:57",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Rejeitadas as Emendas de Plenário ao Substitutivo. Sim: 102; Não: 326; Total: 428.",
+     "aprovacao": 0
+    },
+    {
+     "id": "2660024-26",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2660024-26",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T20:04:01",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovado o Substitutivo ao Projeto de Lei Complementar nº 321, de 2026, adotado pelo relator da Comissão de Finanças e Tributação. Sim: 361; Não: 105; Total: 466.",
+     "aprovacao": 1
+    },
+    {
+     "id": "2515664-49",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2515664-49",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T18:50:25",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Alberto Fraga (PL/DF).",
+     "aprovacao": 1
+    },
+    {
+     "id": "2515664-46",
+     "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2515664-46",
+     "data": "2026-12-15",
+     "dataHoraRegistro": "2026-12-15T18:49:30",
+     "siglaOrgao": "PLEN",
+     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
+     "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+     "proposicaoObjeto": null,
+     "uriProposicaoObjeto": null,
+     "descricao": "Aprovada a Subemenda Substitutiva ao Projeto de Lei nº 2.500, de 2025, adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania.",
+     "aprovacao": 1
+    },
+    {
      "id": "2615671-28",
      "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
      "data": "2026-12-14",
@@ -520,46 +793,109 @@
   }
  },
  "camara-votacao-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
   "resposta": {
    "dados": {
     "efeitosRegistrados": [],
     "proposicoesAfetadas": [
      {
-      "id": 2615671,
-      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2615671",
-      "siglaTipo": "PDL",
-      "codTipo": 554,
-      "numero": 244,
+      "id": 2626137,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2626137",
+      "siglaTipo": "PL",
+      "codTipo": 139,
+      "numero": 2493,
       "ano": 2026,
-      "ementa": "Aprova o texto do Acordo entre a República Federativa do Brasil e a República Islâmica da Mauritânia sobre Troca e Proteção Mútua de Informações Classificadas, assinado no Rio de Janeiro, em 1º de abril de 2025.",
-      "dataApresentacao": "2026-04-13T21:31"
+      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+      "dataApresentacao": "2026-05-20T09:16"
      }
     ],
-    "id": "2615671-28",
-    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28",
-    "data": "2026-12-14",
-    "dataHoraRegistro": "2026-12-14T19:52:29",
+    "id": "2626137-55",
+    "uri": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55",
+    "data": "2026-12-15",
+    "dataHoraRegistro": "2026-12-15T21:45:36",
     "siglaOrgao": "PLEN",
     "uriOrgao": "https://dadosabertos.camara.leg.br/api/v2/orgaos/180",
     "idOrgao": 180,
-    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85735",
-    "idEvento": 85735,
-    "descricao": "Aprovada a Redação Final assinada pelo relator, Dep. Rubens Pereira Júnior (PT/MA).",
+    "uriEvento": "https://dadosabertos.camara.leg.br/api/v2/eventos/85757",
+    "idEvento": 85757,
+    "descricao": "Aprovada a Redação Final assinada pela relatora, Dep. Laura Carneiro (PSD-RJ).",
     "aprovacao": 1,
     "descUltimaAberturaVotacao": "Votação da Redação Final.",
-    "dataHoraUltimaAberturaVotacao": "2026-12-14T19:51:41",
+    "dataHoraUltimaAberturaVotacao": "2026-12-15T21:45:30",
     "ultimaApresentacaoProposicao": {
-     "dataHoraRegistro": null,
-     "descricao": null,
-     "uriProposicaoCitada": null
+     "dataHoraRegistro": "2026-12-15T21:40:30",
+     "descricao": "Parecer proferido em Plenário pela Relatora Dep. Laura Carneiro (PSD/RJ) pela:\r\n• Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026.\r\n• Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026.\r\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.493, de 2026; e, no mérito, pela aprovação na forma do Substitutivo adotado.",
+     "uriProposicaoCitada": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665909"
     },
-    "objetosPossiveis": []
+    "objetosPossiveis": [
+     {
+      "id": 2665910,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665910",
+      "siglaTipo": "SBT",
+      "codTipo": 255,
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+      "dataApresentacao": "2026-12-15T21:40"
+     },
+     {
+      "id": 2665909,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2665909",
+      "siglaTipo": "PPP",
+      "codTipo": 192,
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Parecer proferido em Plenário pela Relatora Dep. Laura Carneiro (PSD/RJ) pela: • Comissão de Segurança Pública e Combate ao Crime Organizado, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026. • Comissão de Defesa dos Direitos da Mulher, que conclui pela aprovação do Projeto de Lei nº 2.493, de 2026. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 2.493, de 2026; e, no mérito, pela aprovação na forma do Substitutivo adotado.",
+      "dataApresentacao": "2026-12-15T11:00"
+     },
+     {
+      "id": 2664110,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2664110",
+      "siglaTipo": "PRLP",
+      "codTipo": 891,
+      "numero": 2,
+      "ano": 0,
+      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+      "dataApresentacao": "2026-12-09T21:20"
+     },
+     {
+      "id": 2662582,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662582",
+      "siglaTipo": "PRLP",
+      "codTipo": 891,
+      "numero": 1,
+      "ano": 0,
+      "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
+      "dataApresentacao": "2026-12-07T16:57"
+     },
+     {
+      "id": 2660013,
+      "uri": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660013",
+      "siglaTipo": "REQ",
+      "codTipo": 392,
+      "numero": 4537,
+      "ano": 2026,
+      "ementa": "Requer a urgência, nos termos do art. 155 do Regimento Interno da Câmara dos Deputados, para apreciação do Projeto de Lei 2493/2026, que tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica”.",
+      "dataApresentacao": "2026-11-25T17:05"
+     }
+    ]
    },
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2615671-28"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55"
+    }
+   ]
+  }
+ },
+ "camara-votos-api": {
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55/votos",
+  "resposta": {
+   "dados": [],
+   "links": [
+    {
+     "rel": "self",
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2626137-55/votos"
     }
    ]
   }
@@ -1221,467 +1557,4 @@
       "siglaVotoParlamentar": "Votou"
      },
      {
-      "codigoParlamentar": 5523,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Otto Alencar",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PSD",
-      "siglaUFParlamentar": "BA",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 825,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Paulo Paim",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PT",
-      "siglaUFParlamentar": "RS",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5502,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Plínio Valério",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PSDB",
-      "siglaUFParlamentar": "AM",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5386,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Professora Dorinha Seabra",
-      "sexoParlamentar": "F",
-      "siglaPartidoParlamentar": "UNIÃO",
-      "siglaUFParlamentar": "TO",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5012,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Randolfe Rodrigues",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "REDE",
-      "siglaUFParlamentar": "AP",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 70,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Renan Calheiros",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "MDB",
-      "siglaUFParlamentar": "AL",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5905,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Rodrigo Cunha",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "UNIÃO",
-      "siglaUFParlamentar": "AL",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5732,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Rodrigo Pacheco",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PSD",
-      "siglaUFParlamentar": "MG",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 4694,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Rogerio Marinho",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
-      "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5352,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Rogério Carvalho",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PT",
-      "siglaUFParlamentar": "SE",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5322,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Romário",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
-      "siglaUFParlamentar": "RJ",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 6331,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Sergio Moro",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "UNIÃO",
-      "siglaUFParlamentar": "PR",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5988,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Soraya Thronicke",
-      "sexoParlamentar": "F",
-      "siglaPartidoParlamentar": "UNIÃO",
-      "siglaUFParlamentar": "MS",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5959,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Styvenson Valentim",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PODE",
-      "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 4560,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Sérgio Petecão",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PSD",
-      "siglaUFParlamentar": "AC",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 6338,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Teresa Leitão",
-      "sexoParlamentar": "F",
-      "siglaPartidoParlamentar": "PT",
-      "siglaUFParlamentar": "PE",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5736,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Tereza Cristina",
-      "sexoParlamentar": "F",
-      "siglaPartidoParlamentar": "PP",
-      "siglaUFParlamentar": "MS",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5899,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Vanderlan Cardoso",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PSD",
-      "siglaUFParlamentar": "GO",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5748,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Veneziano Vital do Rêgo",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "MDB",
-      "siglaUFParlamentar": "PB",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 1173,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Wellington Fagundes",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
-      "siglaUFParlamentar": "MT",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5411,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Weverton",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PDT",
-      "siglaUFParlamentar": "MA",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5070,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Wilder Morais",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
-      "siglaUFParlamentar": "GO",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 5783,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Zenaide Maia",
-      "sexoParlamentar": "F",
-      "siglaPartidoParlamentar": "PSD",
-      "siglaUFParlamentar": "RN",
-      "siglaVotoParlamentar": "Votou"
-     },
-     {
-      "codigoParlamentar": 3806,
-      "descricaoVotoParlamentar": null,
-      "nomeParlamentar": "Zequinha Marinho",
-      "sexoParlamentar": "M",
-      "siglaPartidoParlamentar": "PL",
-      "siglaUFParlamentar": "PA",
-      "siglaVotoParlamentar": "Votou"
-     }
-    ]
-   }
-  ]
- },
- "senado-processo": {
-  "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=332&ano=2018",
-  "resposta": []
- },
- "normas-tipos": {
-  "url": "https://legis.senado.leg.br/dadosabertos/legislacao/tiposNorma.json",
-  "resposta": {
-   "ListaTiposDocumento": {
-    "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
-    "Metadados": {
-     "Versao": "15/12/2026 06:21:49",
-     "VersaoServico": "3",
-     "DataVersaoServico": "2017-02-01",
-     "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
-    },
-    "TiposDocumento": {
-     "TipoDocumento": [
-      {
-       "Codigo": "18",
-       "Sigla": "ACD",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDoPresidenteDaCamaraDosDeputados",
-       "Descricao": "Ato do Presidente da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "36606984",
-       "Sigla": "ACG",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDaSecretariaGeralDaMesaDoSenadoFederalEDaSecretariaGeralDaMesaDaCamaraDosDeputados",
-       "Descricao": "Ato Conjunto da Secretaria-Geral da Mesa do Senado Federal e da Secretaria-Geral da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "34213542",
-       "Sigla": "ACL",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDoPresidenteDoSenadoFederalEDoPresidenteDaCamaraDosDeputados",
-       "Descricao": "Ato Conjunto do Presidente do Senado Federal e do Presidente da Câmara dos Deputados",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "23",
-       "Sigla": "ACP",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoComplementar",
-       "Descricao": "Ato Complementar",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "277",
-       "Sigla": "ACR",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDoComandoSupremoDaRevolucao",
-       "Descricao": "Ato do Comando Supremo da Revolução",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "32032587",
-       "Sigla": "ACS",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConjuntoDasMesasDaCamaraDosDeputadosEDoSenadoFederal",
-       "Descricao": "Ato Conjunto das Mesas da Câmara dos Deputados e do Senado Federal",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "267",
-       "Sigla": "ACV",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorio",
-       "Descricao": "Ato Convocatório",
-       "Instanciavel": "0",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "106",
-       "Sigla": "ACV-n",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorioNumerado",
-       "Descricao": "Ato Convocatório Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "267"
-      },
-      {
-       "Codigo": "430",
-       "Sigla": "ACV-sn",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoConvocatorioNaoNumerado",
-       "Descricao": "Ato Convocatório não Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "267"
-      },
-      {
-       "Codigo": "388",
-       "Sigla": "ADC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorio",
-       "Descricao": "Ato Declaratório",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "627",
-       "Sigla": "ADC-n",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorioNumerado",
-       "Descricao": "Ato Declaratório Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "388"
-      },
-      {
-       "Codigo": "457",
-       "Sigla": "ADC-sn",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDeclaratorioNaoNumerado",
-       "Descricao": "Ato Declaratório não Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "388"
-      },
-      {
-       "Codigo": "688",
-       "Sigla": "ADCT",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDasDisposicoesConstitucionaisTransitorias",
-       "Descricao": "Ato das Disposições Constitucionais Transitórias",
-       "Instanciavel": "1",
-       "CodigoPai": "734"
-      },
-      {
-       "Codigo": "164",
-       "Sigla": "ADCon",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDeclaratoriaDeConstitucionalidade",
-       "Descricao": "Acórdão da Ação Declaratória de Constitucionalidade",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "848",
-       "Sigla": "ADI",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDiretaDeInconstitucionalidade",
-       "Descricao": "Acórdão da Ação Direta de Inconstitucionalidade",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "17760941",
-       "Sigla": "ADO",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaAcaoDiretaDeInconstitucionalidadePorOmissao",
-       "Descricao": "Acórdão da Ação Direta de Inconstitucionalidade por Omissão",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "479",
-       "Sigla": "ADPF",
-       "IRI": "http://www.lexml.gov.br/sigen#AcordaoDaArguicaoDeDescumprimentoDePreceitoFundamental",
-       "Descricao": "Acórdão da Arguição de Descumprimento de Preceito Fundamental",
-       "Instanciavel": "1",
-       "CodigoPai": "434"
-      },
-      {
-       "Codigo": "201",
-       "Sigla": "ADT",
-       "IRI": "http://www.lexml.gov.br/sigen#AditamentoAoAtoConvocatorio",
-       "Descricao": "Aditamento ao Ato Convocatório",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "17708700",
-       "Sigla": "AIEMC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
-       "Descricao": "Ato Internacional com Força de Emenda Constitucional",
-       "Instanciavel": "1",
-       "CodigoPai": "734"
-      },
-      {
-       "Codigo": "17708700",
-       "Sigla": "AIEMC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
-       "Descricao": "Ato Internacional com Força de Emenda Constitucional",
-       "Instanciavel": "1",
-       "CodigoPai": "17708694"
-      },
-      {
-       "Codigo": "17708699",
-       "Sigla": "AILEI",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeLei",
-       "Descricao": "Ato Internacional com Força de Lei",
-       "Instanciavel": "1",
-       "CodigoPai": "17708694"
-      },
-      {
-       "Codigo": "17708699",
-       "Sigla": "AILEI",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeLei",
-       "Descricao": "Ato Internacional com Força de Lei",
-       "Instanciavel": "1",
-       "CodigoPai": "677"
-      },
-      {
-       "Codigo": "871",
-       "Sigla": "AIT",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoInstitucional",
-       "Descricao": "Ato Institucional",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "144",
-       "Sigla": "ALV",
-       "IRI": "http://www.lexml.gov.br/sigen#Alvara",
-       "Descricao": "Alvará",
-       "Instanciavel": "1",
-       "CodigoPai": "8"
-      },
-      {
-       "Codigo": "844",
-       "Sigla": "AMA",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDaMesaDaAssembleiaNacionalConstituinte",
-       "Descricao": "Ato da Mesa da Assembléia Nacional Constituinte",
-       "Instanciavel": "1",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "257",
-       "Sigla": "AMC",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDaMesaDoCongressoNacional",
-       "Descricao": "Ato da Mesa Diretora do Congresso Nacional",
-       "Instanciavel": "0",
-       "CodigoPai": "412"
-      },
-      {
-       "Codigo": "833",
-       "Sigla": "AMC-n",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDaMesaDoCongressoNacionalNumerado",
-       "Descricao": "Ato da Mesa Diretora do Congresso Nacional Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "257"
-      },
-      {
-       "Codigo": "806",
-       "Sigla": "AMC-sn",
-       "IRI": "http://www.lexml.gov.br/sigen#AtoDaMesaDoCongressoNacionalNaoNumerado",
-       "Descricao": "Ato da Mesa Diretora do Congresso Nacional não Numerado",
-       "Instanciavel": "1",
-       "CodigoPai": "257"
-      },
-      {
-       "Codigo": "253",
-       "Sigla": "AMS",
-       "IRI": "http://www.lexml.gov.br/sigen#At
+      "codigoParl
