@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:01Z",
+ "atualizado": "2026-12-16T18:17Z",
  "itens": [
   {
    "casa": "camara",
@@ -150,16 +150,6 @@
    "descricao": "Comissão discute Programa Nacional de Drones",
    "desde": "14h",
    "video": "https://www.youtube.com/watch?v=hrGUfV5SGgQ"
-  },
-  {
-   "casa": "senado",
-   "plenario": false,
-   "sigla": "CI",
-   "nome": "Comissão de Serviços de Infraestrutura",
-   "tipo": "Comissão de Serviços de Infraestrutura",
-   "descricao": "Reunião deliberativa",
-   "desde": "13h30",
-   "video": "https://www.youtube.com/watch?v=nX3AXNXLLu4"
   }
  ]
 }
