@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T17:25Z",
+ "atualizado": "2026-12-16T17:31Z",
  "itens": [
   {
    "casa": "camara",
@@ -23,6 +23,16 @@
   },
   {
    "casa": "camara",
+   "plenario": false,
+   "sigla": "CIDOSO",
+   "nome": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "tipo": "Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "13h32",
+   "video": "https://www.youtube.com/watch?v=pCA2BDuToJU"
+  },
+  {
+   "casa": "camara",
    "plenario": true,
    "sigla": "Plenário",
    "nome": "Plenário da Câmara",
@@ -32,35 +42,11 @@
    "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
    "pauta": [
     {
-     "code": "MSC 878/2026",
-     "sigla": "MSC",
-     "numero": 878,
-     "ano": 2026,
-     "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
-     "sit": ""
-    },
-    {
-     "code": "PL 6063/2026",
-     "sigla": "PL",
-     "numero": 6063,
-     "ano": 2026,
-     "ementa": "Altera o art. 40 da Lei nº 9.096, de 19 de setembro de 1995, para determinar a consignação da previsão orçamentária do Fundo Partidário no Anexo do Poder Executivo.",
-     "sit": ""
-    },
-    {
      "code": "PDL 1293/2026",
      "sigla": "PDL",
      "numero": 1293,
      "ano": 2026,
      "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
-     "sit": ""
-    },
-    {
-     "code": "PL 6461/2019",
-     "sigla": "PL",
-     "numero": 6461,
-     "ano": 2019,
-     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
      "sit": ""
     },
     {
@@ -77,6 +63,30 @@
      "numero": 8132,
      "ano": 2014,
      "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabele",
+     "sit": ""
+    },
+    {
+     "code": "PL 294/2015",
+     "sigla": "PL",
+     "numero": 294,
+     "ano": 2015,
+     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual.",
+     "sit": ""
+    },
+    {
+     "code": "PL 7687/2017",
+     "sigla": "PL",
+     "numero": 7687,
+     "ano": 2017,
+     "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública.",
+     "sit": ""
+    },
+    {
+     "code": "PL 3492/2019",
+     "sigla": "PL",
+     "numero": 3492,
+     "ano": 2019,
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para inclu",
      "sit": ""
     }
    ]
