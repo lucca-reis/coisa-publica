@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:09Z",
+ "atualizado": "2026-12-16T15:14Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "11h11",
    "video": "https://www.youtube.com/watch?v=28zX7qG-e-k"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CME",
-   "nome": "Comissão de Minas e Energia",
-   "tipo": "Comissão de Minas e Energia",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h22",
-   "video": "https://www.youtube.com/watch?v=YL9YjEobjaU"
   },
   {
    "casa": "camara",
