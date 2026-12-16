@@ -1,16 +1,6 @@
 {
- "atualizado": "2026-12-16T13:59Z",
+ "atualizado": "2026-12-16T14:04Z",
  "itens": [
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CMADS",
-   "nome": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-   "tipo": "Comissão de Meio Ambiente e Desenvolvimento Sustentável",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h05",
-   "video": "https://www.youtube.com/watch?v=BXAI0epJZDM"
-  },
   {
    "casa": "camara",
    "plenario": false,
@@ -54,22 +44,22 @@
   {
    "casa": "camara",
    "plenario": false,
-   "sigla": "CDE",
-   "nome": "Comissão de Desenvolvimento Econômico",
-   "tipo": "Comissão de Desenvolvimento Econômico",
-   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
-   "desde": "10h54",
-   "video": "https://www.youtube.com/watch?v=iw5a4LjUa0o"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
    "tipo": "Comissão de Viação e Transportes",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h07",
    "video": "https://www.youtube.com/watch?v=GkcHmyXjyvw"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
+   "sigla": "CSPCCO",
+   "nome": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Comissão de Segurança Pública e Combate ao Crime Organizado",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h58",
+   "video": "https://www.youtube.com/watch?v=wbd-LOiIL_4"
   },
   {
    "casa": "senado",
