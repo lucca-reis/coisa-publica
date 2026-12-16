@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T13:48Z",
+ "atualizado": "2026-12-16T13:59Z",
  "itens": [
   {
    "casa": "camara",
@@ -54,22 +54,22 @@
   {
    "casa": "camara",
    "plenario": false,
+   "sigla": "CDE",
+   "nome": "Comissão de Desenvolvimento Econômico",
+   "tipo": "Comissão de Desenvolvimento Econômico",
+   "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
+   "desde": "10h54",
+   "video": "https://www.youtube.com/watch?v=iw5a4LjUa0o"
+  },
+  {
+   "casa": "camara",
+   "plenario": false,
    "sigla": "CVT",
    "nome": "Comissão de Viação e Transportes",
    "tipo": "Comissão de Viação e Transportes",
    "descricao": "Reunião deliberativa: Discussão e votação de propostas legislativas",
    "desde": "10h07",
    "video": "https://www.youtube.com/watch?v=GkcHmyXjyvw"
-  },
-  {
-   "casa": "camara",
-   "plenario": false,
-   "sigla": "CDE",
-   "nome": "Comissão de Desenvolvimento Econômico",
-   "tipo": "Comissão de Desenvolvimento Econômico",
-   "descricao": "Mesa redonda: Discussão de pauta e assuntos internos da CDE",
-   "desde": "9h",
-   "video": null
   },
   {
    "casa": "senado",
