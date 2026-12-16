@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T16:48Z",
+ "atualizado": "2026-12-16T16:59Z",
  "itens": [
   {
    "casa": "camara",
@@ -21,14 +21,6 @@
    "desde": "12h36",
    "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
    "pauta": [
-    {
-     "code": "PL 3053/2015",
-     "sigla": "PL",
-     "numero": 3053,
-     "ano": 2015,
-     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"institui o Código de Trânsito Brasileiro\", para incluir na multa reparatória às vítimas de crimes de trânsito parcela indenizatória às despesas realizadas pelo Sistema Único de Saúde - SUS.",
-     "sit": ""
-    },
     {
      "code": "MSC 878/2026",
      "sigla": "MSC",
@@ -62,11 +54,19 @@
      "sit": ""
     },
     {
-     "code": "PL 6339/2026",
+     "code": "PL 6461/2019",
      "sigla": "PL",
-     "numero": 6339,
-     "ano": 2026,
-     "ementa": "Altera a Lei n. 15.349, de 17 de fevereiro de 2026, que dispõe sobre a modernização da Carreira Legislativa da Câmara dos Deputados.",
+     "numero": 6461,
+     "ano": 2019,
+     "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+     "sit": ""
+    },
+    {
+     "code": "PL 8085/2014",
+     "sigla": "PL",
+     "numero": 8085,
+     "ano": 2014,
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
      "sit": ""
     }
    ]
