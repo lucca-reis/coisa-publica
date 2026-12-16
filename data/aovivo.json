@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T13:38Z",
+ "atualizado": "2026-12-16T13:43Z",
  "itens": [
   {
    "casa": "camara",
@@ -60,6 +60,16 @@
    "descricao": "Mesa redonda: Discussão de pauta e assuntos internos da CDE",
    "desde": "9h",
    "video": null
+  },
+  {
+   "casa": "senado",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário do Senado",
+   "tipo": "Sessão solene",
+   "descricao": "",
+   "desde": "10h",
+   "video": "https://www.youtube.com/watch?v=xSaoh66VyIU"
   },
   {
    "casa": "senado",
