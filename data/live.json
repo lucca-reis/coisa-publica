@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T23:16-03:00",
+ "atualizado": "2026-12-17T06:38-03:00",
  "camara": [
   {
    "id": 83239,
@@ -12,56 +12,36 @@
    "aoVivo": false
   },
   {
-   "id": 83241,
-   "inicio": "2026-12-15T10:00-03:00",
-   "fim": null,
-   "situacao": "Cancelada",
-   "tipo": "Sessão Não Deliberativa Solene",
-   "descricao": "Medalha Prefeitos pela Alfabetização das Crianças",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": 85757,
-   "inicio": "2026-12-15T11:49-03:00",
-   "fim": "2026-12-15T23:03-03:00",
+   "id": 85774,
+   "inicio": "2026-12-16T12:36-03:00",
+   "fim": "2026-12-17T01:44-03:00",
    "situacao": "Encerrada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=xhluQcrAoTQ",
+   "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
    "aoVivo": false
   },
   {
-   "id": 85774,
-   "inicio": "2026-12-16T12:36-03:00",
+   "id": 85794,
+   "inicio": "2026-12-17T10:00-03:00",
    "fim": null,
-   "situacao": "Em Andamento",
+   "situacao": "Convocada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
-   "video": "https://www.youtube.com/watch?v=Q2qdvjmFGvs",
-   "aoVivo": true
+   "video": null,
+   "aoVivo": false
   }
  ],
  "senado": [
   {
-   "id": "602554",
-   "inicio": "2026-12-16T10:00-03:00",
+   "id": "614465",
+   "inicio": "2026-12-17T09:00-03:00",
    "fim": null,
-   "situacao": "Encerrada",
-   "tipo": "SESSÃO SOLENE ",
-   "descricao": "",
-   "video": null,
-   "aoVivo": false
-  },
-  {
-   "id": "612032",
-   "inicio": "2026-12-16T12:00-03:00",
-   "fim": null,
-   "situacao": "Em andamento",
+   "situacao": "Suspensa",
    "tipo": "SESSÃO DELIBERATIVA ORDINÁRIA ",
    "descricao": "",
    "video": null,
-   "aoVivo": true
+   "aoVivo": false
   },
   {
    "id": "609730",
