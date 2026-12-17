@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:36Z",
+ "atualizado": "2026-12-17T00:51Z",
  "itens": [
   {
    "casa": "camara",
@@ -72,6 +72,14 @@
    "video": null,
    "pauta": [
     {
+     "code": "PLP 321/2026",
+     "sigla": "PLP",
+     "numero": 321,
+     "ano": 2026,
+     "ementa": "Altera a Lei Complementar n° 214, de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de res",
+     "sit": ""
+    },
+    {
      "code": "PL 1874/2022",
      "sigla": "PL",
      "numero": 1874,
@@ -109,14 +117,6 @@
      "numero": 6124,
      "ano": 2026,
      "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira",
-     "sit": ""
-    },
-    {
-     "code": "PL 6601/2025",
-     "sigla": "PL",
-     "numero": 6601,
-     "ano": 2025,
-     "ementa": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
      "sit": ""
     }
    ]
