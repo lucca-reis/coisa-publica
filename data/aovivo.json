@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T01:32Z",
+ "atualizado": "2026-12-17T01:37Z",
  "itens": [
   {
    "casa": "camara",
@@ -28,22 +28,6 @@
      "sit": ""
     },
     {
-     "code": "PAR 1/2026",
-     "sigla": "PAR",
-     "numero": 1,
-     "ano": 2026,
-     "ementa": "Da COMISSÃO MISTA DA MEDIDA PROVISÓRIA N° 1393, DE 2026, sobre Medida Provisória n° 1393, de 2026, que Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medi",
-     "sit": ""
-    },
-    {
-     "code": "PL 6124/2026",
-     "sigla": "PL",
-     "numero": 6124,
-     "ano": 2026,
-     "ementa": "Altera a Lei nº 9.503, de 1997, que institui o Código de Trânsito Brasileiro, para permitir a circulação de tratores e máquinas agrícolas, sob condições específicas.",
-     "sit": ""
-    },
-    {
      "code": "PL 8085/2014",
      "sigla": "PL",
      "numero": 8085,
@@ -57,6 +41,22 @@
      "numero": 8132,
      "ano": 2014,
      "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabele",
+     "sit": ""
+    },
+    {
+     "code": "PL 3492/2019",
+     "sigla": "PL",
+     "numero": 3492,
+     "ano": 2019,
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para inclu",
+     "sit": ""
+    },
+    {
+     "code": "PLP 108/2021",
+     "sigla": "PLP",
+     "numero": 108,
+     "ano": 2021,
+     "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados",
      "sit": ""
     }
    ]
