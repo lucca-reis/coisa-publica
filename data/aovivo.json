@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:51Z",
+ "atualizado": "2026-12-17T01:01Z",
  "itens": [
   {
    "casa": "camara",
@@ -104,19 +104,19 @@
      "sit": ""
     },
     {
+     "code": "PL 5478/2025",
+     "sigla": "PL",
+     "numero": 5478,
+     "ano": 2025,
+     "ementa": "Institui a Política Nacional de Diagnóstico e Vigilância Laboratorial (PNDVL) e estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS); e altera as Leis nºs 15.233, de 7 de outubro de 2025, e 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos).",
+     "sit": ""
+    },
+    {
      "code": "PL 2231/2022",
      "sigla": "PL",
      "numero": 2231,
      "ano": 2022,
      "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento.",
-     "sit": ""
-    },
-    {
-     "code": "PL 6124/2026",
-     "sigla": "PL",
-     "numero": 6124,
-     "ano": 2026,
-     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira",
      "sit": ""
     }
    ]
