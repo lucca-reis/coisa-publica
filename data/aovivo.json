@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:30Z",
+ "atualizado": "2026-12-17T00:36Z",
  "itens": [
   {
    "casa": "camara",
@@ -69,7 +69,7 @@
    "tipo": "Sessão deliberativa ordinária",
    "descricao": "",
    "desde": "12h",
-   "video": "https://www.youtube.com/watch?v=1GxBUpaSOF8",
+   "video": null,
    "pauta": [
     {
      "code": "PL 1874/2022",
