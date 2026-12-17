@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:10Z",
+ "atualizado": "2026-12-17T00:30Z",
  "itens": [
   {
    "casa": "camara",
@@ -80,6 +80,14 @@
      "sit": ""
     },
     {
+     "code": "MPV 1393/2026",
+     "sigla": "MPV",
+     "numero": 1393,
+     "ano": 2026,
+     "ementa": "Institui a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas e Microempreendedores Individuais Inadimplentes – Desenrola Brasil 3.0; prevê a adoção de medidas de promoção do crédito responsável; e dá outras providências (proveniente da Medida Provisória nº 1.393, de 2026).",
+     "sit": ""
+    },
+    {
      "code": "PL 4675/2025",
      "sigla": "PL",
      "numero": 4675,
@@ -109,14 +117,6 @@
      "numero": 6601,
      "ano": 2025,
      "ementa": "Dispõe sobre normas de proteção das atividades desenvolvidas por trabalhadores em unidades de fornecimento de refeições coletivas; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.",
-     "sit": ""
-    },
-    {
-     "code": "PL 5621/2023",
-     "sigla": "PL",
-     "numero": 5621,
-     "ano": 2023,
-     "ementa": "Acrescenta o § 3º ao art. 8º da Lei nº 14.620, de 13 de julho de 2023, para estabelecer prioridade, no acesso ao Programa Minha Casa, Minha Vida, às famílias que tenham criança ou adolescente com câncer.",
      "sit": ""
     }
    ]
