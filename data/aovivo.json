@@ -1,4 +1,65 @@
 {
- "atualizado": "2026-12-17T17:28Z",
- "itens": []
+ "atualizado": "2026-12-17T17:33Z",
+ "itens": [
+  {
+   "casa": "camara",
+   "plenario": true,
+   "sigla": "Plenário",
+   "nome": "Plenário da Câmara",
+   "tipo": "Sessão deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "desde": "11h11",
+   "video": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
+   "pauta": [
+    {
+     "code": "PDL 1293/2026",
+     "sigla": "PDL",
+     "numero": 1293,
+     "ano": 2026,
+     "ementa": "Susta os efeitos da Portaria nº 214, de 12 de novembro de 2026, do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – Ibama.",
+     "sit": ""
+    },
+    {
+     "code": "PL 3024/2026",
+     "sigla": "PL",
+     "numero": 3024,
+     "ano": 2026,
+     "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências.",
+     "sit": ""
+    },
+    {
+     "code": "MSC 878/2026",
+     "sigla": "MSC",
+     "numero": 878,
+     "ano": 2026,
+     "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026.",
+     "sit": ""
+    },
+    {
+     "code": "PL 8132/2014",
+     "sigla": "PL",
+     "numero": 8132,
+     "ano": 2014,
+     "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabele",
+     "sit": ""
+    },
+    {
+     "code": "PL 3492/2019",
+     "sigla": "PL",
+     "numero": 3492,
+     "ano": 2019,
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para inclu",
+     "sit": ""
+    },
+    {
+     "code": "PLP 108/2021",
+     "sigla": "PLP",
+     "numero": 108,
+     "ano": 2021,
+     "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados",
+     "sit": ""
+    }
+   ]
+  }
+ ]
 }
