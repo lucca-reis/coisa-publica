@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T13:28-03:00",
+ "atualizado": "2026-12-17T18:08-03:00",
  "camara": [
   {
    "id": 83239,
@@ -24,12 +24,22 @@
   {
    "id": 85794,
    "inicio": "2026-12-17T11:11-03:00",
-   "fim": null,
-   "situacao": "Em Andamento",
+   "fim": "2026-12-17T14:20-03:00",
+   "situacao": "Encerrada",
    "tipo": "Sessão Deliberativa",
    "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
    "video": "https://www.youtube.com/watch?v=nOhSnW_WjnU",
-   "aoVivo": true
+   "aoVivo": false
+  },
+  {
+   "id": 85798,
+   "inicio": "2026-12-17T16:00-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "Sessão Deliberativa",
+   "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+   "video": null,
+   "aoVivo": false
   }
  ],
  "senado": [
@@ -47,17 +57,17 @@
    "id": "609730",
    "inicio": "2026-12-17T12:00-03:00",
    "fim": null,
-   "situacao": "Convocada",
+   "situacao": "Em andamento",
    "tipo": "SESSÃO CONJUNTA ",
    "descricao": "",
    "video": null,
-   "aoVivo": false
+   "aoVivo": true
   },
   {
    "id": "603081",
    "inicio": "2026-12-17T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
