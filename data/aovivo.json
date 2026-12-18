@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T19:06Z",
+ "atualizado": "2026-12-18T19:16Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,16 +10,6 @@
    "descricao": "Audiência pública: Avanços legislativos e jurisprudenciais do Estado brasileiro acerca da Convenção de Haia de 1980",
    "desde": "14h34",
    "video": "https://www.youtube.com/watch?v=4k_XYA1u1ho"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão especial",
-   "descricao": "",
-   "desde": "14h",
-   "video": "https://www.youtube.com/watch?v=OP813ISwCRo"
   }
  ]
 }
