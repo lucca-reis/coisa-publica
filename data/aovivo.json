@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:59Z",
+ "atualizado": "2026-12-18T02:10Z",
  "itens": [
   {
    "casa": "camara",
@@ -10,66 +10,6 @@
    "descricao": "Sessão deliberativa: Destinada à deliberação de Vetos Presidenciais, PLN's e PRN's",
    "desde": "16h42",
    "video": "https://www.youtube.com/watch?v=JqEntThk1vs"
-  },
-  {
-   "casa": "senado",
-   "plenario": true,
-   "sigla": "Plenário",
-   "nome": "Plenário do Senado",
-   "tipo": "Sessão conjunta",
-   "descricao": "",
-   "desde": "12h",
-   "video": "https://www.youtube.com/watch?v=OP813ISwCRo",
-   "pauta": [
-    {
-     "code": "VET 58/2026",
-     "sigla": "VET",
-     "numero": 58,
-     "ano": 2026,
-     "ementa": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunica",
-     "sit": ""
-    },
-    {
-     "code": "VET 14/2023",
-     "sigla": "VET",
-     "numero": 14,
-     "ano": 2023,
-     "ementa": "Veto Parcial aposto ao Projeto de Lei do Senado nº 68, de 2017 (nº 1.825/2022, na Câmara dos Deputados), que \"Institui a Lei Geral do Esporte\".",
-     "sit": ""
-    },
-    {
-     "code": "VET 12/2024",
-     "sigla": "VET",
-     "numero": 12,
-     "ano": 2024,
-     "ementa": "Veto parcial aposto ao Projeto de Lei nº 2, de 2024, que \"Autoriza a concessão de quotas diferenciadas de depreciação acelerada para máquinas, equipamentos, aparelhos e instrumentos novos destinados ao ativo imobilizado e empregados em determinadas atividades econômicas\".",
-     "sit": ""
-    },
-    {
-     "code": "VET 24/2024",
-     "sigla": "VET",
-     "numero": 24,
-     "ano": 2024,
-     "ementa": "Veto total aposto ao Projeto de Lei nº 5.979 de 2019 (nº 6.974/2013, na Câmara dos Deputados) que \"Altera a Lei nº 12.761, de 27 de dezembro de 2012, para incluir os eventos esportivos entre as áreas culturais financiadas pelo vale-cultura\".",
-     "sit": ""
-    },
-    {
-     "code": "VET 26/2024",
-     "sigla": "VET",
-     "numero": 26,
-     "ano": 2024,
-     "ementa": "Veto parcial aposto ao Substitutivo da Câmara dos Deputados nº 6, de 2016, ao Projeto de Lei do Senado nº 135, de 2010 (PL nº 4.238/2012, na Câmara dos Deputados), que \"Institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; altera a Lei nº 10.826, de 22 de dezembro de ",
-     "sit": ""
-    },
-    {
-     "code": "VET 29/2024",
-     "sigla": "VET",
-     "numero": 29,
-     "ano": 2024,
-     "ementa": "Veto parcial aposto ao Projeto de Lei nº 1.829 de 2019 (nº 2.724/2015, na Câmara dos Deputados), que \"Altera as Leis nºs 7.064, de 6 de dezembro de 1982, 7.565, de 19 de dezembro de 1986 (Código Brasileiro de Aeronáutica), 11.771, de 17 de setembro de 2008 (Lei Geral do Turismo), 12.462, de 4 de ago",
-     "sit": ""
-    }
-   ]
   }
  ]
 }
