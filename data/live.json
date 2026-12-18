@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T11:56-03:00",
+ "atualizado": "2026-12-18T16:41-03:00",
  "camara": [
   {
    "id": 85794,
@@ -57,7 +57,7 @@
    "id": "603283",
    "inicio": "2026-12-18T14:00-03:00",
    "fim": null,
-   "situacao": "Agendada",
+   "situacao": "Encerrada",
    "tipo": "SESSÃO ESPECIAL ",
    "descricao": "",
    "video": null,
