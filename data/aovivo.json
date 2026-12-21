@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T22:06Z",
+ "atualizado": "2026-12-21T22:31Z",
  "itens": [
   {
    "casa": "senado",
@@ -44,19 +44,19 @@
      "sit": ""
     },
     {
+     "code": "REQ 444/2026",
+     "sigla": "REQ",
+     "numero": 444,
+     "ano": 2026,
+     "ementa": "Solicita, com fundamento no art. 40 do Regimento Interno, licença dos trabalhos da Casa para participar de missão oficial, nos termos das autorizações da Presidência do Senado Federal.",
+     "sit": ""
+    },
+    {
      "code": "PL 533/2024",
      "sigla": "PL",
      "numero": 533,
      "ano": 2024,
      "ementa": "Institui a Política Nacional Mais Cultura nas Escolas.",
-     "sit": ""
-    },
-    {
-     "code": "PL 2709/2022",
-     "sigla": "PL",
-     "numero": 2709,
-     "ano": 2022,
-     "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para incluir o exercício, pelos professores, de funções de caráter predominantemente pedagógico no órgão gestor da rede de ensino e considerar como continuidade de exercício de função de magistério o a",
      "sit": ""
     }
    ]
