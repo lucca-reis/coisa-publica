@@ -2521,6 +2521,17 @@ const PROJECTS = {
     links:[],
     sources:[{l:'InfoMoney (Estadão Conteúdo): STF aprova proposta que barra "pautas-bomba" do Congresso (19/12)',u:'https://www.infomoney.com.br/politica/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso/'},{l:'NC News: STF aprova por unanimidade proposta de Gilmar Mendes contra "pautas-bomba" (19/12)',u:'https://ncnews.com.br/2026/12/19/stf-aprova-gilmar-mendes-pautas-bomba/'}] },
 
+  'adi-5911':{ house:'stf', type:'Ação Direta de Inconstitucionalidade', code:'ADI 5911',
+    title:'Regras para laqueadura e vasectomia',
+    summary:'Ação do PSB contra trechos da Lei do Planejamento Familiar (Lei 9.263/1996) que impõem condições para a esterilização voluntária, como idade mínima e número de filhos vivos.',
+    points:['Na sessão de 17/12/2026, o julgamento foi suspenso com 5 votos a 4 para derrubar a exigência de idade mínima ou de dois filhos vivos. Falta o voto de Cármen Lúcia, e a data da retomada não foi definida.','Votaram para derrubar as exigências: Nunes Marques (relator), Cristiano Zanin, Flávio Dino, Edson Fachin e Dias Toffoli. Para manter: Gilmar Mendes, Alexandre de Moraes, Luiz Fux e André Mendonça.','Todos os votos até aqui consideram inconstitucional o trecho que manda o aconselhamento "desencorajar a esterilização precoce".','A Lei 14.443/2022 já tinha baixado a idade mínima para 21 anos e acabado com a exigência de consentimento do cônjuge. A ação é de 2018, e o julgamento começou em abril de 2024.'],
+    author:'Partido Socialista Brasileiro (PSB)', rapporteur:'Nunes Marques',
+    status:'Julgamento suspenso em 17/12/2026, com 5 votos a 4; falta Cármen Lúcia',
+    steps:[['2026-12-16','STF retoma o julgamento das regras para laqueadura e vasectomia (pauta de 16 a 18/12)'],['2026-12-17','STF suspende o julgamento com 5 votos a 4 para derrubar as exigências; falta um voto']],
+    votes:{label:'Plenário, sessão de 17/12/2026 (parcial)', result:'Julgamento suspenso: 5 a 4 para derrubar as exigências', note:'Placar parcial, segundo as fontes; falta o voto de Cármen Lúcia. O resultado só vale quando o julgamento terminar.'},
+    links:[{l:'ADI 5911 no portal do STF',u:'https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=5911'}],
+    sources:[{l:'STF: Suspenso julgamento sobre condições para esterilização voluntária',u:'https://noticias.stf.jus.br/postsnoticias/suspenso-julgamento-sobre-condicoes-para-esterilizacao-voluntaria/'},{l:'A Crítica: STF tem 5 a 4 para derrubar exigências de idade e filhos (18/12)',u:'https://acritica.net/justica/stf-5-a-4-laqueadura-vasectomia-idade-filhos-adi-5911/'}] },
+
   'plp-299-2026':{ house:'camara', type:'Projeto de Lei Complementar', code:'PLP 299/2026',
     title:'Ajuste fiscal',
     summary:'Projeto do governo, apresentado pelo líder do governo no Senado, sen. Jaques Wagner (PT-BA), que dá ao Poder Executivo novos instrumentos para segurar gastos e mexe no arcabouço fiscal (Lei Complementar 200/2023). O governo estima melhora de R$ 45 bilhões a R$ 56 bilhões nas contas de 2027.',
@@ -3350,6 +3361,10 @@ const AGENDA = {
     {date:'2026-12-18', kind:'Julgamento', items:[
       {ref:'adi-8053', t:'Terminou a sessão extraordinária do plenário virtual: por 7 votos a 3, o STF confirmou a decisão de Dias Toffoli e manteve o início da cobrança da CBS em 1º/1/2027. Ficaram vencidos em parte Luiz Fux, André Mendonça e Nunes Marques (STF Notícias, Agência Brasil e ConJur, 18/12).'},
       {ref:'psv-150', t:'Terminou o julgamento no plenário virtual: o STF aprovou, por unanimidade, a proposta de súmula vinculante de Gilmar Mendes contra as "pautas-bomba". O número da súmula sai com a publicação oficial (InfoMoney e NC News, 19/12).'} ]},
+    {date:'2026-12-17', kind:'Julgamento', items:[
+      {ref:'adi-5911', t:'O Plenário suspendeu o julgamento com 5 votos a 4 para derrubar a exigência de idade mínima ou de dois filhos vivos para laqueadura e vasectomia. Falta o voto de Cármen Lúcia; a retomada ainda não tem data. Relator: Nunes Marques (STF e A Crítica, 17 e 18/12).', r:'Suspenso, 5 a 4'}]},
+    {date:'2026-12-21', time:'12h', kind:'Sessão virtual', items:[
+      {id:'Decisões individuais', short:'Plenário virtual julga se um ministro pode suspender a decisão de outro', t:'Sessão virtual extraordinária convocada pelo presidente do STF, Edson Fachin, das 12h de 21/12 às 12h de 8/1/2027, sobre a questão de ordem do ministro Gilmar Mendes: se um ministro pode suspender ou anular, sozinho, a decisão individual de outro; quem julga o referendo ou o recurso; e até onde vale a regra que leva as liminares a referendo do colegiado. A convocação veio depois de decisões divergentes sobre a diplomação de Deltan Dallagnol (STF e Agência Brasil, 21/12).', r:'Até 8/1/2027'}]},
     {date:'2026-12-14', kind:'Pedido de vista', items:[
       {id:'Policiais em gabinetes', short:'Mendonça pede vista no julgamento sobre policiais e militares em gabinetes do STF', t:'No julgamento administrativo da proposta de Gilmar Mendes para mudar o Regimento Interno do STF e proibir que ministros nomeiem militares e policiais (mesmo licenciados ou cedidos) como assessores, salvo para segurança, o ministro André Mendonça pediu vista e suspendeu a votação. Antes, Edson Fachin, Alexandre de Moraes, Cristiano Zanin, Dias Toffoli e Flávio Dino tinham votado pela proibição, e Luiz Fux divergiu (Conjur, 14/12).', r:'Suspenso por pedido de vista'}]},
     {date:'2026-12-06', kind:'Sessão virtual', items:[
