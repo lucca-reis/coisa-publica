@@ -636,18 +636,6 @@
    ]
   }
  },
- "camara-votos-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655687-35/votos",
-  "resposta": {
-   "dados": [],
-   "links": [
-    {
-     "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes/2655687-35/votos"
-    }
-   ]
-  }
- },
  "proposicoes-cab": {
   "url": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2026.csv",
   "colunas": [
@@ -1534,7 +1522,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "21/12/2026 01:20:24",
+     "Versao": "22/12/2026 06:21:52",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
@@ -1691,4 +1679,11 @@
        "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
        "Descricao": "Ato Internacional com Força de Emenda Constitucional",
        "Instanciavel": "1",
-       
+       "CodigoPai": "734"
+      },
+      {
+       "Codigo": "17708700",
+       "Sigla": "AIEMC",
+       "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
+       "Descricao": "Ato Internacional com Força de Emenda Constitucional",
+       "Instancia
