@@ -722,16 +722,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2667990",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667990",
-   "idDeputadoAutor": "150418",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/150418",
-   "codTipoAutor": "10000",
-   "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Márcio Marinho",
-   "siglaPartidoAutor": "REPUBLIC",
+   "idProposicao": "2668441",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668441",
+   "idDeputadoAutor": "",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
+   "codTipoAutor": "2",
+   "tipoAutor": "COMISSÃO PERMANENTE",
+   "nomeAutor": "Comissão de Defesa dos Direitos da Mulher",
+   "siglaPartidoAutor": "",
    "uriPartidoAutor": "",
-   "siglaUFAutor": "BA",
+   "siglaUFAutor": "",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1522,7 +1522,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "22/12/2026 06:21:52",
+     "Versao": "23/12/2026 08:19:31",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
@@ -1686,4 +1686,4 @@
        "Sigla": "AIEMC",
        "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
        "Descricao": "Ato Internacional com Força de Emenda Constitucional",
-       "Instancia
+     
