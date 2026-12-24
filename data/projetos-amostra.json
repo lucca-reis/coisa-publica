@@ -109,7 +109,7 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-19&dataFim=2026-12-24&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-20&dataFim=2026-12-25&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [
     {
@@ -337,15 +337,15 @@
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-19&dataFim=2026-12-24&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-20&dataFim=2026-12-25&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     },
     {
      "rel": "first",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-19&dataFim=2026-12-24&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-20&dataFim=2026-12-25&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     },
     {
      "rel": "last",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-19&dataFim=2026-12-24&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-20&dataFim=2026-12-25&idOrgao=180&ordem=DESC&ordenarPor=dataHoraRegistro&pagina=1&itens=100"
     }
    ]
   }
@@ -722,16 +722,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2668441",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668441",
-   "idDeputadoAutor": "",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/537870",
-   "codTipoAutor": "2",
-   "tipoAutor": "COMISSÃO PERMANENTE",
-   "nomeAutor": "Comissão de Defesa dos Direitos da Mulher",
-   "siglaPartidoAutor": "",
-   "uriPartidoAutor": "",
-   "siglaUFAutor": "",
+   "idProposicao": "2668572",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668572",
+   "idDeputadoAutor": "178937",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/178937",
+   "codTipoAutor": "10000",
+   "tipoAutor": "Deputado(a)",
+   "nomeAutor": "Altineu Côrtes",
+   "siglaPartidoAutor": "PL",
+   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
+   "siglaUFAutor": "RJ",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1522,7 +1522,7 @@
    "ListaTiposDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaTiposDocumentov3.xsd",
     "Metadados": {
-     "Versao": "23/12/2026 08:19:31",
+     "Versao": "24/12/2026 10:19:59",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Retorna a lista de Tipos de Norma."
@@ -1685,5 +1685,4 @@
        "Codigo": "17708700",
        "Sigla": "AIEMC",
        "IRI": "http://www.lexml.gov.br/sigen#AtoInternacionalComForcaDeEmendaConstitucional",
-       "Descricao": "Ato Internacional com Força de Emenda Constitucional",
-     
+       "Descricao": "Ato Internacional com 
