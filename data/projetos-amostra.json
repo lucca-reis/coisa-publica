@@ -109,13 +109,13 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-24&dataFim=2026-12-29&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-25&dataFim=2026-12-30&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-24&dataFim=2026-12-29&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-25&dataFim=2026-12-30&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     }
    ]
   }
@@ -206,16 +206,16 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2668572",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668572",
-   "idDeputadoAutor": "178937",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/deputados/178937",
-   "codTipoAutor": "10000",
-   "tipoAutor": "Deputado(a)",
-   "nomeAutor": "Altineu Côrtes",
-   "siglaPartidoAutor": "PL",
-   "uriPartidoAutor": "https://dadosabertos.camara.leg.br/api/v2/partidos/37906",
-   "siglaUFAutor": "RJ",
+   "idProposicao": "2668573",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668573",
+   "idDeputadoAutor": "",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/253",
+   "codTipoAutor": "30000",
+   "tipoAutor": "Órgão do Poder Executivo",
+   "nomeAutor": "Poder Executivo",
+   "siglaPartidoAutor": "",
+   "uriPartidoAutor": "",
+   "siglaUFAutor": "",
    "ordemAssinatura": "1",
    "proponente": "1"
   }
@@ -1880,4 +1880,5 @@
       {
        "Codigo": "30909458",
        "Sigla": "RISF",
-       "IRI": "http://www.lexml.gov.br/sigen#RegimentoInt
+       "IRI": "http://www.lexml.gov.br/sigen#RegimentoInternoDoSenadoFederal",
+       "Descricao": "Regimento Inter
