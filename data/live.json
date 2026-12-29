@@ -1,6 +1,15 @@
 {
- "atualizado": "2026-12-28T13:22-03:00",
+ "atualizado": "2026-12-28T22:00-03:00",
  "camara": [],
  "senado": [],
- "erros": []
+ "erros": [
+  "senado 2026-12-28: <urlopen error timed out>",
+  "senado 2026-12-29: <urlopen error timed out>",
+  "senado 2026-12-30: <urlopen error timed out>",
+  "senado 2026-12-31: <urlopen error timed out>",
+  "senado 2027-01-01: <urlopen error timed out>",
+  "senado 2027-01-02: <urlopen error timed out>",
+  "senado 2027-01-03: <urlopen error timed out>",
+  "senado 2027-01-04: <urlopen error timed out>"
+ ]
 }
