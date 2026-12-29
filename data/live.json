@@ -1,15 +1,17 @@
 {
- "atualizado": "2026-12-28T22:00-03:00",
+ "atualizado": "2026-12-29T05:11-03:00",
  "camara": [],
- "senado": [],
- "erros": [
-  "senado 2026-12-28: <urlopen error timed out>",
-  "senado 2026-12-29: <urlopen error timed out>",
-  "senado 2026-12-30: <urlopen error timed out>",
-  "senado 2026-12-31: <urlopen error timed out>",
-  "senado 2027-01-01: <urlopen error timed out>",
-  "senado 2027-01-02: <urlopen error timed out>",
-  "senado 2027-01-03: <urlopen error timed out>",
-  "senado 2027-01-04: <urlopen error timed out>"
- ]
+ "senado": [
+  {
+   "id": "607290",
+   "inicio": "2027-01-05T09:30-03:00",
+   "fim": null,
+   "situacao": "Convocada",
+   "tipo": "SESSÃO SOLENE ",
+   "descricao": "",
+   "video": null,
+   "aoVivo": false
+  }
+ ],
+ "erros": []
 }
