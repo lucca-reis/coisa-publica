@@ -109,13 +109,13 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-25&dataFim=2026-12-30&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-26&dataFim=2026-12-31&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-25&dataFim=2026-12-30&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-26&dataFim=2026-12-31&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     }
    ]
   }
@@ -206,13 +206,13 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2668573",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668573",
+   "idProposicao": "2668601",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668601",
    "idDeputadoAutor": "",
-   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/253",
-   "codTipoAutor": "30000",
-   "tipoAutor": "Órgão do Poder Executivo",
-   "nomeAutor": "Poder Executivo",
+   "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/78",
+   "codTipoAutor": "40000",
+   "tipoAutor": "Órgão do Poder Legislativo",
+   "nomeAutor": "Senado Federal",
    "siglaPartidoAutor": "",
    "uriPartidoAutor": "",
    "siglaUFAutor": "",
