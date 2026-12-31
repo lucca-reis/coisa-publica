@@ -109,13 +109,13 @@
   }
  },
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-26&dataFim=2026-12-31&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-27&dataFim=2027-01-01&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-26&dataFim=2026-12-31&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-27&dataFim=2027-01-01&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     }
    ]
   }
@@ -206,8 +206,8 @@
    "proponente"
   ],
   "exemplo": {
-   "idProposicao": "2668601",
-   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668601",
+   "idProposicao": "2668636",
+   "uriProposicao": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668636",
    "idDeputadoAutor": "",
    "uriAutor": "https://dadosabertos.camara.leg.br/api/v2/orgaos/78",
    "codTipoAutor": "40000",
