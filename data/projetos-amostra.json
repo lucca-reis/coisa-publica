@@ -1,12 +1,12 @@
 {
  "camara-votacoes-api": {
-  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-28&dataFim=2027-01-02&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
+  "url": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-29&dataFim=2027-01-03&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro",
   "resposta": {
    "dados": [],
    "links": [
     {
      "rel": "self",
-     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-28&dataFim=2027-01-02&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
+     "href": "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-29&dataFim=2027-01-03&idOrgao=180&itens=100&pagina=1&ordem=DESC&ordenarPor=dataHoraRegistro"
     }
    ]
   }
@@ -1280,7 +1280,7 @@
    "ListaDocumento": {
     "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaDocumentov3.xsd",
     "Metadados": {
-     "Versao": "01/01/2027 22:16:16",
+     "Versao": "02/01/2027 01:37:28",
      "VersaoServico": "3",
      "DataVersaoServico": "2017-02-01",
      "DescricaoDataSet": "Obtém a lista de Legislação Federal com base nos parâmetros informados."
